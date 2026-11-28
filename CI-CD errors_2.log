@@ -1,0 +1,521 @@
+Run ./gradlew cleanTest check --no-daemon --continue \
+  To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.9.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+  Daemon will be stopped at the end of the build 
+  Calculating task graph as no cached configuration is available for tasks: cleanTest check
+  
+  > Configure project :GeneratedRestClients
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/AgentAccountManagementClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/BlesClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/ContractSummaryClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/Customer360Client/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/CustomerDataSolsticeClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/EmailValidationClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/EmailVerificationClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/BlueMarbleProductcatalogClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/GladosCartClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/GladosCatalogClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/GladosTariffClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/HermesClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/IbpClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/InstantOrderCreationClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/InternalOrderStatusClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/MagmaClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/MfaCodeClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/MobileSubscriberEligibilityClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/OrderEnablementServiceClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/OsfCustomerSearchClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/OsfInstalledBaseClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/OxgAnypointClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/OxgAvailabilityClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/OxgOrderClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/PathClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/ProductInventoryClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/RecommendationClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/ServicePinClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/SpsClient/src/main/java
+  Adding source directory: /home/runner/_work/MhvService/MhvService/GeneratedRestClients/build/generated/VkdGatewayClient/src/main/java
+  
+  > Task :GeneratedSoapClients:cleanTest UP-TO-DATE
+  > Task :GeneratedMhvApiClient:cleanTest UP-TO-DATE
+  > Task :MhvServiceImpl:cleanTest UP-TO-DATE
+  > Task :OrderFactoryApi:cleanTest UP-TO-DATE
+  > Task :MhvTestSupport:cleanTest UP-TO-DATE
+  > Task :cleanTest UP-TO-DATE
+  > Task :IntegrationTests:cleanTest UP-TO-DATE
+  > Task :GeneratedRestClients:cleanTest UP-TO-DATE
+  > Task :GeneratedRestClients:downloadBlesApiSpec UP-TO-DATE
+  > Task :MhvApi:cleanTest UP-TO-DATE
+  > Task :MhvOrderInterface:cleanTest UP-TO-DATE
+  > Task :GeneratedRestClients:downloadAamOpenApiSpec UP-TO-DATE
+  > Task :PerformanceTests:mhvApi:cleanTest UP-TO-DATE
+  > Task :GeneratedMhvApiClient:downloadMhvApiOpenApiSpec UP-TO-DATE
+  > Task :GeneratedRestClients:downloadHermesOpenApiSpec UP-TO-DATE
+  > Task :GeneratedRestClients:downloadIbpOpenApiSpec UP-TO-DATE
+  > Task :GeneratedRestClients:generateCustomerDataSolsticeClient UP-TO-DATE
+  > Task :GeneratedMhvApiClient:generateMhvApiClient UP-TO-DATE
+  > Task :GeneratedRestClients:transformTmf717Spec UP-TO-DATE
+  > Task :GeneratedRestClients:generateEmailValidationClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateBlesClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateGladosCartClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateAgentAccountManagementClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateGKServiceClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateGladosCatalogClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateGladosTariffClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateEmailVerificationClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateHermesClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateInstantOrderCreationClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateIbpClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateInternalOrderStatusClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateCustomer360Client UP-TO-DATE
+  > Task :GeneratedRestClients:generateMagmaClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateMfaCodeClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateMobileSubscriberEligibilityClient UP-TO-DATE
+  > Task :GeneratedRestClients:downloadOrderEnablementApiSpec UP-TO-DATE
+  > Task :GeneratedRestClients:generateOsfCustomerSearchClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateOsfInstalledBaseClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateOxgAvailabilityClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateOxgOrderClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateOxgAnypointClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateProductInventoryClient UP-TO-DATE
+  > Task :GeneratedRestClients:downloadPathOpenApiSpec UP-TO-DATE
+  > Task :GeneratedRestClients:generateRecommendationClient UP-TO-DATE
+  > Task :GeneratedRestClients:downloadSpsOpenApiSpec UP-TO-DATE
+  > Task :GeneratedSoapClients:copyDateBinding UP-TO-DATE
+  > Task :GeneratedSoapClients:downloadAddressRoutingWsdlSpec UP-TO-DATE
+  > Task :GeneratedSoapClients:downloadWorkflowHvWsdlSpec UP-TO-DATE
+  > Task :GeneratedRestClients:transformOrderEnablementSpec UP-TO-DATE
+  > Task :GeneratedSoapClients:processResources NO-SOURCE
+  > Task :GeneratedRestClients:generateServicePinClient UP-TO-DATE
+  > Task :GeneratedRestClients:generatePathClient UP-TO-DATE
+  > Task :OrderFactoryApi:generateOrderFactoryServer UP-TO-DATE
+  
+  > Task :infraBuild
+  
+  > Task :processTestResources NO-SOURCE
+  > Task :processResources NO-SOURCE
+  time="2026-11-28T11:04:39Z" level=warning msg="No services to build"
+  > Task :GeneratedRestClients:generateSpsClient UP-TO-DATE
+  > Task :GeneratedMhvApiClient:compileJava UP-TO-DATE
+  > Task :GeneratedSoapClients:addressRoutingContract-extractWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:bankCheckContract-extractWsdl UP-TO-DATE
+  > Task :GeneratedRestClients:generateOrderEnablementServiceClient UP-TO-DATE
+  > Task :MhvServiceImpl:generateArcorSchema UP-TO-DATE
+  > Task :GeneratedSoapClients:comOrderContract-extractWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:sessionServiceContract-extractWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:workflowHvContract-extractWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:adsFacadeContract-extractWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:availabilityAggregatorContract-extractWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:documentHandlerContract-extractWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:channelGatewayContract-extractWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:documentDistributionRelayContract-extractWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:orderSearchContract-extractWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:mailClientContract-extractWsdl UP-TO-DATE
+  > Task :MhvOrderInterface:compileJava UP-TO-DATE
+  > Task :GeneratedSoapClients:mailClientContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:orderSearchContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:documentHandlerContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:adsFacadeContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:addressRoutingContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:comOrderContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:workflowHvContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:availabilityAggregatorContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:channelGatewayContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:bankCheckContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:documentDistributionRelayContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedRestClients:processResources NO-SOURCE
+  > Task :GeneratedMhvApiClient:processTestResources NO-SOURCE
+  > Task :GeneratedMhvApiClient:processResources NO-SOURCE
+  > Task :GeneratedRestClients:processTestResources NO-SOURCE
+  > Task :GeneratedSoapClients:processTestResources NO-SOURCE
+  > Task :GeneratedMhvApiClient:classes UP-TO-DATE
+  > Task :OrderFactoryApi:processResources UP-TO-DATE
+  > Task :MhvServiceImpl:processResources UP-TO-DATE
+  > Task :MhvOrderInterface:processResources UP-TO-DATE
+  > Task :MhvOrderInterface:classes UP-TO-DATE
+  > Task :MhvTestSupport:generateMhvServiceManagementClient UP-TO-DATE
+  > Task :MhvTestSupport:generateMhvServiceClient UP-TO-DATE
+  > Task :MhvTestSupport:generateOrderFactoryClient UP-TO-DATE
+  > Task :IntegrationTests:processResources NO-SOURCE
+  > Task :GeneratedMhvApiClient:compileTestJava NO-SOURCE
+  > Task :GeneratedMhvApiClient:testClasses UP-TO-DATE
+  > Task :MhvApi:processResources NO-SOURCE
+  > Task :GeneratedMhvApiClient:test SKIPPED
+  > Task :MhvApi:downloadVodafoneProductsWsdlSpec UP-TO-DATE
+  > Task :MhvApi:copyDateBinding UP-TO-DATE
+  > Task :MhvApi:vodafoneProductsContract-extractWsdl UP-TO-DATE
+  > Task :MhvTestSupport:processResources UP-TO-DATE
+  > Task :MhvApi:vodafoneProductsContract-generateFromWsdl UP-TO-DATE
+  > Task :GeneratedSoapClients:sessionServiceContract-generateFromWsdl FROM-CACHE
+  > Task :IntegrationTests:spotlessJava FROM-CACHE
+  > Task :MhvOrderInterface:spotlessJava FROM-CACHE
+  > Task :spotlessJava FROM-CACHE
+  > Task :MhvApi:spotlessJava FROM-CACHE
+  > Task :IntegrationTests:spotlessJavaCheck UP-TO-DATE
+  > Task :IntegrationTests:spotlessCheck UP-TO-DATE
+  > Task :spotlessJavaCheck UP-TO-DATE
+  > Task :spotlessCheck UP-TO-DATE
+  > Task :MhvApi:spotlessJavaCheck UP-TO-DATE
+  > Task :MhvApi:spotlessCheck UP-TO-DATE
+  > Task :GeneratedMhvApiClient:spotlessJava FROM-CACHE
+  > Task :MhvOrderInterface:spotlessJavaCheck UP-TO-DATE
+  > Task :MhvOrderInterface:spotlessCheck UP-TO-DATE
+  > Task :GeneratedMhvApiClient:spotlessJavaCheck UP-TO-DATE
+  > Task :GeneratedMhvApiClient:spotlessCheck UP-TO-DATE
+  > Task :GeneratedMhvApiClient:check UP-TO-DATE
+  > Task :GeneratedSoapClients:removeDuplicateClasses
+  > Task :MhvOrderInterface:processTestResources NO-SOURCE
+  > Task :MhvOrderInterface:processTestFixturesResources NO-SOURCE
+  > Task :MhvServiceImpl:processTestFixturesResources
+  > Task :GeneratedSoapClients:spotlessJava FROM-CACHE
+  > Task :MhvOrderInterface:compileTestFixturesJava FROM-CACHE
+  > Task :MhvOrderInterface:testFixturesClasses UP-TO-DATE
+  > Task :GeneratedSoapClients:spotlessJavaCheck UP-TO-DATE
+  > Task :GeneratedSoapClients:spotlessCheck UP-TO-DATE
+  > Task :MhvOrderInterface:jar
+  > Task :MhvTestSupport:processTestResources NO-SOURCE
+  > Task :MhvOrderInterface:testFixturesJar
+  > Task :OrderFactoryApi:spotlessJava FROM-CACHE
+  > Task :OrderFactoryApi:spotlessJavaCheck UP-TO-DATE
+  > Task :OrderFactoryApi:spotlessCheck UP-TO-DATE
+  > Task :MhvTestSupport:spotlessJava FROM-CACHE
+  > Task :MhvTestSupport:spotlessJavaCheck UP-TO-DATE
+  > Task :MhvTestSupport:spotlessCheck UP-TO-DATE
+  > Task :MhvOrderInterface:compileTestJava FROM-CACHE
+  > Task :MhvOrderInterface:testClasses UP-TO-DATE
+  > Task :PerformanceTests:mhvApi:compileJava NO-SOURCE
+  > Task :PerformanceTests:mhvApi:processResources NO-SOURCE
+  > Task :PerformanceTests:mhvApi:classes UP-TO-DATE
+  > Task :PerformanceTests:mhvApi:compileTestJava NO-SOURCE
+  > Task :PerformanceTests:mhvApi:processTestResources NO-SOURCE
+  > Task :PerformanceTests:mhvApi:testClasses UP-TO-DATE
+  > Task :PerformanceTests:mhvApi:test NO-SOURCE
+  > Task :GeneratedRestClients:spotlessJava FROM-CACHE
+  > Task :GeneratedRestClients:spotlessJavaCheck UP-TO-DATE
+  > Task :GeneratedRestClients:spotlessCheck UP-TO-DATE
+  > Task :MhvServiceImpl:spotlessJava FROM-CACHE
+  > Task :MhvServiceImpl:spotlessJavaCheck UP-TO-DATE
+  > Task :MhvServiceImpl:spotlessCheck UP-TO-DATE
+  > Task :GeneratedMhvApiClient:jar
+  
+  > Task :GeneratedRestClients:downloadVkdGatewaySpec UP-TO-DATE
+  Download https://nexus.kabeldeutschland.de/repository/api-specs/com.vodafone.cable.vkdgateway/VkdGateway/1.0.0-api/openapi_spec.json
+  
+  > Task :GeneratedRestClients:downloadContractSummarySpec UP-TO-DATE
+  Download https://nexus.kabeldeutschland.de/repository/api-specs/de.kabeldeutschland.wss.contractsummary/ContractSummary/1.7.0-api/openapi_spec.json
+  
+  > Task :MhvApi:downloadTdlaasSpec UP-TO-DATE
+  Download https://nexus.kabeldeutschland.de/repository/api-specs/de.kabeldeutschland.testing/TdlaasParent/1.5.0-api/openapi_spec.json
+  
+  > Task :GeneratedRestClients:generateContractSummaryClient UP-TO-DATE
+  > Task :MhvApi:generateTdlaasClient UP-TO-DATE
+  > Task :GeneratedRestClients:generateVkdGatewayClient UP-TO-DATE
+  > Task :GeneratedRestClients:compileJava UP-TO-DATE
+  > Task :GeneratedRestClients:classes UP-TO-DATE
+  > Task :GeneratedRestClients:compileTestJava NO-SOURCE
+  > Task :GeneratedRestClients:testClasses UP-TO-DATE
+  > Task :GeneratedRestClients:test SKIPPED
+  > Task :GeneratedRestClients:check UP-TO-DATE
+  > Task :IntegrationTests:processTestResources
+  > Task :MhvOrderInterface:test FROM-CACHE
+  > Task :MhvOrderInterface:check UP-TO-DATE
+  > Task :OrderFactoryApi:processTestResources
+  > Task :GeneratedRestClients:jar
+   Image 593565290377.dkr.ecr.eu-central-1.amazonaws.com/vendored/dockerhub/mongo:5.0@sha256:b2ace5ddbeb6d2e035aab54c486b8145bef83cff7bc3d518598b8449db74f3aa Pulling 
+   Image 593565290377.dkr.ecr.eu-central-1.amazonaws.com/partner/dst/mockserver:6.43.0@sha256:0c1a5d9d01d3c548414ceb9b444835c0cf60ac49b9bdc2a49eb5e71ebf8c8bf6 Pulling 
+  
+  > Task :infraUp
+  
+  > Task :GeneratedSoapClients:compileJava UP-TO-DATE
+  > Task :GeneratedSoapClients:classes UP-TO-DATE
+  > Task :PerformanceTests:mhvApi:spotlessJava FROM-CACHE
+  > Task :PerformanceTests:mhvApi:spotlessJavaCheck UP-TO-DATE
+  > Task :PerformanceTests:mhvApi:spotlessCheck UP-TO-DATE
+  > Task :PerformanceTests:mhvApi:check UP-TO-DATE
+  > Task :GeneratedSoapClients:compileTestJava NO-SOURCE
+  > Task :GeneratedSoapClients:testClasses UP-TO-DATE
+  > Task :GeneratedSoapClients:test SKIPPED
+  > Task :GeneratedSoapClients:check UP-TO-DATE
+  > Task :GeneratedSoapClients:jar
+  > Task :MhvApi:processTestResources
+  > Task :MhvTestSupport:compileJava UP-TO-DATE
+  > Task :MhvTestSupport:classes UP-TO-DATE
+  > Task :IntegrationTests:compileJava NO-SOURCE
+  > Task :IntegrationTests:classes UP-TO-DATE
+  > Task :MhvServiceImpl:compileJava UP-TO-DATE
+  > Task :MhvServiceImpl:classes UP-TO-DATE
+  > Task :MhvApi:compileJava UP-TO-DATE
+  > Task :MhvApi:classes UP-TO-DATE
+  > Task :OrderFactoryApi:compileJava UP-TO-DATE
+  > Task :OrderFactoryApi:classes UP-TO-DATE
+  > Task :compileJava UP-TO-DATE
+  > Task :classes UP-TO-DATE
+  > Task :spotbugsMain FROM-CACHE
+  > Task :OrderFactoryApi:jar
+  > Task :MhvTestSupport:compileTestJava FROM-CACHE
+  > Task :MhvTestSupport:testClasses UP-TO-DATE
+  > Task :IntegrationTests:compileTestJava FROM-CACHE
+  > Task :IntegrationTests:testClasses
+  > Task :MhvTestSupport:test FROM-CACHE
+  > Task :MhvTestSupport:check UP-TO-DATE
+  > Task :MhvTestSupport:jar
+  > Task :IntegrationTests:test SKIPPED
+  > Task :IntegrationTests:check UP-TO-DATE
+  > Task :compileTestJava FROM-CACHE
+  > Task :testClasses UP-TO-DATE
+  > Task :spotbugsTest FROM-CACHE
+  > Task :MhvApi:compileTestJava FROM-CACHE
+  > Task :MhvApi:testClasses
+  > Task :MhvApi:test SKIPPED
+  > Task :MhvApi:check UP-TO-DATE
+  > Task :MhvServiceImpl:processTestResources
+  > Task :MhvServiceImpl:jar
+  WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+  WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+  WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+  WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+   Image 593565290377.dkr.ecr.eu-central-1.amazonaws.com/vendored/dockerhub/mongo:5.0@sha256:b2ace5ddbeb6d2e035aab54c486b8145bef83cff7bc3d518598b8449db74f3aa Pulled 
+  
+  > Task :infraUp
+   Image 593565290377.dkr.ecr.eu-central-1.amazonaws.com/partner/dst/mockserver:6.43.0@sha256:0c1a5d9d01d3c548414ceb9b444835c0cf60ac49b9bdc2a49eb5e71ebf8c8bf6 Pulled 
+   Network dev-infrastructure_default Creating 
+   Network dev-infrastructure_default Creating 
+   Network dev-infrastructure_default Created 
+   Network dev-infrastructure_default Created 
+   Container dev-infrastructure-mongo-1 Creating 
+   Container dev-infrastructure-mockserver-1 Creating 
+  
+  > Task :MhvServiceImpl:compileTestFixturesJava
+  > Task :MhvServiceImpl:testFixturesClasses
+  > Task :MhvServiceImpl:testFixturesJar
+  
+  > Task :infraUp
+   Container dev-infrastructure-mongo-1 Created 
+   Container dev-infrastructure-mockserver-1 Created 
+   Container dev-infrastructure-mongo-1 Starting 
+   Container dev-infrastructure-mockserver-1 Starting 
+   Container dev-infrastructure-mongo-1 Started 
+  
+   Container dev-infrastructure-mockserver-1 Started 
+  > Task :OrderFactoryApi:compileTestJava
+  > Task :OrderFactoryApi:testClasses
+  
+  > Task :infraUp
+  
+  > Task :test
+  
+  
+  > Task :MhvServiceImpl:spotbugsTestFixtures
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:421: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, null, null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+  
+  > Task :MhvServiceImpl:compileTestJava
+    found:    <null>,<null>,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:440: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, null, null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,<null>,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:455: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, null, null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,<null>,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:476: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, null, null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,<null>,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:490: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, null, null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,<null>,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:506: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, null, null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,<null>,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:568: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(new MobileOrderSelector(), null, null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    MobileOrderSelector,<null>,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:584: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:600: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:629: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, null, new PrefiberOrderSelector(), null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,<null>,PrefiberOrderSelector,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:712: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:760: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:835: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:971: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1032: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1057: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1263: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1277: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1298: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1328: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1346: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1361: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1381: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1434: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1457: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  Error: /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:1484: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+      var factory = new CustomerOrderInfoFactory(null, new DslOrderSelector(), null, null);
+                    ^
+    required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+    found:    <null>,DslOrderSelector,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  
+  > Task :MhvServiceImpl:spotbugsMain
+  OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+  
+  WARNING: A restricted method in java.lang.System has been called
+  WARNING: java.lang.System::loadLibrary has been called by io.netty.util.internal.NativeLibraryUtil in an unnamed module (file:/home/runner/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.2.19.Final/aae16e793dd13a63fc9a9935ff11fa19d0de7885/netty-common-4.2.19.Final.jar)
+  WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+  WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+  
+  Note: Some input files use or override a deprecated API.
+  
+  > Task :MhvServiceImpl:compileTestJava
+  Note: Recompile with -Xlint:deprecation for details.
+  26 errors
+  
+  > Task :MhvServiceImpl:compileTestJava FAILED
+  > Task :OrderFactoryApi:test
+  
+  > Task :test
+  
+  SUCCESS: Executed 6 tests in 43.7s
+  
+  
+  > Task :check
+  
+  > Task :OrderFactoryApi:check
+  gradle/actions: Writing build results to /home/runner/_work/_temp/.gradle-actions/build-results/__VFDE-Portals_GitHubInfrastructure_6-1795863863249.json
+  
+  [Incubating] Problems report is available at: file:///home/runner/_work/MhvService/MhvService/build/reports/problems/problems-report.html
+  FAILURE: Build failed with an exception.
+  
+  * What went wrong:
+  Execution failed for task ':MhvServiceImpl:compileTestJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+  > Compilation failed; see the compiler output below.
+  Error:   /home/runner/_work/MhvService/MhvService/MhvServiceImpl/src/test/java/com/vodafone/mhvservice/orderprocessing/customerorder/dashboard/mapper/CustomerOrderInfoFactoryTest.java:421: error: constructor CustomerOrderInfoFactory in class CustomerOrderInfoFactory cannot be applied to given types;
+        var factory = new CustomerOrderInfoFactory(null, null, null, null);
+                      ^
+      required: MobileOrderSelector,DslOrderSelector,PrefiberOrderSelector,OxgPermissionSalesOrderSelector,ActivationLetterEligibility
+      found:    <null>,<null>,<null>,<null>
+      reason: actual and formal argument lists differ in length
+    26 errors
+  
+  * Try:
+  > Check your code and dependencies to fix the compilation error(s)
+  > Run with --scan to get full insights from a Build Scan (powered by Develocity).
+  
+  BUILD FAILED in 1m 56s
+  
+  Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+  
+  You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+  
+  For more on this, please refer to https://docs.gradle.org/9.9.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+  161 actionable tasks: 24 executed, 22 from cache, 115 up-to-date
+  Configuration cache entry stored.
+  Error: Process completed with exit code 1.
