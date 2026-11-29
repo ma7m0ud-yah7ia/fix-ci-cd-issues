@@ -1,0 +1,117 @@
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MhvService (IAANUB-1167_fallback_resolution_dashboard =)$  ./gradlew :MhvServiceImpl:test  --continue
+Reusing configuration cache.
+
+> Task :infraBuild
+time="2026-11-29T17:21:20+01:00" level=warning msg="No services to build"
+
+> Task :GeneratedRestClients:downloadContractSummarySpec UP-TO-DATE
+Download https://nexus.kabeldeutschland.de/repository/api-specs/de.kabeldeutschland.wss.contractsummary/ContractSummary/1.7.0-api/openapi_spec.json
+
+> Task :GeneratedRestClients:downloadVkdGatewaySpec UP-TO-DATE
+Download https://nexus.kabeldeutschland.de/repository/api-specs/com.vodafone.cable.vkdgateway/VkdGateway/1.0.0-api/openapi_spec.json
+
+> Task :infraUp
+ Container dev-infrastructure-mongo-1 Recreate 
+ Container dev-infrastructure-mockserver-1 Recreate 
+ Container dev-infrastructure-mongo-1 Recreated 
+ Container dev-infrastructure-mockserver-1 Recreated 
+ Container dev-infrastructure-mongo-1 Starting 
+ Container dev-infrastructure-mockserver-1 Starting 
+ Container dev-infrastructure-mongo-1 Started 
+ Container dev-infrastructure-mockserver-1 Started 
+
+> Task :MhvServiceImpl:test
+
+HighLevelArchitectureTest > stackSliceRule FAILED
+    java.lang.AssertionError at ArchRule.java:94
+
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+
+> Task :MhvServiceImpl:test
+
+OpenApiSpecificationTest > catchOpenApiSpecificationChange() FAILED
+    java.lang.AssertionError at OpenApiSpecificationTest.java:31
+
+QualityCallCustomerOrderMapperTest > testMapQualityCallCustomerOrder(Path) > [1] directory = orderprocessing/customerorder/qualitycallcustomerordermapper/legacyInstallationAddress FAILED
+    java.lang.AssertionError at QualityCallCustomerOrderMapperTest.java:84
+
+QualityCallCustomerOrderMapperTest > testMapQualityCallCustomerOrder(Path) > [2] directory = orderprocessing/customerorder/qualitycallcustomerordermapper/oxgError FAILED
+    java.lang.AssertionError at QualityCallCustomerOrderMapperTest.java:84
+
+QualityCallCustomerOrderMapperTest > testMapQualityCallCustomerOrder(Path) > [3] directory = orderprocessing/customerorder/qualitycallcustomerordermapper/qualityCallCancelled FAILED
+    java.lang.AssertionError at QualityCallCustomerOrderMapperTest.java:84
+
+QualityCallCustomerOrderMapperTest > testMapQualityCallCustomerOrder(Path) > [4] directory = orderprocessing/customerorder/qualitycallcustomerordermapper/minimalOrder FAILED
+    java.lang.AssertionError at QualityCallCustomerOrderMapperTest.java:84
+
+QualityCallCustomerOrderMapperTest > testMapQualityCallCustomerOrder(Path) > [5] directory = orderprocessing/customerorder/qualitycallcustomerordermapper/multiStackOrder FAILED
+    java.lang.AssertionError at QualityCallCustomerOrderMapperTest.java:84
+
+QualityCallCustomerOrderMapperTest > testMapQualityCallCustomerOrder(Path) > [6] directory = orderprocessing/customerorder/qualitycallcustomerordermapper/fallbackOrder FAILED
+    java.lang.AssertionError at QualityCallCustomerOrderMapperTest.java:84
+
+QualityCallCustomerOrderMapperTest > testMapQualityCallCustomerOrder(Path) > [7] directory = orderprocessing/customerorder/qualitycallcustomerordermapper/fiberRolloutOrder FAILED
+    java.lang.AssertionError at QualityCallCustomerOrderMapperTest.java:84
+
+QualityCallCustomerOrderMapperTest > testMapQualityCallCustomerOrder(Path) > [8] directory = orderprocessing/customerorder/qualitycallcustomerordermapper/qualityCallPaused FAILED
+    java.lang.AssertionError at QualityCallCustomerOrderMapperTest.java:84
+
+CustomerOrderStepDescriptorTest > retriggerableStepsMatchExpectedEntries() FAILED
+    java.lang.AssertionError at CustomerOrderStepDescriptorTest.java:123
+
+CustomerOrderStepDescriptorTest > allStepResultFieldsOnProcessingStateHaveCorrespondingDescriptor() FAILED
+    java.lang.AssertionError at CustomerOrderStepDescriptorTest.java:44
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [1] directory = orderprocessing/customerorder/customerorderdetailsmapper/finalErrorOrder FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [2] directory = orderprocessing/customerorder/customerorderdetailsmapper/oxgError FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [3] directory = orderprocessing/customerorder/customerorderdetailsmapper/vkdAndVfw FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [4] directory = orderprocessing/customerorder/customerorderdetailsmapper/vfwOrder FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [5] directory = orderprocessing/customerorder/customerorderdetailsmapper/qualityCallCancelled FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [6] directory = orderprocessing/customerorder/customerorderdetailsmapper/newCustomerRhvVkdTrackingComplete FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [7] directory = orderprocessing/customerorder/customerorderdetailsmapper/existingCustomerMhv FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [8] directory = orderprocessing/customerorder/customerorderdetailsmapper/existingCustomerRhvVfw FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [9] directory = orderprocessing/customerorder/customerorderdetailsmapper/multiStackOrder FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [10] directory = orderprocessing/customerorder/customerorderdetailsmapper/oxgOrder FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [11] directory = orderprocessing/customerorder/customerorderdetailsmapper/fallbackOrder FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [12] directory = orderprocessing/customerorder/customerorderdetailsmapper/fiberRolloutOrder FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [13] directory = orderprocessing/customerorder/customerorderdetailsmapper/existingCustomerRhvOrderSplit FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [14] directory = orderprocessing/customerorder/customerorderdetailsmapper/vfwRetry FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [15] directory = orderprocessing/customerorder/customerorderdetailsmapper/newCustomerRhvVfwTrackingComplete FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [16] directory = orderprocessing/customerorder/customerorderdetailsmapper/multiStackOrderRhv FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [17] directory = orderprocessing/customerorder/customerorderdetailsmapper/existingCustomerRhvVkd FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [18] directory = orderprocessing/customerorder/customerorderdetailsmapper/qualityCallPaused FAILED
+    java.lang.AssertionError at CustomerOrderDetailsM

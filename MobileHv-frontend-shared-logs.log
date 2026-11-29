@@ -1,0 +1,1457 @@
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv (IAANUB-652-the-whole-fallback-dashboard-task %=)$ pnpm --dir shared test
+Error:   × canonicalizing the `--dir` argument: shared
+  ╰─▶ No such file or directory (os error 2)
+
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv (IAANUB-652-the-whole-fallback-dashboard-task %=)$ cd /home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task %=)$ pnpm test
+$ vitest run
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v5.1.1 /home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared
+
+ ✓ src/components/dashboard/test/customerOrderColorPolicy.test.ts (99 tests) 31ms
+ ❯ src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx (0 test)
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/DashboardOrderNumberTrackingInfo.test.tsx (76 tests | 1 failed) 193ms
+   ❯ the DashboardOrderNumberTrackingInfo component (76)
+     ✓ renders for overall state SUCCESS and stack state STACK_COMPLETE the correct background color green 32ms
+     ✓ renders for overall state PROCESSING and stack state STACK_PENDING the correct background color yellow 4ms
+     ✓ renders for overall state PROCESSING and stack state STACK_PROCESSING the correct background color green 3ms
+     ✓ renders for overall state ON_HOLD and stack state STACK_PENDING the correct background color yellow 3ms
+     ✓ renders for overall state CANCELLED and stack state STACK_CANCELLED the correct background color red 3ms
+     ✓ renders for overall state E_RETRY and stack state E_FINAL the correct background color red 2ms
+     ✓ renders for overall state E_FINAL and stack state E_FINAL the correct background color red 2ms
+     ✓ renders for overall state E_FALLBACK and stack state E_FINAL the correct background color red 2ms
+     ✓ renders for overall state E_FALLBACK and stack state STACK_UNDEFINED the correct background color grey 2ms
+     ✓ renders for overall state TRACKED and stack state STACK_PENDING the correct background color yellow 2ms
+     ✓ renders for overall state TRACKED and stack state STACK_PROCESSING the correct background color green 2ms
+     ✓ renders for overall state TRACKED and stack state STACK_MANUAL the correct background color orange 1ms
+     ✓ renders background color green whenever there is an order id 1ms
+     ✓ keeps an unnotified E_FINAL failure red regardless of overall state PROCESSING 2ms
+     ✓ keeps an unnotified E_FINAL failure red regardless of overall state E_RETRY 2ms
+     ✓ keeps an unnotified E_FINAL failure red regardless of overall state E_FALLBACK 1ms
+     ✓ keeps an unnotified E_FINAL failure red regardless of overall state TRACKED_FB 2ms
+     ✓ keeps an unnotified E_FINAL failure red regardless of overall state E_FINAL 3ms
+     ✓ keeps an already-notified Cable fallback orange during overall state PROCESSING 1ms
+     ✓ keeps an already-notified Cable fallback orange during overall state E_RETRY 2ms
+     ✓ keeps an already-notified Cable fallback orange during overall state E_FALLBACK 2ms
+     ✓ keeps an already-notified Cable fallback orange during overall state TRACKED_FB 2ms
+     ✓ keeps an already-notified Cable fallback orange during overall state E_FINAL 2ms
+     ✓ renders the correct text Vodafone-ID112233 for overall state TRACKED and stack state STACK_COMPLETE for oxg 2ms
+     ✓ renders the correct text Vodafone-ID223344455 for overall state SUCCESS and stack state STACK_COMPLETE for oxg 2ms
+     ✓ renders the correct text Wird prozessiert. for overall state E_RETRY and stack state E_RETRY for oxg 1ms
+     ✓ renders the correct text for oxg submission errors (overall state E_FINAL) 3ms
+     ✓ renders the correct text for oxg submission errors (overall state E_FINAL) 2ms
+     ✓ renders the correct text for oxg submission errors (overall state E_FINAL) 2ms
+     ✓ renders the correct text for oxg submission errors (overall state E_FINAL) 2ms
+     ✓ renders the correct text for oxg submission errors (overall state E_FINAL) 2ms
+     ✓ renders the correct text for oxg submission errors (overall state E_FINAL) 2ms
+     ✓ renders the correct text for oxg submission errors (overall state E_FINAL) 2ms
+     ✓ renders the correct text for oxg submission errors (overall state E_FINAL) 2ms
+     ✓ renders the correct text for oxg submission errors with address ids (overall state E_FINAL) 2ms
+     ✓ renders the correct text for oxg submission errors with address ids (overall state E_FINAL) 2ms
+     ✓ renders the correct text for oxg submission errors with address ids (overall state E_FINAL) 5ms
+     ✓ renders the correct text for oxg submission errors with address ids (overall state E_FINAL) 12ms
+     ✓ renders the correct text for oxg submission errors with address ids (overall state E_FINAL) 2ms
+     ✓ renders multiple plates for multiple oxg submission errors (overall state E_FINAL) 11ms
+     ✓ renders the fallback text for stack state STACK_UNDEFINED and overall state E_FALLBACK 1ms
+     ✓ renders 'Doppelte Bestellung erkannt.' for stack state DUPLICATE and overall state TRACKED 1ms
+     ✓ renders the correct order number label Weborder-ID for stack cable 1ms
+     ✓ renders the correct order number label ARC-Nr. for stack dsl 1ms
+     ✓ renders the correct order number label Mobile-ID for stack mobile 1ms
+     ✓ renders the correct order number label Vodafone-ID for stack oxg_permission_sales 1ms
+     ✓ renders the correct order number label PRE-Nr. for stack prefiber 1ms
+     ✓ renders the weborderId for Unity orders with status STACK_MANUAL 1ms
+     ✓ renders 'unbekannt' order id if it's empty but should be still shown for the specific status 1ms
+     ✓ renders only the fallback reentered text for cable 1ms
+     ✓ renders only the fallback reentered text for dsl without showing order number 1ms
+     ✓ renders fallback reentered text with reenteredData key-value pairs for dsl 1ms
+     ✓ shows only main ARC in the DSL reentry row, not the separate InterimDSL ARC 2ms
+     ✓ labels a saved InterimDSL ARC as ARC-Nr. on its own DSL row 2ms
+     × shows the independently reentered InterimDSL PRE on its own DSL row 10ms (retry x1)
+     ✓ renders fallback reentered text with reenteredData for prefiber 1ms
+     ✓ renders a present order id independent of the stack state E_FINAL 1ms
+     ✓ renders a present order id independent of the stack state E_RETRY 1ms
+     ✓ renders a present order id independent of the stack state NO_ORDER 1ms
+     ✓ renders a present order id independent of the stack state STACK_PENDING 1ms
+     ✓ renders a present order id independent of the stack state STACK_MANUAL 1ms
+     ✓ renders a present order id independent of the stack state STACK_PROCESSING 1ms
+     ✓ renders a present order id independent of the stack state STACK_COMPLETE 1ms
+     ✓ renders a present order id independent of the stack state STACK_FAILED 1ms
+     ✓ renders a present order id independent of the stack state STACK_CANCELLED 2ms
+     ✓ renders a present order id independent of the stack state STACK_UNDEFINED 2ms
+     ✓ renders a present order id independent of the stack state PREFIBER_OPT_IN_PENDING 2ms
+     ✓ renders a present order id independent of the stack state DUPLICATE 2ms
+     ✓ renders a present order id independent of the stack state STACK_CABLE_AWOP_FAIL 1ms
+     ✓ renders a present order id independent of the stack state STACK_VKD_READY 2ms
+     ✓ renders a present order id independent of the stack state STACK_VFW_KSC 2ms
+     ✓ renders a present order id independent of the stack state STACK_VFW_CHECK 1ms
+     ✓ renders a present order id independent of the stack state STACK_VFW_ARCHIVED 1ms
+     ✓ renders a present order id independent of the stack state E_REJECTED 1ms
+     ✓ renders a present order id independent of the stack state SUCCESS 1ms
+     ✓ renders a present order id independent of the stack state UNDEFINED 1ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderOverallInfo/test/OrderOverallInfo.test.tsx (30 tests) 106ms
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx (126 tests | 8 failed) 782ms
+   ❯ the DashboardBackendTrackingInfo component - Cable stack (126)
+     × shows completed reentry instead of stale VFW cancellation and VKD processing 42ms (retry x1)
+     ✓ shows only reentered Workorder IDs without customer number or stale VKD/VFW status 108ms
+     ✓ shows only nonempty reentered Cable values 20ms
+     × omits unrequested Cable customer number when Workorder IDs are missing 8ms (retry x1)
+     ✓ in the VFW case (67)
+       ✓ renders for status SUCCESS the correct cable backend processing color green 4ms
+       ✓ renders for status PROCESSING the correct cable backend processing color yellow 2ms
+       ✓ renders for status UM_MANUAL the correct cable backend processing color orange 2ms
+       ✓ renders for status UM_CANCEL the correct cable backend processing color red 2ms
+       ✓ renders the correct labels and backend tracking texts for um orders with ume_backend_order_status SUCCESS 27ms
+       ✓ renders the correct labels and backend tracking texts for um orders with ume_backend_order_status PROCESSING 39ms
+       ✓ renders the correct labels and backend tracking texts for um orders with ume_backend_order_status UM_MANUAL 26ms
+       ✓ renders 'Wartet auf Bearbeitung' if the vfw submission status is PENDING 2ms
+       ✓ renders for cancellation reason CANCELLATION_AFTER_REVOKATION_PERIOD the correct cancellation text Storniert (Storno nach Widerruffrist) 1ms
+       ✓ renders for cancellation reason CANCELLATION the correct cancellation text Storniert (Widerruf) 2ms
+       ✓ renders for cancellation reason CUSTOMER_DECEASED the correct cancellation text Storniert (Kund:in verstorben) 1ms
+       ✓ renders for cancellation reason CHANGE_IN_MARITAL_STATUS the correct cancellation text Storniert (Todesfall / Änderung Familienname) 1ms
+       ✓ renders for cancellation reason CORRECTION_UM_FOLLOW_UP_ORDER the correct cancellation text Storniert (Korrektur - Folgeauftrag) 2ms
+       ✓ renders for cancellation reason CORRECTION_KD_FOLLOW_UP_ORDER the correct cancellation text Storniert (Korrektur - Folgeauftrag) 1ms
+       ✓ renders for cancellation reason CANCELLATION_REVOKATION the correct cancellation text Storniert (Rücknahme Kündigung) 1ms
+       ✓ renders for cancellation reason CANCELLATION_REVOKATION_AND_CONTRACT_RENEWAL the correct cancellation text Storniert (Rückname Kündigung und Vertragsverlängerung) 2ms
+       ✓ renders for cancellation reason CANCELLATION_REVOCATION_AND_CHANGE_OF_CONTRACT the correct cancellation text Storniert (Rücknahme Kündigung und Auftragsänderung) 1ms
+       ✓ renders for cancellation reason BACKCHANNEL_NOT_AVAILABLE the correct cancellation text Storniert (Rückkanal nicht verfügbar) 4ms
+       ✓ renders for cancellation reason SERVICING_NOT_POSSIBLE the correct cancellation text Storniert (Handset/Service nicht möglich) 1ms
+       ✓ renders for cancellation reason CANCELLATION_OUT_OF_GOODWILL the correct cancellation text Storniert (Kulanz) 3ms
+       ✓ renders for cancellation reason CORRECTION_CUSTOMER_ACCOUNT the correct cancellation text Storniert (Korrektur Kundenkonto) 2ms
+       ✓ renders for cancellation reason REMODELING_TOO_EXPENSIVE the correct cancellation text Storniert (Umbau zu teuer) 2ms
+       ✓ renders for cancellation reason CUSTOMER_DENIES_REMODELING the correct cancellation text Storniert (Kund:in mit Umbaumaßnahmen nicht einverstanden) 2ms
+       ✓ renders for cancellation reason OWNER_DENIES_INSTALLATION the correct cancellation text Storniert (Eigentümer:in verweigert Installation) 2ms
+       ✓ renders for cancellation reason OUTLET_NOT_NE3_OR_NE4 the correct cancellation text Storniert (SAT Anlage, anderer NE 3/4) 1ms
+       ✓ renders for cancellation reason INADEQUATE_ADVICE_TOO_HIGH the correct cancellation text Storniert (Falschberatung) 29ms
+       ✓ renders for cancellation reason INADEQUATE_ADVICE_HAS_ISDN the correct cancellation text Storniert (Falschberatung) 2ms
+       ✓ renders for cancellation reason INADEQUATE_ADVICE_FEE the correct cancellation text Storniert (Falschberatung) 1ms
+       ✓ renders for cancellation reason PRODUCT_NOT_AVAILABLE the correct cancellation text Storniert (Produkt nicht verfügbar) 2ms
+       ✓ renders for cancellation reason DILAPIDATED_MAIN_BUILDING_DISPATCH the correct cancellation text Storniert (Marode Hausverteileranlage) 1ms
+       ✓ renders for cancellation reason MINIMUM_CONTRACT_DURATION the correct cancellation text Storniert (Mindestvertragslaufzeit) 2ms
+       ✓ renders for cancellation reason PORTING_TAKES_TOO_LONG the correct cancellation text Storniert (Portierung zu lange) 2ms
+       ✓ renders for cancellation reason NO_ORDER the correct cancellation text Storniert (Kein Auftrag erteilt) 3ms
+       ✓ renders for cancellation reason WRITTEN_CANCELLATION_NO_REASON the correct cancellation text Storniert (Kund:in hat schriftlich storniert) 1ms
+       ✓ renders for cancellation reason CUSTOMER_UNREACHABLE the correct cancellation text Storniert (Kund:in nicht erreicht / Keine Rückinfo) 2ms
+       ✓ renders for cancellation reason DUPLICATE_ORDER the correct cancellation text Storniert (Doppelter Auftrag) 1ms
+       ✓ renders for cancellation reason DISCONTENT_WITH_SERVICE the correct cancellation text Storniert (Unzufrieden mit Service) 2ms
+       ✓ renders for cancellation reason PRODUCT_TOO_EXPENSIVE the correct cancellation text Storniert (Produkt zu teuer) 1ms
+       ✓ renders for cancellation reason UNPAID_ACCESSORIES the correct cancellation text Storniert (Kaufzubehör nicht bezahlt) 2ms
+       ✓ renders for cancellation reason BUSINESS_TO_BUSINESS_NO_INFORMATION the correct cancellation text Storniert (B2B ohne Information) 1ms
+       ✓ renders for cancellation reason FINANCING_DENIED the correct cancellation text Storniert (Abgelehnt Finanzierung) 1ms
+       ✓ renders for cancellation reason FINANCING_REVOKED the correct cancellation text Storniert (Abgelehnt Finanzierung) 1ms
+       ✓ renders for cancellation reason FRAUDULENT_ORDER the correct cancellation text Storniert (Fraud) 1ms
+       ✓ renders for cancellation reason REVOKATION_SPECIAL_ORDER the correct cancellation text Storniert (Storno Spezialauftrag) 1ms
+       ✓ renders for cancellation reason CANCELLATION_CM_ACTIVITY the correct cancellation text Storniert 1ms
+       ✓ renders for cancellation reason DEPOSIT_DENIED the correct cancellation text Storniert (Kaution nicht bezahlt) 1ms
+       ✓ renders for cancellation reason DEPOSIT_NOT_PAID the correct cancellation text Storniert (Kaution nicht bezahlt) 1ms
+       ✓ renders for cancellation reason LOCATION_DISSOLVED the correct cancellation text Storniert 1ms
+       ✓ renders for cancellation reason IMMEDIATE_CANCELLATION the correct cancellation text Storniert 1ms
+       ✓ renders for cancellation reason COMET_ORDER_CANCELLED the correct cancellation text Storniert 1ms
+       ✓ renders for cancellation reason OFFER_NOT_ACCEPTED the correct cancellation text Storniert (Angebot nicht angenommen) 1ms
+       ✓ renders for cancellation reason CONTRACT_SUMMARY_NOT_CONFIRMED the correct cancellation text Storniert (Vertragszusammenfassung nicht bestätigt) 1ms
+       ✓ renders for cancellation reason OPEN_PAYMENTS the correct cancellation text Storniert (Kund:in hat offenen Saldo) 2ms
+       ✓ renders for cancellation reason INCOMPLETE_CUSTOMER_DATA the correct cancellation text Storniert (Kundendaten unvollständig) 1ms
+       ✓ renders for cancellation reason CUSTOMER_CANCELLED the correct cancellation text Storniert (Kund:in hat widerrufen) 1ms
+       ✓ renders for cancellation reason ORDER_MANUALLY_ENTERED the correct cancellation text Storniert (Auftrag manuell eingestellt) 1ms
+       ✓ renders for cancellation reason INCORRECT_BANK_DATA the correct cancellation text Storniert (Bankdaten fehlerhaft) 1ms
+       ✓ renders for cancellation reason NO_CABLE_CONNECTION the correct cancellation text Storniert (Kein Kabelanschluss, kein Auftrag) 1ms
+       ✓ renders for cancellation reason STREET_NOT_IN_SYSTEM the correct cancellation text Storniert (Straße nicht im System) 1ms
+       ✓ renders for cancellation reason INCORRECT_HOUSE_NUMBER the correct cancellation text Storniert (Hausnummer fehlerhaft) 1ms
+       ✓ renders for cancellation reason RELOCATION the correct cancellation text Storniert (Umzug) 1ms
+       ✓ renders for cancellation reason REACTIVATION_BY_MEMO the correct cancellation text Storniert (Reaktivierung per MEMO) 1ms
+       ✓ renders for cancellation reason CUSTOMER_ALREADY_ACTIVE the correct cancellation text Storniert (Kund:in ist bereits aktiv) 1ms
+       ✓ renders for cancellation reason CUSTOMER_ORDERED_ON_PHONE the correct cancellation text Storniert (Kund:in hat telefonisch bestellt) 1ms
+       ✓ renders for cancellation reason CONTRACT_ENTERED_IN_POWER_ON the correct cancellation text Storniert (Vertragseingabe in PowerON) 1ms
+       ✓ renders for cancellation reason OTHER_UME the correct cancellation text Storniert (Sonstiges) 1ms
+       ✓ renders a pending order number if no workorder number present 13ms
+     ❯ in the VKD case (46)
+       ✓ renders for status SUCCESS the correct cable backend processing color green 1ms
+       ✓ renders for status STACK_COMPLETE the correct cable backend processing color green 1ms
+       ✓ renders for status STACK_PENDING the correct cable backend processing color yellow 1ms
+       ✓ renders for status STACK_PROCESSING the correct cable backend processing color yellow 1ms
+       ✓ renders for status STACK_MANUAL the correct cable backend processing color orange 1ms
+       ✓ renders for status STACK_CABLE_AWOP_FAIL the correct cable backend processing color red 1ms
+       ✓ renders for status STACK_CANCELLED the correct cable backend processing color red 1ms
+       ✓ renders for status NO_ORDER the correct cable backend processing color grey 6ms
+       ✓ renders for status OPEN the correct cable backend status text In Bearbeitung 2ms
+       ✓ renders for status ERROR the correct cable backend status text In Prüfung 13ms
+       ✓ renders for status MANUAL the correct cable backend status text In Prüfung 6ms
+       ✓ renders for status WAIT the correct cable backend status text In Prüfung 3ms
+       ✓ renders for status INSPECT the correct cable backend status text In Prüfung 1ms
+       ✓ renders for status NEW the correct cable backend status text Wartet auf Bearbeitung 1ms
+       ✓ renders for status REJECT the correct cable backend status text Storniert 1ms
+       ✓ for submission state STACK_PENDING renders the string 'Wartet auf Bearbeitung' 1ms
+       × for status READY renders the correct labels for the backend tracking details table 37ms (retry x1)
+       ✓ renders for backend order status ready the correct workorderNumbers 17ms
+       ✓ renders for backend order status ready the correct workorderNumbers 16ms
+       ✓ renders for backend order status ready the correct workorderNumbers 25ms
+       ✓ renders for backend order status ready the correct workorderNumbers 11ms
+       ✓ renders for backend order status ready the correct workorderNumbers 10ms
+       ✓ renders for backend order status ready the correct orderProcessingStatus SELFINSTALL 14ms
+       ✓ renders for backend order status ready the correct orderProcessingStatus TECHNICIAN 12ms
+       ✓ renders for backend order status ready the correct orderProcessingStatus WAITING_BUV 12ms
+       ✓ renders for backend order status ready the correct orderProcessingStatus WAITING_VVM 7ms
+       ✓ renders for backend order status ready the correct orderProcessingStatus  11ms
+       × renders for backend order status ready and the vkdActivationStatus true the text "Ja" 29ms (retry x1)
+       × renders for backend order status ready and the vkdActivationStatus false the text "Nein" 18ms (retry x1)
+       ✓ renders for cancellation reason "NEW_CONTRACT" the correct cancellation text "Storniert (Kund:in wünscht Anpassung des Vertrags. Berate Kund:in erneut und erfasse den Auftrag neu.)" 1ms
+       ✓ renders for cancellation reason "CUSTOMER_DOES_NOT_WANT_ORDER" the correct cancellation text "Storniert (Kund:in hat sich gegen den Auftrag entschieden. Der Auftrag wurde storniert.)" 1ms
+       ✓ renders for cancellation reason "WRONG_PHONE_NUMBER" the correct cancellation text "Storniert (Die hinterlegte Rufnummer ist fehlerhaft. Der Auftrag muss erneut erfasst werden.)" 1ms
+       ✓ renders for cancellation reason "QUALITY_FAILURE" the correct cancellation text "Storniert (Der aufgenommene Auftrag entsprach nicht den Vodafone-Qualitätsstandards und wurde im System storniert.)" 1ms
+       ✓ renders for cancellation reason "CUSTOMER_ALREADY_EXISTS" the correct cancellation text "Storniert (Es ist bereits ein aktiver Vertrag für diese: Kund:in vorhanden.)" 1ms
+       ✓ renders for cancellation reason "UNKNOWN" the correct cancellation text "Storniert" 1ms
+       ✓ renders for cancellation reason "ORDER_ALREADY_EXISTS" the correct cancellation text "Storniert (Auftrag wurde bereits erfasst.)" 1ms
+       ✓ renders for cancellation reason "MISSING_DATA" the correct cancellation text "Storniert (Auftragsdaten sind nicht vollständig.)" 1ms
+       ✓ renders for cancellation reason "NO_TECHNICAL_SUPPLY" the correct cancellation text "Storniert (Auftrag kann für dieses Objekt nicht weiterverarbeitet werden.)" 1ms
+       ✓ renders for cancellation reason "OTHER" the correct cancellation text "Storniert (Kontaktiere für nähere Infos den Vertriebspartner-Support: 0172-12 44 44.)" 1ms
+       ✓ renders for cancellation reason "CUSTOMER_CANCELLED_BEFORE_ACTIVATION" the correct cancellation text "Storniert (Kund:in hat im Nachgang den Auftrag widerrufen. Der Auftrag wurde deswegen storniert.)" 1ms
+       ✓ renders for cancellation reason "NEEDS_CUSTOMER_FEEDBACK" the correct cancellation text "Storniert (Auftrag kann noch nicht weiterverarbeitet werden. Rückmeldung von Kund:in ausstehend.)" 1ms
+       ✓ renders for cancellation reason "AWOP_CANCELLATION" the correct cancellation text "Storniert (Der aufgenommene Auftrag wurde aus unternehmerischen Gründen abgelehnt.)" 1ms
+       ✓ renders for cancellation reason "DUPLICATE_ORDER" the correct cancellation text "Storniert (Doppelter Auftrag)" 1ms
+       ✓ renders for cancellation reason "FINANCING_DENIED" the correct cancellation text "Storniert (Abgelehnt Finanzierung)" 1ms
+       ✓ renders for cancellation reason "LOCATION_DISSOLVED" the correct cancellation text "Storniert" 1ms
+       ✓ renders for cancellation reason "undefined" the correct cancellation text "Storniert" 1ms
+     ❯ in the combined UME+KUD case (2)
+       ✓ renders processing info with section headers for both backends 1ms
+       × renders tracking info with section headers for both backends 40ms (retry x1)
+     ✓ for orders without detailed tracking info (4)
+       ✓ renders for status STACK_UNDEFINED an empty plate with color grey 2ms
+       ✓ renders for status STACK_PENDING an empty plate with color yellow 1ms
+       ✓ renders for status STACK_COMPLETE an empty plate with color green 1ms
+       ✓ renders for status STACK_FAILED an empty plate with color red 1ms
+     ❯ conditional rendering of 'Abgeschlossen' row (3)
+       × renders 'Abgeschlossen: Ja' when activationStatus is true 24ms (retry x1)
+       × renders 'Abgeschlossen: Nein' when activationStatus is false 21ms (retry x1)
+       ✓ does not render 'Abgeschlossen' row when activationStatus is undefined 11ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/test/DashboardOrderTracking.test.tsx (17 tests) 254ms
+ ✓ src/utils/test/htmlHelpers.test.tsx (18 tests) 163ms
+ ✓ src/components/dashboard/dashboardDetailedView/dashboardOrderBasket/test/DashboardOrderBasket.test.tsx (13 tests) 185ms
+ ✓ src/domain/test/mobileSelectionDisplay.test.ts (6 tests) 5ms
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsMobile.test.tsx (14 tests | 2 failed) 228ms
+   ❯ the TrackingDetailsMobile component (14)
+     × shows reentry completed instead of stale mobile card cancellation 31ms (retry x1)
+     ✓ shows only Backoffice-entered activated PartnerCards, not other fields or stale tracking 101ms
+     ✓ renders zero recorded PartnerCards and omits missing identifiers 12ms
+     × omits unrequested Mobile identifiers when PartnerCards is missing 6ms (retry x1)
+     ✓ for status "STACK_COMPLETE" renders the mobile backend status text "Aktiviert and color green" 3ms
+     ✓ for status "STACK_PROCESSING" renders the mobile backend status text "In Bearbeitung and color yellow" 2ms
+     ✓ for status "STACK_PENDING" renders the mobile backend status text "Wartet auf Bearbeitung and color yellow" 2ms
+     ✓ for status "STACK_CANCELLED" renders the mobile backend status text "Storniert and color red" 2ms
+     ✓ for status "STACK_UNDEFINED" renders the mobile backend status text "Zustand unbekannt and color grey" 2ms
+     ✓ for status "NO_ORDER" renders the mobile backend status text " and color grey" 1ms
+     ✓ for status "STACK_CANCELLED" and mobileCards renders the correct card status and details 21ms
+     ✓ for status "STACK_COMPLETE" and mobileCards renders the correct card status and details 26ms
+     ✓ for status "STACK_PROCESSING" and mobileCards renders the correct card status and details 11ms
+     ✓ renders multiple main and partner card bubbles 7ms
+stderr | src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/test/OrderTrackingTableVFW.test.tsx > The OrderTrackingTableVFW component > renders only rows with a non-empty derived description
+Warning: Encountered two children with the same key, `2024-01-04T03:04:05.000Z`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+    at tbody
+    at table
+    at div
+    at OrderTrackingTable (/home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingTable.tsx:11:31)
+    at OrderTrackingTableVFW (/home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingTableVFW.tsx:19:70)
+
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/test/OrderTrackingTableVFW.test.tsx (27 tests) 333ms
+ ✓ src/components/general/input/test/MhvDateInput.test.tsx (15 tests) 201ms
+ ✓ src/domain/test/activationLetter.test.ts (16 tests) 8ms
+ ✓ src/components/general/input/test/MhvTimeInput.test.tsx (12 tests) 156ms
+ ❯ src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/test/TrackingDetailsMobile.test.tsx (0 test)
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/activationLetterPrint/test/ActivationLetterPrintIcon.test.tsx (10 tests) 139ms
+ ✓ src/components/general/input/test/MhvFileInput.test.tsx (8 tests) 172ms
+ ✓ src/components/general/input/test/MhvAutocomplete.test.tsx (8 tests) 147ms
+ ✓ src/utils/tests/print.test.ts (4 tests) 8ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/test/OrderTrackingLogisticsTable.test.tsx (10 tests) 245ms
+ ✓ src/components/dashboard/test/oslOverviewColors.test.ts (7 tests) 10ms
+ ✓ src/components/general/tariffFee/test/TariffFee.test.tsx (6 tests) 70ms
+ ✓ src/components/dashboard/dashboardCategoryIcons/test/DashboardCategoryIcons.test.tsx (16 tests) 67ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsDsl.test.tsx (15 tests) 197ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderOverallInfo/printButton/test/PrintUnsignedOrderDocumentsButton.test.tsx (7 tests) 134ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsOxgPermissionSales.test.tsx (17 tests) 47ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsPrefiber.test.tsx (13 tests) 207ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/test/OrderTrackingTableVKD.test.tsx (7 tests) 220ms
+ ✓ src/components/general/withLongTouch/test/WithLongTouch.test.tsx (5 tests) 43ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/dashboardCableBackendInfoIcon/test/DashboardCableBackendInfoIcon.test.tsx (4 tests) 108ms
+ ✓ src/components/dashboard/test/overviewBasketMembership.test.ts (3 tests) 5ms
+ ✓ src/utils/tests/bem.test.ts (11 tests) 6ms
+ ✓ src/components/general/loadingIndicator/test/LoadingIndicator.test.tsx (7 tests) 136ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/test/DashboardOrderStackHeadline.test.tsx (3 tests) 117ms
+ ✓ src/components/dashboard/dashboardDetailedView/headerSection/test/DashboardDetailsHeaderSection.test.tsx (6 tests) 77ms
+ ✓ src/components/dashboard/test/reenteredStatus.test.ts (6 tests) 4ms
+ ✓ src/components/general/input/test/MhvRadioButton.test.tsx (5 tests) 153ms
+ ✓ src/components/dashboard/test/dashboardColorPriority.test.ts (4 tests) 9ms
+ ✓ src/components/general/input/test/MhvButton.test.tsx (3 tests) 143ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/activationLetterPrint/test/ActivationLetterPrintError.test.tsx (3 tests) 38ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/test/OrderTrackingDetailsOverlay.test.tsx (3 tests) 131ms
+ ✓ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/reenteredDisplayData.test.ts (1 test) 3ms
+ ✓ src/components/general/segmentedSwitch/test/SegmentedSwitch.test.tsx (2 tests) 106ms
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ Failed Suites 2 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx [ src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx ]
+Error: Failed to resolve import "./TrackingDetailsCable.less" from "src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsCable.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsCable.tsx:1:7
+  1  |  import "./TrackingDetailsCable.less";
+     |          ^
+  2  |  import React from "react";
+  3  |  import { ORDER_STACKS } from "../../../../../api/types";
+ ❯ TransformPluginContext._formatLog ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:8865:39
+ ❯ TransformPluginContext.error ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:8862:14
+ ❯ resolveId ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:26552:18
+ ❯ ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:26651:23
+ ❯ TransformPluginContext.transform ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:26624:4
+ ❯ EnvironmentPluginContainer.transform ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:8636:14
+ ❯ loadAndTransform ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:20112:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/13]⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/test/TrackingDetailsMobile.test.tsx [ src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/test/TrackingDetailsMobile.test.tsx ]
+Error: Failed to resolve import "./TrackingDetailsMobile.less" from "src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsMobile.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsMobile.tsx:1:7
+  1  |  import "./TrackingDetailsMobile.less";
+     |          ^
+  2  |  import React from "react";
+  3  |  import { MOBILE_BACKEND_ORDER_STATUS, MOBILE_CARD_TYPES, ORDER_STACKS } from "../../../../../api/types";
+ ❯ TransformPluginContext._formatLog ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:8865:39
+ ❯ TransformPluginContext.error ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:8862:14
+ ❯ resolveId ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:26552:18
+ ❯ ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:26651:23
+ ❯ TransformPluginContext.transform ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:26624:4
+ ❯ EnvironmentPluginContainer.transform ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:8636:14
+ ❯ loadAndTransform ../node_modules/.pnpm/vite@8.3.8_@types+node@24.19.2_esbuild@0.28.2_jiti@2.7.0_less@4.9.1_supports-color@10.2.2__terser@5.51.2_yaml@2.9.1/node_modules/vite/dist/node/chunks/node.js:20112:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/13]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ Failed Tests 11 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/DashboardOrderNumberTrackingInfo.test.tsx > the DashboardOrderNumberTrackingInfo component > shows the independently reentered InterimDSL PRE on its own DSL row (initial run, 1st retry)
+AssertionError: expected 'Bestellung wurde nacherfasst.ARC-Nr.P…' to contain 'PRE-Nr.'
+
+Expected: "PRE-Nr."
+Received: "Bestellung wurde nacherfasst.ARC-Nr.PRE0987654321"
+
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/DashboardOrderNumberTrackingInfo.test.tsx:496:34
+    494|
+    495|     expect(getStatusPlateText()).toContain("Bestellung wurde nacherfasst.");
+    496|     expect(getStatusPlateText()).toContain("PRE-Nr.");
+       |                                  ^
+    497|     expect(getStatusPlateText()).toContain("PRE0987654321");
+    498|     expect(getStatusPlateText()).not.toContain("ARC-Nr.");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/13]⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx > the DashboardBackendTrackingInfo component - Cable stack > shows completed reentry instead of stale VFW cancellation and VKD processing (initial run, 1st retry)
+AssertionError: expected 'Erneut erfasst' to be 'Abgeschlossen' // Object.is equality
+
+Expected: "Abgeschlossen"
+Received: "Erneut erfasst"
+
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx:30:39
+     28|
+     29|     expect(test.getStatusPlateColor()).toBe("green");
+     30|     expect(test.getStatusPlateText()).toBe("Abgeschlossen");
+       |                                       ^
+     31|   });
+     32|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/13]⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx > the DashboardBackendTrackingInfo component - Cable stack > omits unrequested Cable customer number when Workorder IDs are missing (initial run, 1st retry)
+AssertionError: expected 'Erneut erfasst' to be 'Abgeschlossen' // Object.is equality
+
+Expected: "Abgeschlossen"
+Received: "Erneut erfasst"
+
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx:90:39
+     88|     });
+     89|
+     90|     expect(test.getStatusPlateText()).toBe("Abgeschlossen");
+       |                                       ^
+     91|     expect(test.getTableCellTexts()).toEqual([]);
+     92|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/13]⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx > the DashboardBackendTrackingInfo component - Cable stack > in the VKD case > for status READY renders the correct labels for the backend tracking details table (initial run, 1st retry)
+AssertionError: expected [ 'Status', 'Workorder-ID', …(2) ] to deeply equal [ 'Status', 'Workorder-ID', …(2) ]
+
+- Expected
++ Received
+
+  [
+    "Status",
+    "Workorder-ID",
+    "Bearbeitung",
+-   "Abgeschlossen",
++   "Aktiviert",
+  ]
+
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx:466:64
+    464|       });
+    465|
+    466|       expect(test.getTableCellTexts().map(([label]) => label)).toEqual([
+       |                                                                ^
+    467|         "Status",
+    468|         "Workorder-ID",
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/13]⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx > the DashboardBackendTrackingInfo component - Cable stack > in the VKD case > renders for backend order status ready and the vkdActivationStatus true the text "Ja" (initial run, 1st retry)
+AssertionError: expected [ [ 'Status', 'Abgeschlossen' ], …(3) ] to deep equally contain [ 'Abgeschlossen', 'Ja' ]
+
+- Expected
++ Received
+
+  [
++   [
++     "Status",
+      "Abgeschlossen",
++   ],
++   [
++     "Workorder-ID",
++     "",
++   ],
++   [
++     "Bearbeitung",
++     "",
++   ],
++   [
++     "Aktiviert",
+      "Ja",
++   ],
+  ]
+
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx:542:42
+    540|         });
+    541|
+    542|         expect(test.getTableCellTexts()).toContainEqual(["Abgeschlossen", text]);
+       |                                          ^
+    543|       }
+    544|     );
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/13]⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx > the DashboardBackendTrackingInfo component - Cable stack > in the VKD case > renders for backend order status ready and the vkdActivationStatus false the text "Nein" (initial run, 1st retry)
+AssertionError: expected [ [ 'Status', 'Abgeschlossen' ], …(3) ] to deep equally contain [ 'Abgeschlossen', 'Nein' ]
+
+- Expected
++ Received
+
+  [
++   [
++     "Status",
+      "Abgeschlossen",
++   ],
++   [
++     "Workorder-ID",
++     "",
++   ],
++   [
++     "Bearbeitung",
++     "",
++   ],
++   [
++     "Aktiviert",
+      "Nein",
++   ],
+  ]
+
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx:542:42
+    540|         });
+    541|
+    542|         expect(test.getTableCellTexts()).toContainEqual(["Abgeschlossen", text]);
+       |                                          ^
+    543|       }
+    544|     );
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/13]⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx > the DashboardBackendTrackingInfo component - Cable stack > in the combined UME+KUD case > renders tracking info with section headers for both backends (initial run, 1st retry)
+AssertionError: expected [ [ 'Status', 'Abgeschlossen' ], …(8) ] to strictly equal [ [ 'Status', 'Abgeschlossen' ], …(8) ]
+
+- Expected
++ Received
+
+@@ -30,9 +30,9 @@
+    [
+      "Bearbeitung",
+      "Bereit für Selbstinstallation",
+    ],
+    [
+-     "Abgeschlossen",
++     "Aktiviert",
+      "Nein",
+    ],
+  ]
+
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx:664:40
+    662|         expect.stringMatching(/^Kabelunabhängige Dienste/u)
+    663|       ]);
+    664|       expect(test.getTableCellTexts()).toStrictEqual([
+       |                                        ^
+    665|         ["Status", "Abgeschlossen"],
+    666|         ["Region", "UME-NRW"],
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/13]⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx > the DashboardBackendTrackingInfo component - Cable stack > conditional rendering of 'Abgeschlossen' row > renders 'Abgeschlossen: Ja' when activationStatus is true (initial run, 1st retry)
+AssertionError: expected [ [ 'Status', 'Abgeschlossen' ], …(3) ] to deep equally contain [ 'Abgeschlossen', 'Ja' ]
+
+- Expected
++ Received
+
+  [
++   [
++     "Status",
+      "Abgeschlossen",
++   ],
++   [
++     "Workorder-ID",
++     "",
++   ],
++   [
++     "Bearbeitung",
++     "",
++   ],
++   [
++     "Aktiviert",
+      "Ja",
++   ],
+  ]
+
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx:709:40
+    707|         tariffs: [{ tariffName: "tariffname", productId: "ID1" }]
+    708|       });
+    709|       expect(test.getTableCellTexts()).toContainEqual(["Abgeschlossen", "Ja"]);
+       |                                        ^
+    710|     });
+    711|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/13]⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx > the DashboardBackendTrackingInfo component - Cable stack > conditional rendering of 'Abgeschlossen' row > renders 'Abgeschlossen: Nein' when activationStatus is false (initial run, 1st retry)
+AssertionError: expected [ [ 'Status', 'Abgeschlossen' ], …(3) ] to deep equally contain [ 'Abgeschlossen', 'Nein' ]
+
+- Expected
++ Received
+
+  [
++   [
++     "Status",
+      "Abgeschlossen",
++   ],
++   [
++     "Workorder-ID",
++     "",
++   ],
++   [
++     "Bearbeitung",
++     "",
++   ],
++   [
++     "Aktiviert",
+      "Nein",
++   ],
+  ]
+
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx:722:40
+    720|         tariffs: [{ tariffName: "tariffname", productId: "ID1" }]
+    721|       });
+    722|       expect(test.getTableCellTexts()).toContainEqual(["Abgeschlossen", "Nein"]);
+       |                                        ^
+    723|     });
+    724|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/13]⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsMobile.test.tsx > the TrackingDetailsMobile component > shows reentry completed instead of stale mobile card cancellation (initial run, 1st retry)
+AssertionError: expected 'Erneut erfasst' to be 'Aktiviert' // Object.is equality
+
+Expected: "Aktiviert"
+Received: "Erneut erfasst"
+
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsMobile.test.tsx:31:39
+     29|
+     30|     expect(test.getStatusPlateColor()).toBe("green");
+     31|     expect(test.getStatusPlateText()).toBe("Aktiviert");
+       |                                       ^
+     32|     expect(test.getTableCellTexts()).toEqual([]);
+     33|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/13]⎯
+
+ FAIL  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsMobile.test.tsx > the TrackingDetailsMobile component > omits unrequested Mobile identifiers when PartnerCards is missing (initial run, 1st retry)
+AssertionError: expected 'Erneut erfasst' to be 'Aktiviert' // Object.is equality
+
+Expected: "Aktiviert"
+Received: "Erneut erfasst"
+
+ ❯ src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsMobile.test.tsx:108:39
+    106|     });
+    107|
+    108|     expect(test.getStatusPlateText()).toBe("Aktiviert");
+       |                                       ^
+    109|     expect(test.getTableCellTexts()).toEqual([]);
+    110|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/13]⎯
+
+
+ Test Files  5 failed | 38 passed (43)
+      Tests  11 failed | 652 passed (663)
+   Start at  18:37:04
+   Duration  12.31s (environment 49%, import 32%, tests 12%, transform 6%, worker 1%)
+
+Environment  jsdom was created 43 times · 21.48s total, 49% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+JUNIT report written to /home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/reports/vitest/junit.xml
+[ELIFECYCLE] Test failed. See above for more details.
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task %=)$ pnpm lint
+$ oxlint
+
+  × simple-import-sort(imports): Run autofix to sort these imports!
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx:1:1]
+  1 │ ╭─▶ import "./OrderTrackingDetailsOverlay.less";
+  2 │ │   import React, { ReactElement, useContext } from "react";
+  3 │ │   import { OrderDetailsContext } from "../../../../../../contexts/OrderDetailsContext";
+  4 │ │   import { ORDER_STACKS } from "../../../../../../api/types";
+  5 │ │   import { bemHelper } from "../../../../../../utils/bem";
+  6 │ │   import { ClickableIcon, ICON } from "../../../../../general/Icon";
+  7 │ │   import { useDetailedStackState } from "../../../../orderDetailsHooks";
+  8 │ │   import { isSuccessfullyReenteredWithoutTracking } from "../../../../reenteredStatus";
+  9 │ │   import { OrderTrackingLogisticsTable } from "./OrderTrackingLogisticsTable";
+ 10 │ │   import { OrderTrackingTableVFW } from "./OrderTrackingTableVFW";
+ 11 │ ╰─▶ import { OrderTrackingTableVKD } from "./OrderTrackingTableVKD";
+ 12 │     
+    ╰────
+
+  × simple-import-sort(imports): Run autofix to sort these imports!
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx:1:1]
+  1 │ ╭─▶ import "./OrderTrackingDetailsOverlay.less";
+  2 │ │   import { ReactElement, useContext } from "react";
+  3 │ │   import { OrderDetailsContext } from "../../../../../../contexts/OrderDetailsContext";
+  4 │ │   import { bemHelper } from "../../../../../../utils/bem";
+  5 │ │   import { ClickableIcon, ICON } from "../../../../../general/Icon";
+  6 │ │   import { ORDER_STACKS } from "../../../../../../api/types";
+  7 │ │   import { useDetailedStackState } from "../../../../orderDetailsHooks";
+  8 │ │   import { isSuccessfullyReenteredWithoutTracking } from "../../../../reenteredStatus";
+  9 │ │   import { OrderTrackingLogisticsTable } from "./OrderTrackingLogisticsTable";
+ 10 │ │   import { OrderTrackingTableVFW } from "./OrderTrackingTableVFW";
+ 11 │ ╰─▶ import { OrderTrackingTableVKD } from "./OrderTrackingTableVKD";
+ 12 │     
+    ╰────
+
+  × simple-import-sort(imports): Run autofix to sort these imports!
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/TrackingDetailsOxgPermissionSales.tsx:1:1]
+  1 │ ╭─▶ import { ReactElement } from "react";
+  2 │ │   import {
+  3 │ │     ORDER_STACKS,
+  4 │ │     OXG_BACKEND_ORDER_STATUS,
+  5 │ │     ORDER_SUBMISSION_STATES,
+  6 │ │     OrderSubmissionState
+  7 │ │   } from "../../../../../api/types";
+  8 │ │   import { Props } from "../../../../../utils/types";
+  9 │ │   import { ICON } from "../../../../general/Icon";
+ 10 │ │   import { OXG_ORDER_STATUS_TO_COLOR } from "../../../constants";
+ 11 │ │   import { DashboardStatusPlate } from "../../../dashboardStatusPlate/DashboardStatusPlate";
+ 12 │ │   import { useDetailedStackState } from "../../../orderDetailsHooks";
+ 13 │ ╰─▶ import { DASHBOARD_STATUS_COLORS } from "../../../types";
+ 14 │     
+    ╰────
+
+  × simple-import-sort(imports): Run autofix to sort these imports!
+   ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/dashboardDetailedView/orderTracking/OrderNumberTrackingInfo.logic.tsx:1:1]
+ 1 │ ╭─▶ import {
+ 2 │ │     ORDER_SUBMISSION_STATES,
+ 3 │ │     OrderStack,
+ 4 │ │     OrderOverallState,
+ 5 │ │     OrderSubmissionState
+ 6 │ │   } from "../../../../api/types";
+ 7 │ │   import { getStackOrderNumberEffectiveState } from "../../dashboardUtils";
+ 8 │ ╰─▶ import { useDetailedStackState } from "../../orderDetailsHooks";
+ 9 │     
+   ╰────
+
+  × simple-import-sort(imports): Run autofix to sort these imports!
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/dashboardDetailedView/orderTracking/DashboardOrderNumberTrackingInfo.tsx:1:1]
+  1 │ ╭─▶ import "./DashboardOrderNumberTrackingInfo.less";
+  2 │ │   import { ReactElement } from "react";
+  3 │ │   import {
+  4 │ │     FALLBACK_REPAIRABILITY_STATUS,
+  5 │ │     ORDER_OVERALL_STATES,
+  6 │ │     ORDER_STACKS,
+  7 │ │     ORDER_SUBMISSION_STATES,
+  8 │ │     OrderOverallState,
+  9 │ │     OrderStack,
+ 10 │ │     OrderSubmissionState
+ 11 │ │   } from "../../../../api/types";
+ 12 │ │   import { bemHelper } from "../../../../utils/bem";
+ 13 │ │   import { Maybe, Props } from "../../../../utils/types";
+ 14 │ │   import { ICON } from "../../../general/Icon";
+ 15 │ │   import { FALLBACK_CANCELLATION_REASON_TO_TEXT } from "../../constants";
+ 16 │ │   import { DashboardStatusPlate } from "../../dashboardStatusPlate/DashboardStatusPlate";
+ 17 │ │   import { isSuccessfullyReenteredWithoutTracking } from "../../reenteredStatus";
+ 18 │ │   import {
+ 19 │ │     formatReenteredDataLabel,
+ 20 │ │     isActualOrderNumber
+ 21 │ │   } from "../../dashboardUtils";
+ 22 │ │   import { getStackOrderNumberColor } from "../../customerOrderColorPolicy";
+ 23 │ │   import { DashboardStatusColor } from "../../types";
+ 24 │ │   import { useDetailedStackState, useOrderOverallState } from "../../orderDetailsHooks";
+ 25 │ │   import { useAdjustedStackState } from "./OrderNumberTrackingInfo.logic";
+ 26 │ ╰─▶ import { OxgSubmissionError } from "./OxgSubmissionError";
+ 27 │     
+    ╰────
+
+  × simple-import-sort(imports): Run autofix to sort these imports!
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/dashboardDetailedView/orderTracking/DashboardOrderTrackingStack.tsx:1:1]
+  1 │ ╭─▶ import "./DashboardOrderTrackingStack.less";
+  2 │ │   import { ReactElement, useContext } from "react";
+  3 │ │   import { ORDER_STACKS, OrderStack } from "../../../../api/types";
+  4 │ │   import { OrderDetailsContext } from "../../../../contexts/OrderDetailsContext";
+  5 │ │   import { bemHelper } from "../../../../utils/bem";
+  6 │ │   import { Props } from "../../../../utils/types";
+  7 │ │   import { DashboardCategoryIcons } from "../../dashboardCategoryIcons/DashboardCategoryIcons";
+  8 │ │   import { getLinkedInterimDslRequestColor } from "../../customerOrderColorPolicy";
+  9 │ │   import {
+ 10 │ │     useDetailedStackState,
+ 11 │ │     useIsTrackingForStackDisplayed
+ 12 │ │   } from "../../orderDetailsHooks";
+ 13 │ │   import { DashboardOrderNumberTrackingInfo } from "./DashboardOrderNumberTrackingInfo";
+ 14 │ │   import {
+ 15 │ │     DashboardOrderStackHeadline,
+ 16 │ │     getStackHeadlineId
+ 17 │ │   } from "./DashboardOrderStackHeadline";
+ 18 │ │   import { TrackingDetailsCable } from "./stackSpecificBackendTracking/TrackingDetailsCable";
+ 19 │ │   import { TrackingDetailsDsl } from "./stackSpecificBackendTracking/TrackingDetailsDsl";
+ 20 │ │   import { TrackingDetailsMobile } from "./stackSpecificBackendTracking/TrackingDetailsMobile";
+ 21 │ │   import { TrackingDetailsOxgPermissionSales } from "./stackSpecificBackendTracking/TrackingDetailsOxgPermissionSales";
+ 22 │ │   import { TrackingDetailsPrefiber } from "./stackSpecificBackendTracking/TrackingDetailsPrefiber";
+ 23 │ ╰─▶ import { useStackIcons } from "./useStackIcons";
+ 24 │     
+    ╰────
+
+  × eslint(no-eq-null): Do not use `null` comparisons without type-checking operators.
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/reenteredStatus.ts:19:6]
+ 18 │     stackState?.state === ORDER_SUBMISSION_STATES.STACK_COMPLETE &&
+ 19 │     (stackState.fallbackResolution?.resolution != null
+    ·      ─────────────────────────────────────────────────
+ 20 │       ? stackState.fallbackResolution.resolution === "REENTERED"
+    ╰────
+  help: Use '!==' to compare with null
+
+  × eslint(eqeqeq): Expected !== and instead saw !=
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/reenteredStatus.ts:19:48]
+ 18 │     stackState?.state === ORDER_SUBMISSION_STATES.STACK_COMPLETE &&
+ 19 │     (stackState.fallbackResolution?.resolution != null
+    ·                                                ──
+ 20 │       ? stackState.fallbackResolution.resolution === "REENTERED"
+    ╰────
+  help: Prefer !== operator
+
+  × simple-import-sort(imports): Run autofix to sort these imports!
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/dashboardDetailedView/orderTracking/test/DashboardOrderTracking.test.tsx:1:1]
+  1 │ ╭─▶ import { screen, within } from "@testing-library/react";
+  2 │ │   import {
+  3 │ │     DashboardCategory,
+  4 │ │     FALLBACK_REPAIRABILITY_STATUS,
+  5 │ │     DetailedStackStateDsl,
+  6 │ │     ORDER_OVERALL_STATES,
+  7 │ │     ORDER_STACKS,
+  8 │ │     ORDER_SUBMISSION_STATES,
+  9 │ │     PORTFOLIO_CATEGORIES
+ 10 │ │   } from "../../../../../api/types";
+ 11 │ │   import {
+ 12 │ │     CUSTOMER_STATUS,
+ 13 │ │     DetailedOrderState
+ 14 │ │   } from "../../../../../contexts/types";
+ 15 │ │   import { DashboardOrderCart } from "../../../../../domain/dashboard";
+ 16 │ │   import { HV_MODE } from "../../../../../domain/login";
+ 17 │ │   import { ComponentTest } from "../../../../../testUtils/renderUtils";
+ 18 │ │   import { renderWithDashboardContext } from "../../test/DashboardDetailsTestHelpers";
+ 19 │ ╰─▶ import { DashboardOrderTracking } from "../DashboardOrderTracking";
+ 20 │     
+    ╰────
+
+  × simple-import-sort(imports): Run autofix to sort these imports!
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/utils.ts:1:1]
+  1 │ ╭─▶ import {
+  2 │ │     ApiCancellationReason,
+  3 │ │     DetailedStackStateCable,
+  4 │ │     DetailedStackStatePrefiber,
+  5 │ │     ORDER_SUBMISSION_STATES,
+  6 │ │     PREFIBER_BACKEND_ORDER_STATUS,
+  7 │ │     PREFIBER_COMBINED_STATUS,
+  8 │ │     PrefiberCombinedStatus
+  9 │ │   } from "../../api/types";
+ 10 │ │   import { ServiceAddressWithoutId } from "../../domain/addresses";
+ 11 │ │   import { isSuccessfullyReenteredWithoutTracking } from "./reenteredStatus";
+ 12 │ │   import {
+ 13 │ │     CANCELLATION_REASONS,
+ 14 │ │     CANCELLATION_REASONS_BY_API_CODE,
+ 15 │ │     CancellationReason,
+ 16 │ │     UME_BACKEND_ORDER_STATUS_TO_COLOR,
+ 17 │ │     VKD_BACKEND_ORDER_STATUS_TO_COLOR
+ 18 │ │   } from "./constants";
+ 19 │ │   import { DASHBOARD_STATUS_COLORS, DashboardStatusColor } from "./types";
+ 20 │ ╰─▶ import { getOverallColor } from "./dashboardColorPriority";
+ 21 │     
+    ╰────
+
+  × simple-import-sort(imports): Run autofix to sort these imports!
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/customerOrderColorPolicy.ts:1:1]
+  1 │ ╭─▶ import {
+  2 │ │     DetailedStackState,
+  3 │ │     DetailedStackStateCable,
+  4 │ │     DetailedStackStateMobile,
+  5 │ │     DetailedStackStatePrefiber,
+  6 │ │     FALLBACK_REPAIRABILITY_STATUS,
+  7 │ │     ORDER_OVERALL_STATES,
+  8 │ │     ORDER_STACKS,
+  9 │ │     ORDER_SUBMISSION_STATES,
+ 10 │ │     OrderOverallState,
+ 11 │ │     OrderStack
+ 12 │ │   } from "../../api/types";
+ 13 │ │   import { getTransmissionColor } from "../../domain/dashboard";
+ 14 │ │   import { isOverviewStackIncluded, type OverviewBasketMembership } from "./overviewBasketMembership";
+ 15 │ │   import {
+ 16 │ │     DSL_BACKEND_ORDER_STATUS_TO_COLOR,
+ 17 │ │     ORDER_NUMBERS_BACKGROUND_COLORS,
+ 18 │ │     MOBILE_BACKEND_ORDER_STATUS_TO_COLOR,
+ 19 │ │     OXG_ORDER_STATUS_TO_COLOR
+ 20 │ │   } from "./constants";
+ 21 │ │   import {
+ 22 │ │     getStackOrderNumberEffectiveState,
+ 23 │ │     getOrderNumberBackgroundColor
+ 24 │ │   } from "./dashboardUtils";
+ 25 │ │   import { isSuccessfullyReenteredWithoutTracking } from "./reenteredStatus";
+ 26 │ │   import { getOverallColor } from "./dashboardColorPriority";
+ 27 │ │   import { DASHBOARD_STATUS_COLORS, DashboardStatusColor } from "./types";
+ 28 │ │   import {
+ 29 │ │     mapCableBackendStatusColor,
+ 30 │ │     mapPrefiberBackendOrderStatusToBackgroundColor
+ 31 │ ╰─▶ } from "./utils";
+ 32 │     
+    ╰────
+
+  × eslint(no-eq-null): Do not use `null` comparisons without type-checking operators.
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/overviewBasketMembership.ts:26:9]
+ 25 │     const entry = basket[stack];
+ 26 │     if (entry != null && !isRecord(entry)) return undefined;
+    ·         ─────────────
+ 27 │     membership[stack] = entry != null;
+    ╰────
+  help: Use '!==' to compare with null
+
+  × eslint(eqeqeq): Expected !== and instead saw !=
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/overviewBasketMembership.ts:26:15]
+ 25 │     const entry = basket[stack];
+ 26 │     if (entry != null && !isRecord(entry)) return undefined;
+    ·               ──
+ 27 │     membership[stack] = entry != null;
+    ╰────
+  help: Prefer !== operator
+
+  × eslint(no-eq-null): Do not use `null` comparisons without type-checking operators.
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/overviewBasketMembership.ts:27:25]
+ 26 │     if (entry != null && !isRecord(entry)) return undefined;
+ 27 │     membership[stack] = entry != null;
+    ·                         ─────────────
+ 28 │   }
+    ╰────
+  help: Use '!==' to compare with null
+
+  × eslint(eqeqeq): Expected !== and instead saw !=
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/overviewBasketMembership.ts:27:31]
+ 26 │     if (entry != null && !isRecord(entry)) return undefined;
+ 27 │     membership[stack] = entry != null;
+    ·                               ──
+ 28 │   }
+    ╰────
+  help: Prefer !== operator
+
+  × vitest(valid-expect): Async assertions must be awaited.
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/test/overviewBasketMembership.test.ts:30:21]
+ 29 │     const obsolete = pool.load("obsolete", async () => { order.push("obsolete"); return 0; }, () => false);
+ 30 │     const ignored = expect(obsolete).rejects.toThrow("Obsolete");
+    ·                     ────────────────────────────────────────────
+ 31 │     const foreground = pool.load("c", async () => { order.push("c"); return 3; }, () => true, true);
+    ╰────
+  help: Add `await` to your assertion.
+
+  × simple-import-sort(imports): Run autofix to sort these imports!
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/test/oslOverviewColors.test.ts:1:1]
+  1 │ ╭─▶ import {
+  2 │ │     ORDER_OVERALL_STATES,
+  3 │ │     ORDER_STACKS,
+  4 │ │     ORDER_SUBMISSION_STATES,
+  5 │ │     PREFIBER_COMBINED_STATUS
+  6 │ │   } from "../../../api/types";
+  7 │ │   import { getCustomerOrderSummaryColors } from "../customerOrderColorPolicy";
+  8 │ │   import { getOverallColor } from "../utils";
+  9 │ │   import {
+ 10 │ │     calculateOslBackendColor,
+ 11 │ │     calculateOslOrderNumberColor,
+ 12 │ │     calculateOslOverviewColors
+ 13 │ ╰─▶ } from "../oslOverviewColors";
+ 14 │     
+    ╰────
+
+  × simple-import-sort(imports): Run autofix to sort these imports!
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/test/customerOrderColorPolicy.test.ts:1:1]
+  1 │ ╭─▶ import {
+  2 │ │     ORDER_OVERALL_STATES,
+  3 │ │     ORDER_STACKS,
+  4 │ │     ORDER_SUBMISSION_STATES,
+  5 │ │     PREFIBER_COMBINED_STATUS
+  6 │ │   } from "../../../api/types";
+  7 │ │   import {
+  8 │ │     calculateStackIndicatorColors,
+  9 │ │     calculateStackRequestColor,
+ 10 │ │     calculateStackGroupColors,
+ 11 │ │     evaluateCustomerOrderColors,
+ 12 │ │     getCustomerOrderSummaryColors,
+ 13 │ │     getOuterBackendTrackingColor,
+ 14 │ │     getStackBackendColor,
+ 15 │ │     getStackOrderNumberColor,
+ 16 │ │     isDashboardStackIncluded
+ 17 │ │   } from "../customerOrderColorPolicy";
+ 18 │ ╰─▶ import { getOverallColor } from "../utils";
+ 19 │     
+    ╰────
+
+  × typescript(explicit-module-boundary-types): Missing return type on function
+   ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/overviewBasketRequestPool.ts:5:17]
+ 4 │  */
+ 5 │ export function createOverviewBasketRequestPool<T>(limit = 4) {
+   ·                 ───────────────────────────────
+ 6 │   let active = 0;
+   ╰────
+  help: Define an explicit return type for the function.
+
+Found 0 warnings and 19 errors.
+Finished in 251ms on 165 files with 167 rules using 8 threads.
+[ELIFECYCLE] Command failed with exit code 1.
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task %=)$ pnpm format:check
+$ oxfmt --check --threads=4
+Checking formatting...
+
+src/components/dashboard/customerOrderColorPolicy.ts (0ms)
+src/components/dashboard/dashboardColorPriority.ts (0ms)
+src/components/dashboard/dashboardDetailedView/orderOverallInfo/test/OrderOverallInfo.test.tsx (0ms)
+src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/dashboardCableBackendInfoIcon/DashboardCableBackendInfoIcon.less (0ms)
+src/components/dashboard/dashboardDetailedView/orderTracking/DashboardOrderNumberTrackingInfo.tsx (0ms)
+src/components/dashboard/dashboardDetailedView/orderTracking/DashboardOrderTrackingStack.tsx (0ms)
+src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/TrackingDetailsCable.tsx (0ms)
+src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/TrackingDetailsMobile.tsx (0ms)
+src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/TrackingDetailsOxgPermissionSales.tsx (0ms)
+src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/reenteredDisplayData.ts (0ms)
+src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/DashboardOrderNumberTrackingInfo.test.tsx (0ms)
+src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx (0ms)
+src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/TrackingDetailsDsl.test.tsx (0ms)
+src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/test/reenteredDisplayData.test.ts (0ms)
+src/components/dashboard/dashboardDetailedView/orderTracking/test/DashboardOrderTracking.test.tsx (0ms)
+src/components/dashboard/dashboardUtils.ts (0ms)
+src/components/dashboard/orderDetailsHooks.ts (0ms)
+src/components/dashboard/oslOverviewColors.ts (0ms)
+src/components/dashboard/overviewBasketMembership.ts (0ms)
+src/components/dashboard/overviewBasketRequestPool.ts (0ms)
+src/components/dashboard/reenteredStatus.ts (0ms)
+src/components/dashboard/test/customerOrderColorPolicy.test.ts (1ms)
+src/components/dashboard/test/dashboardColorPriority.test.ts (0ms)
+src/components/dashboard/test/oslOverviewColors.test.ts (0ms)
+src/components/dashboard/test/overviewBasketMembership.test.ts (0ms)
+src/components/dashboard/test/reenteredStatus.test.ts (0ms)
+
+Format issues found in above 26 files. Run without `--check` to fix.
+Finished in 8ms on 215 files using 4 threads.
+[ELIFECYCLE] Command failed with exit code 1.
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task %=)$ pnpm tsc
+$ tsc -b
+src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx:9:45 - error TS2307: Cannot find module './OrderTrackingLogisticsTable' or its corresponding type declarations.
+
+9 import { OrderTrackingLogisticsTable } from "./OrderTrackingLogisticsTable";
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx:10:39 - error TS2307: Cannot find module './OrderTrackingTableVFW' or its corresponding type declarations.
+
+10 import { OrderTrackingTableVFW } from "./OrderTrackingTableVFW";
+                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx:11:39 - error TS2307: Cannot find module './OrderTrackingTableVKD' or its corresponding type declarations.
+
+11 import { OrderTrackingTableVKD } from "./OrderTrackingTableVKD";
+                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsCable.tsx:16:61 - error TS2307: Cannot find module './DashboardDetailedViewUnityMediaTrackingInfo' or its corresponding type declarations.
+
+16 import { DashboardDetailedViewUnityMediaTrackingInfo } from "./DashboardDetailedViewUnityMediaTrackingInfo";
+                                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsCable.tsx:17:54 - error TS2307: Cannot find module './DashboardDetailedViewVkdTrackingInfo' or its corresponding type declarations.
+
+17 import { DashboardDetailedViewVkdTrackingInfo } from "./DashboardDetailedViewVkdTrackingInfo";
+                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/components/dashboard/dashboardDetailedView/orderTracking/DashboardOrderNumberTrackingInfo.tsx:100:67 - error TS2554: Expected 1 arguments, but got 2.
+
+100                       const label = formatReenteredDataLabel(key, value);
+                                                                      ~~~~~
+
+src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/TrackingDetailsOxgPermissionSales.tsx:63:4 - error TS2366: Function lacks ending return statement and return type does not include 'undefined'.
+
+63 ): string | null {
+      ~~~~~~~~~~~~~
+
+src/components/dashboard/dashboardDetailedView/orderTracking/test/DashboardOrderTracking.test.tsx:179:23 - error TS2322: Type 'string' is not assignable to type 'DashboardCategory'.
+
+179     }, { categories: [PORTFOLIO_CATEGORIES.INTERNET_PHONE] });
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/components/dashboard/test/customerOrderColorPolicy.test.ts:462:71 - error TS2345: Argument of type '{ readonly cable: { state: "NO_ORDER"; tariffs: never[]; }; readonly mobile: { state: "NO_ORDER"; tariffs: never[]; }; readonly dsl: { state: "NO_ORDER"; tariffs: never[]; }; readonly prefiber: { state: "NO_ORDER"; tariffs: never[]; }; readonly oxg_permission_sales: { ...; }; } | { ...; } | { ...; }' is not assignable to parameter of type 'Partial<Record<OrderStack, DetailedStackState>>'.
+  Type '{ readonly mobile: { state: "NO_ORDER"; tariffs: never[]; }; readonly oxg_permission_sales: { state: "NO_ORDER"; tariffs: never[]; }; readonly cable: { readonly state: "STACK_CANCELLED"; readonly tariffs: readonly []; }; readonly dsl: { readonly state: "STACK_PROCESSING"; readonly tariffs: readonly []; }; readonly p...' is not assignable to type 'Partial<Record<OrderStack, DetailedStackState>>'.
+    The types of 'cable.tariffs' are incompatible between these types.
+      The type 'readonly []' is 'readonly' and cannot be assigned to the mutable type 'Tariff[]'.
+
+462     expect(getCustomerOrderSummaryColors(ORDER_OVERALL_STATES.PAUSED, states))
+                                                                          ~~~~~~
+
+
+Found 9 errors in 6 files.
+
+Errors  Files
+     3  src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx:9
+     2  src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsCable.tsx:16
+     1  src/components/dashboard/dashboardDetailedView/orderTracking/DashboardOrderNumberTrackingInfo.tsx:100
+     1  src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/TrackingDetailsOxgPermissionSales.tsx:63
+     1  src/components/dashboard/dashboardDetailedView/orderTracking/test/DashboardOrderTracking.test.tsx:179
+     1  src/components/dashboard/test/customerOrderColorPolicy.test.ts:462
+
+[ELIFECYCLE] Command failed with exit code 2.
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task %=)$ pnpm stylelint-fix
+[ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL] Command "stylelint-fix" not found
+
+Did you mean "pnpm lint:fix"?
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task %=)$ pnpm lint-fix
+[ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL] Command "lint-fix" not found
+
+Did you mean "pnpm lint:fix"?
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task %=)$ pnpm lint:fix
+$ oxlint --fix
+
+  × eslint(no-eq-null): Do not use `null` comparisons without type-checking operators.
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/reenteredStatus.ts:19:6]
+ 18 │     stackState?.state === ORDER_SUBMISSION_STATES.STACK_COMPLETE &&
+ 19 │     (stackState.fallbackResolution?.resolution != null
+    ·      ─────────────────────────────────────────────────
+ 20 │       ? stackState.fallbackResolution.resolution === "REENTERED"
+    ╰────
+  help: Use '!==' to compare with null
+
+  × eslint(eqeqeq): Expected !== and instead saw !=
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/reenteredStatus.ts:19:48]
+ 18 │     stackState?.state === ORDER_SUBMISSION_STATES.STACK_COMPLETE &&
+ 19 │     (stackState.fallbackResolution?.resolution != null
+    ·                                                ──
+ 20 │       ? stackState.fallbackResolution.resolution === "REENTERED"
+    ╰────
+  help: Prefer !== operator
+
+  × eslint(no-eq-null): Do not use `null` comparisons without type-checking operators.
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/overviewBasketMembership.ts:26:9]
+ 25 │     const entry = basket[stack];
+ 26 │     if (entry != null && !isRecord(entry)) return undefined;
+    ·         ─────────────
+ 27 │     membership[stack] = entry != null;
+    ╰────
+  help: Use '!==' to compare with null
+
+  × eslint(eqeqeq): Expected !== and instead saw !=
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/overviewBasketMembership.ts:26:15]
+ 25 │     const entry = basket[stack];
+ 26 │     if (entry != null && !isRecord(entry)) return undefined;
+    ·               ──
+ 27 │     membership[stack] = entry != null;
+    ╰────
+  help: Prefer !== operator
+
+  × eslint(no-eq-null): Do not use `null` comparisons without type-checking operators.
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/overviewBasketMembership.ts:27:25]
+ 26 │     if (entry != null && !isRecord(entry)) return undefined;
+ 27 │     membership[stack] = entry != null;
+    ·                         ─────────────
+ 28 │   }
+    ╰────
+  help: Use '!==' to compare with null
+
+  × eslint(eqeqeq): Expected !== and instead saw !=
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/overviewBasketMembership.ts:27:31]
+ 26 │     if (entry != null && !isRecord(entry)) return undefined;
+ 27 │     membership[stack] = entry != null;
+    ·                               ──
+ 28 │   }
+    ╰────
+  help: Prefer !== operator
+
+  × vitest(valid-expect): Async assertions must be awaited.
+    ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/test/overviewBasketMembership.test.ts:30:21]
+ 29 │     const obsolete = pool.load("obsolete", async () => { order.push("obsolete"); return 0; }, () => false);
+ 30 │     const ignored = expect(obsolete).rejects.toThrow("Obsolete");
+    ·                     ────────────────────────────────────────────
+ 31 │     const foreground = pool.load("c", async () => { order.push("c"); return 3; }, () => true, true);
+    ╰────
+  help: Add `await` to your assertion.
+
+  × typescript(explicit-module-boundary-types): Missing return type on function
+   ╭─[file:///home/Mahmoud.Yahia1/DEPortalsApps/MobileHv/frontend/shared/src/components/dashboard/overviewBasketRequestPool.ts:5:17]
+ 4 │  */
+ 5 │ export function createOverviewBasketRequestPool<T>(limit = 4) {
+   ·                 ───────────────────────────────
+ 6 │   let active = 0;
+   ╰────
+  help: Define an explicit return type for the function.
+
+Found 0 warnings and 8 errors.
+Finished in 238ms on 165 files with 167 rules using 8 threads.
+[ELIFECYCLE] Command failed with exit code 1.
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task *%=)$ pnpm knip
+Unused files (24)
+src/api/activationLetter.ts                                                                                                                                              
+src/api/orderDocuments.ts                                                                                                                                                
+src/components/dashboard/dashboardDetailedView/DashboardDetailedView.tsx                                                                                                 
+src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/dashboardCableBackendInfoIcon/DashboardCableBackendInfoIcon.tsx
+src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx             
+src/components/general/input/MhvButtonWithLoadingIndicator.tsx                                                                                                           
+src/components/general/optionTile/OptionTile.tsx                                                                                                                         
+src/components/general/toolsMenu/ToolsMenu.tsx                                                                                                                           
+src/components/general/valueWithCopyIcon/types.ts                                                                                                                        
+src/components/general/valueWithCopyIcon/ValueWithCopyIcon.tsx                                                                                                           
+src/domain/jwts.ts                                                                                                                                                       
+src/domain/orderSchema.ts                                                                                                                                                
+src/generated/OrderContext.ts                                                                                                                                            
+src/reduxToolsMenu/actions.ts                                                                                                                                            
+src/reduxToolsMenu/reducer.ts                                                                                                                                            
+src/reduxToolsMenu/selectors.ts                                                                                                                                          
+src/reduxToolsMenu/types.ts                                                                                                                                              
+src/routing/oslSearchParams.ts                                                                                                                                           
+src/utils/collectionUtil.ts                                                                                                                                              
+src/utils/cookieUtils.ts                                                                                                                                                 
+src/utils/functionHelpers.ts                                                                                                                                             
+src/utils/jwtHelpers.ts                                                                                                                                                  
+src/utils/objectHelpers.ts                                                                                                                                               
+src/utils/prioritizeAvailabilities.ts                                                                                                                                    
+Unused dependencies (1)
+zod  package.json:42:6
+Unlisted binaries (3)
+oxfmt   package.json
+oxlint  package.json
+diff    package.json
+Unresolved imports (2)
+./DashboardDetailedViewUnityMediaTrackingInfo  src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsCable.tsx:16:61
+./DashboardDetailedViewVkdTrackingInfo         src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsCable.tsx:17:54
+Unused exports (37)
+isNonFinalOrderState                              function  src/api/types.ts:104:17                                   
+CABLE_PORTFOLIO_CATEGORIES                                  src/api/types.ts:300:14                                   
+NON_MOBILE_PORTFOLIO_CATEGORIES                             src/api/types.ts:307:14                                   
+STACK_SPECIFIC_PORTFOLIO_CATEGORIES                         src/api/types.ts:314:14                                   
+CMS_PORTFOLIO_CATEGORIES                                    src/api/types.ts:328:14                                   
+PORTFOLIO_CATEGORIES_WITH_ADDITIONAL_ORDER_TYPES            src/api/types.ts:356:14                                   
+CUSTOMER_STATUS_API                                         src/api/types.ts:364:14                                   
+BACKEND_TASK_STATE                                          src/api/types.ts:646:14                                   
+BACKEND_DELIVERY_ORDER_STATUS                               src/api/types.ts:654:14                                   
+BACKEND_DELIVERY_ORDER_TYPE                                 src/api/types.ts:662:14                                   
+isLegacyQualityCallState                          function  src/components/dashboard/overviewBasketMembership.ts:33:17
+CssIcon                                           function  src/components/general/Icon.tsx:374:17                    
+BUTTON_SIZE                                                 src/components/general/input/MhvButton.tsx:17:14          
+PRINT_CONTRACT_SUMMARY_ERROR                                src/components/printErrorMessages.ts:4:14                 
+USER_GROUP                                                  src/domain/login.ts:20:14                                 
+CABLE_CATEGORY_TO_PROPERTY_KEY                              src/domain/workflow.ts:5:14                               
+getComponentTestUtils                                       src/testUtils/renderUtils.tsx:38:14                       
+numberToFixedWithConsistentRounding               function  src/utils/priceHelpers.ts:38:17                           
+parsePriceToNumber                                function  src/utils/priceHelpers.ts:81:17                           
+parsePriceToString                                function  src/utils/priceHelpers.ts:93:17                           
+formatPrice                                       function  src/utils/priceHelpers.ts:106:17                          
+resolveOverlappingIntervalsByPriority             function  src/utils/priceHelpers.ts:139:17                          
+getCompleteDisjointIntervalsWithValues            function  src/utils/priceHelpers.ts:173:17                          
+getMonthlySequencePrice                           function  src/utils/priceHelpers.ts:231:17                          
+isBenefit                                         function  src/utils/priceHelpers.ts:309:17                          
+printBase64PdfArrayFromTrustedUrl                 function  src/utils/print.ts:31:23                                  
+germanBoolSpecifiedForInstallinfo                           src/utils/stringUtil.ts:3:14                              
+hasKey                                                      src/utils/typeguards.ts:1:14                              
+isKeyOf                                                     src/utils/typeguards.ts:6:14                              
+isNonNullObject                                             src/utils/typeguards.ts:11:14                             
+hasKeyWithStringValue                                       src/utils/typeguards.ts:21:14                             
+hasOptionalStringValue                                      src/utils/typeguards.ts:28:14                             
+isNotNil                                                    src/utils/typeguards.ts:40:14                             
+isEmptyArray                                                src/utils/typeguards.ts:43:14                             
+isValueOf                                                   src/utils/typeguards.ts:46:14                             
+FETCHING_STATE                                              src/utils/types.ts:36:14                                  
+REQUEST_STATE_IDLE                                          src/utils/types.ts:55:14                                  
+Unused exported types (116)
+ApiGetOrderDetailsResponse                   interface  src/api/orderDetails.ts:3:18                    
+OrderId                                      type       src/api/types.ts:6:13                           
+FallbackRepairabilityStatus                  type       src/api/types.ts:33:13                          
+FallbackCancellationReasonEnum               type       src/api/types.ts:56:13                          
+OrderOverallNonFinalState                    type       src/api/types.ts:98:13                          
+PortfolioCategory                            type       src/api/types.ts:323:13                         
+StackSpecificPortfolioCategory               type       src/api/types.ts:324:13                         
+AdditionalDashboardOrderType                 type       src/api/types.ts:352:13                         
+PortfolioCategoryWithAdditionalOrderTypes    type       src/api/types.ts:360:13                         
+CustomerStatusApi                            type       src/api/types.ts:368:13                         
+ApiDetailedOrderState                        interface  src/api/types.ts:479:18                         
+WorkorderActionType                          type       src/api/types.ts:491:13                         
+DetailedWorkOrderResponse                    interface  src/api/types.ts:493:18                         
+DetailedWorkOrderState                       interface  src/api/types.ts:498:18                         
+ApiDetailedAdviserCheckResponse              interface  src/api/types.ts:520:18                         
+ApiDetailedAdviserCheckState                 interface  src/api/types.ts:525:18                         
+PortfolioDashboardCategory                   interface  src/api/types.ts:577:18                         
+PortfolioDashboardCategoryWithWlan           interface  src/api/types.ts:582:18                         
+CommonOrderOverviewResponse                  interface  src/api/types.ts:592:18                         
+ApiGetDashboardOrderOverviewStackStates      type       src/api/types.ts:610:13                         
+ApiGetDashboardOrderOverviewResponse         interface  src/api/types.ts:618:18                         
+ApiGetDashboardOrderOverviewDetailsResponse  interface  src/api/types.ts:623:18                         
+WebOrderId                                   type       src/api/types.ts:628:13                         
+ApiGetOrderBackendDetailsResponse            interface  src/api/types.ts:704:18                         
+ApiCustomerInventoryDevice                   interface  src/api/types.ts:710:18                         
+RetailLocations                              type       src/api/types.ts:716:13                         
+ButtonStyle                                  type       src/components/general/input/MhvButton.tsx:15:13
+CustomerStatus                               type       src/contexts/types.ts:31:13                     
+PrintingControls                             interface  src/contexts/types.ts:74:18                     
+ServiceAddress                               interface  src/domain/addresses.ts:10:18                   
+DashboardOrderStack                          type       src/domain/dashboard.ts:80:13                   
+DashboardOxgOrderStack                       type       src/domain/dashboard.ts:81:13                   
+UserGroup                                    type       src/domain/login.ts:26:13                       
+Role                                         type       src/domain/retailLocationsAndRoles.ts:13:13     
+OrderData                                    interface  src/generated/OrderData.ts:11:18                
+CableCustomerId                              interface  src/generated/OrderData.ts:43:18                
+EmailVerification                            interface  src/generated/OrderData.ts:47:18                
+OrderStacks                                  interface  src/generated/OrderData.ts:61:18                
+CableOrder                                   interface  src/generated/OrderData.ts:68:18                
+Address                                      interface  src/generated/OrderData.ts:81:18                
+CableCompanyData                             interface  src/generated/OrderData.ts:96:18                
+PhoneNumber                                  interface  src/generated/OrderData.ts:103:18               
+AddressOrPackstation                         interface  src/generated/OrderData.ts:107:18               
+MarketingOptIn                               interface  src/generated/OrderData.ts:124:18               
+CableOrderProperties                         interface  src/generated/OrderData.ts:129:18               
+Remark                                       interface  src/generated/OrderData.ts:139:18               
+TelephoneBookSettings                        interface  src/generated/OrderData.ts:143:18               
+CablePayment                                 interface  src/generated/OrderData.ts:149:18               
+CableSepaAccount                             interface  src/generated/OrderData.ts:153:18               
+Person                                       interface  src/generated/OrderData.ts:159:18               
+Phone                                        interface  src/generated/OrderData.ts:173:18               
+Msisdn                                       interface  src/generated/OrderData.ts:179:18               
+Verification                                 interface  src/generated/OrderData.ts:183:18               
+RelevantBackendSystems                       interface  src/generated/OrderData.ts:189:18               
+CableServiceLines                            interface  src/generated/OrderData.ts:195:18               
+CableServiceLine                             interface  src/generated/OrderData.ts:201:18               
+DroppedProduct                               interface  src/generated/OrderData.ts:208:18               
+CableProviderChange                          interface  src/generated/OrderData.ts:218:18               
+CurrentContract                              interface  src/generated/OrderData.ts:223:18               
+AdditionalSubscriber                         interface  src/generated/OrderData.ts:235:18               
+NumberPorting                                interface  src/generated/OrderData.ts:241:18               
+CableSelection                               interface  src/generated/OrderData.ts:259:18               
+CableSelectionElement                        interface  src/generated/OrderData.ts:267:18               
+DslOrder                                     interface  src/generated/OrderData.ts:276:18               
+ApartmentDetails                             interface  src/generated/OrderData.ts:293:18               
+Delivery                                     interface  src/generated/OrderData.ts:325:18               
+Installation                                 interface  src/generated/OrderData.ts:329:18               
+TivanoSelection                              interface  src/generated/OrderData.ts:333:18               
+TivanoOption                                 interface  src/generated/OrderData.ts:340:18               
+DslPerson                                    interface  src/generated/OrderData.ts:347:18               
+AdditionalOwner                              interface  src/generated/OrderData.ts:359:18               
+TivanoProviderChange                         interface  src/generated/OrderData.ts:363:18               
+PreviousOwner                                interface  src/generated/OrderData.ts:384:18               
+DslSepaAccount                               interface  src/generated/OrderData.ts:389:18               
+MobileOrder                                  interface  src/generated/OrderData.ts:395:18               
+MobileBillingDetails                         interface  src/generated/OrderData.ts:408:18               
+MobileOrderProperties                        interface  src/generated/OrderData.ts:422:18               
+DslCustomerInformation                       interface  src/generated/OrderData.ts:426:18               
+MobileDiscount                               interface  src/generated/OrderData.ts:448:18               
+MobileService                                interface  src/generated/OrderData.ts:462:18               
+MobileHardware                               interface  src/generated/OrderData.ts:489:18               
+MobileContractProlongationRequest            interface  src/generated/OrderData.ts:495:18               
+MobileTariffChangeRequest                    interface  src/generated/OrderData.ts:500:18               
+MobileSepaAccount                            interface  src/generated/OrderData.ts:505:18               
+SepaAccountHolder                            interface  src/generated/OrderData.ts:510:18               
+OxgPermissionSalesOrder                      interface  src/generated/OrderData.ts:518:18               
+OxgContract                                  interface  src/generated/OrderData.ts:525:18               
+OxgMarketingOptIn                            interface  src/generated/OrderData.ts:533:18               
+OxgTariff                                    interface  src/generated/OrderData.ts:537:18               
+PermissionObject                             interface  src/generated/OrderData.ts:542:18               
+BuildingOwnerPostalAddress                   interface  src/generated/OrderData.ts:547:18               
+OxgPersonOrCompany                           interface  src/generated/OrderData.ts:555:18               
+PrefiberOrder                                interface  src/generated/OrderData.ts:564:18               
+AdditionalAddress                            interface  src/generated/OrderData.ts:584:18               
+PrefiberCompanyData                          interface  src/generated/OrderData.ts:589:18               
+PrivateOwnerDetails                          interface  src/generated/OrderData.ts:601:18               
+RegisterEntry                                interface  src/generated/OrderData.ts:610:18               
+PrefiberPayment                              interface  src/generated/OrderData.ts:615:18               
+PrefiberSepaAccount                          interface  src/generated/OrderData.ts:620:18               
+PrefiberPerson                               interface  src/generated/OrderData.ts:626:18               
+PhoneBookData                                interface  src/generated/OrderData.ts:638:18               
+MsnEntry                                     interface  src/generated/OrderData.ts:647:18               
+PropertyOwnersDeclaration                    interface  src/generated/OrderData.ts:651:18               
+BuildingOwner                                interface  src/generated/OrderData.ts:659:18               
+BuildingOwnerName                            interface  src/generated/OrderData.ts:666:18               
+TechnicalContact                             interface  src/generated/OrderData.ts:675:18               
+TechnologyChange                             interface  src/generated/OrderData.ts:682:18               
+SequencePrice                                interface  src/utils/priceHelpers.ts:8:18                  
+IntervalWithValue                            interface  src/utils/priceHelpers.ts:114:18                
+RequiredNonNull                              type       src/utils/types.ts:6:13                         
+WithRequiredNonNull                          type       src/utils/types.ts:8:13                         
+LabeledValue                                 type       src/utils/types.ts:21:13                        
+SelectOption                                 interface  src/utils/types.ts:26:18                        
+SafeRecord                                   type       src/utils/types.ts:31:13                        
+FetchingState                                type       src/utils/types.ts:44:13                        
+RequestState                                 type       src/utils/types.ts:46:13                        
+Unresolved catalog references (19)
+@testing-library/dom         default  package.json:19:6
+@testing-library/jest-dom    default  package.json:20:6
+@testing-library/react       default  package.json:21:6
+@testing-library/user-event  default  package.json:22:6
+@typescript/native           default  package.json:23:6
+@types/lodash                default  package.json:25:6
+@types/node                  default  package.json:26:6
+@types/react                 default  package.json:27:6
+dependency-cruiser           default  package.json:28:6
+jsdom                        default  package.json:29:6
+typescript                   default  package.json:31:6
+vitest                       default  package.json:32:6
+classnames                   default  package.json:35:6
+date-fns                     default  package.json:36:6
+html-react-parser            default  package.json:38:6
+lodash                       default  package.json:39:6
+type-fest                    default  package.json:41:6
+zod                          default  package.json:42:6
+react                        default  package.json:45:6
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task *%=)$ architecture-tests
+architecture-tests: command not found
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task *%=)$ pnpm architecture-tests
+$ depcruise --config .dependency-cruiser.js src --progress performance-log
+        ∆ rss   ∆ heapTotal    ∆ heapUsed    ∆ external     ⏱  system       ⏱  user       ⏱  real after step...
+------------- ------------- ------------- ------------- ------------- ------------- ------------- ------------------------------------------
+   +147,064kB     +70,344kB     +42,569kB      +2,769kB          77ms         384ms         386ms startup: nodejs loading
+     +1,184kB           0kB        +327kB           0kB           1ms           3ms           4ms startup: parse options
+     +3,968kB      +1,852kB      +5,874kB        +869kB           6ms          27ms          30ms startup: import analytical modules
+     +2,944kB      +1,280kB      +2,634kB           0kB           1ms          16ms          11ms startup: parse rule set
+     +1,408kB           0kB      +1,357kB          +1kB           4ms           6ms           9ms startup: get resolve options
+    +63,716kB     +45,824kB     +16,367kB        -675kB          50ms         501ms         243ms extract
+          0kB           0kB        -400kB           0kB           0ms           0ms           0ms analyze
+       +128kB           0kB      +1,412kB           0kB           0ms           3ms           2ms analyze: cycles
+          0kB           0kB          -5kB           0kB           0ms           4ms           3ms analyze: dependents
+          0kB           0kB        +238kB           0kB           1ms           0ms           0ms analyze: orphans
+          0kB           0kB         +11kB           0kB           0ms           0ms           0ms analyze: reachables
+          0kB           0kB         +10kB           0kB           0ms           0ms           0ms analyze: module metrics
+          0kB           0kB         +11kB           0kB           0ms           0ms           0ms analyze: focus
+       +128kB        +512kB      +2,860kB           0kB           1ms           8ms           5ms analyze: validations
+          0kB           0kB         +10kB           0kB           0ms           0ms           0ms analyze: aggregate to folders
+       +768kB        +484kB      +1,358kB           0kB           0ms           6ms           5ms analyze: summary
+       +128kB           0kB      +1,469kB           0kB           0ms           6ms           5ms report
+
+  warn peer-deps-used: src/utils/types.ts → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/utils/test/htmlHelpers.test.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/utils/htmlHelpers.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/testUtils/renderUtils.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/contexts/OrderDetailsContext.ts → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/printErrorMessage/PrintError.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/withLongTouch/WithLongTouch.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/withLongTouch/test/WithLongTouch.test.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/valueWithCopyIcon/ValueWithCopyIcon.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/toolsMenu/ToolsMenu.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/tariffFee/test/TariffFee.test.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/tariffFee/TariffFee.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/tariffFee/StaggeredFee.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/segmentedSwitch/SegmentedSwitch.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/optionTile/OptionTile.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/loadingIndicator/LoadingIndicator.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/loadingIndicator/HorizontalLoadingIndicator.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/layout/verticalContainer/VerticalContainer.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/labeledValue/MhvLabeledValue.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/input/test/MhvTimeInput.test.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/input/MhvTimeInput.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/input/MhvRadioButton.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/input/MhvFileInput.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/input/MhvDateInput.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/input/MhvButtonWithLoadingIndicator.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/input/MhvButton.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/input/MhvAutocomplete.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/general/Icon.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/orderDetailsHooks.ts → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardStatusPlate/DashboardStatusPlate.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/test/DashboardDetailsTestHelpers.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/permissionDetails/PermissionDetails.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/useStackIcons.ts → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/TrackingDetailsPrefiber.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/TrackingDetailsOxgPermissionSales.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/TrackingDetailsMobile.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/TrackingDetailsDsl.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/TrackingDetailsCable.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/DashboardDetailedViewVkdTrackingInfo.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/stackSpecificBackendTracking/DashboardDetailedViewUnityMediaTrackingInfo.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/OxgSubmissionError.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/DashboardOrderTrackingStack.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/DashboardOrderTracking.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/DashboardOrderStackHeadline.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/DashboardOrderNumberTrackingInfo.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/dashboardMobileCustomerNumberLabel/DashboardMobileCustomerNumberLabel.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingTableVKD.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingTableVFW.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingTableVFW.logic.ts → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingTable.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingLogisticsTable.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/dashboardCableBackendInfoIconAndTable/dashboardCableBackendInfoIcon/DashboardCableBackendInfoIcon.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/activationLetterPrint/ActivationLetterPrintIcon.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderTracking/activationLetterPrint/ActivationLetterPrintError.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsMobile.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsCable.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/test/TrackingDetailsMobile.test.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/test/TrackingDetailsCable.test.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/dashboardCableBackendInfoIcon/DashboardCableBackendInfoIcon.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderOverallInfo/printButton/PrintUnsignedOrderDocumentsButton.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderOverallInfo/printButton/printErrorMessage/PrintUnsignedOrderDocumentsError.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderOverallInfo/orderTransmission/OrderTransmissionStatus.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderOverallInfo/orderOverallStatus/OrderOverallStatus.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderOverallInfo/orderOverallStatus/OrderOverallStatus.logic.ts → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/orderOverallInfo/OrderOverallInfo.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/headerSection/DashboardDetailsHeaderSection.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/DashboardTimestamp.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/dashboardSubHeading/DashboardSubheading.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/dashboardOrderBasket/DashboardOrderBasket.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/dashboardOrderBasket/DashboardOrderBasket.logic.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardDetailedView/DashboardDetailedView.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn peer-deps-used: src/components/dashboard/dashboardCategoryIcons/DashboardCategoryIcons.tsx → ../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js
+  warn no-circular: src/components/dashboard/customerOrderColorPolicy.ts → 
+      src/components/dashboard/overviewBasketMembership.ts →
+      src/components/dashboard/customerOrderColorPolicy.ts
+  error not-to-unresolvable: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsMobile.tsx → ./TrackingDetailsMobile.less
+  error not-to-unresolvable: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsCable.tsx → ./TrackingDetailsCable.less
+  error not-to-unresolvable: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsCable.tsx → ./DashboardDetailedViewVkdTrackingInfo
+  error not-to-unresolvable: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/stackSpecificBackendTracking/TrackingDetailsCable.tsx → ./DashboardDetailedViewUnityMediaTrackingInfo
+  error not-to-unresolvable: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx → ./OrderTrackingTableVKD
+  error not-to-unresolvable: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx → ./OrderTrackingTableVFW
+  error not-to-unresolvable: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx → ./OrderTrackingLogisticsTable
+  error not-to-unresolvable: src/components/dashboard/dashboardDetailedView/orderStackStatusLine/dashboardCableBackendInfoIconAndTable/orderTrackingTable/OrderTrackingDetailsOverlay.tsx → ./OrderTrackingDetailsOverlay.less
+
+x 83 dependency violations (8 errors, 75 warnings). 393 modules, 871 dependencies cruised.
+
+          0kB           0kB         +46kB           0kB           0ms           0ms           0ms end: really done
+------------- ------------- ------------- ------------- ------------- ------------- ------------- ------------------------------------------
+   +221,436kB    +120,296kB     +76,149kB      +2,965kB         143ms         966ms         704ms 
+[ELIFECYCLE] Command failed with exit code 8.
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task *%=)$ check-typescript-schema
+check-typescript-schema: command not found
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task *%=)$ pnpm check-typescript-schema
+$ json2ts config/orderschema/Order.json src/generated/test/.OrderData.ts && diff src/generated/OrderData.ts src/generated/test/.OrderData.ts && json2ts config/orderschema/OrderContext.json src/generated/test/.OrderContext.ts && diff src/generated/OrderContext.ts src/generated/test/.OrderContext.ts
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task *%=)$ pnpm size-check
+[ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL] Command "size-check" not found
+
+Did you mean "pnpm format:check"?
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHv/frontend/shared (IAANUB-652-the-whole-fallback-dashboard-task *%=)$ 
