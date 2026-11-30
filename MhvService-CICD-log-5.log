@@ -1,0 +1,833 @@
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MhvService (IAANUB-1167_fallback_resolution_dashboard *>)$ ./gradlew build
+Calculating task graph as no cached configuration is available for tasks: build
+
+> Configure project :GeneratedRestClients
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/AgentAccountManagementClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/BlesClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/ContractSummaryClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/Customer360Client/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/CustomerDataSolsticeClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/EmailValidationClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/EmailVerificationClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/BlueMarbleProductcatalogClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/GladosCartClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/GladosCatalogClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/GladosTariffClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/HermesClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/IbpClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/InstantOrderCreationClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/InternalOrderStatusClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/MagmaClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/MfaCodeClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/MobileSubscriberEligibilityClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/OrderEnablementServiceClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/OsfCustomerSearchClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/OsfInstalledBaseClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/OxgAnypointClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/OxgAvailabilityClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/OxgOrderClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/PathClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/ProductInventoryClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/RecommendationClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/ServicePinClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/SpsClient/src/main/java
+Adding source directory: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/VkdGatewayClient/src/main/java
+
+> Task :GeneratedRestClients:transformTmf717Spec
+Processed OpenAPI spec saved to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/tmf717_openapi_java.json
+
+> Task :GeneratedRestClients:downloadContractSummarySpec
+Download https://nexus.kabeldeutschland.de/repository/api-specs/de.kabeldeutschland.wss.contractsummary/ContractSummary/1.7.0-api/openapi_spec.json
+
+> Task :GeneratedMhvApiClient:downloadMhvApiOpenApiSpec
+Downloading openapi-spec.json from https://github.com/VFDE-Portals/MobileHvApi@0.121.0-api
+Successfully downloaded to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedMhvApiClient/build/downloadMhvApiOpenApiSpec/openapi-spec.json (1042846 bytes)
+
+> Task :GeneratedRestClients:downloadBlesApiSpec
+Downloading openapi.yaml from VFDE-Portals/BusinessLogicExecutionService@0.880.0
+Successfully downloaded to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/downloadBlesApiSpec/openapi.yaml (86734 bytes)
+
+> Task :GeneratedRestClients:downloadAamOpenApiSpec
+Downloading openapi-spec.json from VFDE-Portals/AgentAccountManagement@1.22.0-api
+Successfully downloaded to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/downloadAamOpenApiSpec/openapi-spec.json (73477 bytes)
+
+> Task :GeneratedRestClients:downloadHermesOpenApiSpec
+Downloading openapi.json from https://github.com/VFDE-Portals/ProductLogic@3014.19.0
+Successfully downloaded to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/downloadHermesOpenApiSpec/openapi.json (37320 bytes)
+
+> Task :GeneratedRestClients:downloadVkdGatewaySpec
+Download https://nexus.kabeldeutschland.de/repository/api-specs/com.vodafone.cable.vkdgateway/VkdGateway/1.0.0-api/openapi_spec.json
+
+> Task :GeneratedRestClients:downloadOrderEnablementApiSpec
+Downloading openapi-spec.json from VFDE-Portals/OrderEnablement@1.30.0-api
+Successfully downloaded to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/downloadOrderEnablementApiSpec/openapi-spec.json (158784 bytes)
+
+> Task :GeneratedRestClients:transformOrderEnablementSpec
+Processed OpenAPI spec saved to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/generated/orderenablementservice_openapi_java.json
+
+> Task :GeneratedRestClients:downloadPathOpenApiSpec
+Downloading openapi-spec.json from https://github.com/VFDE-Portals/PATH@1.1.0-api
+Successfully downloaded to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/downloadPathOpenApiSpec/openapi-spec.json (25867 bytes)
+
+> Task :infraBuild
+time="2026-11-30T10:40:46+01:00" level=warning msg="No services to build"
+
+> Task :GeneratedRestClients:downloadSpsOpenApiSpec
+Downloading openapi-spec.json from VFDE-Portals/SpsService@1.43.0-api
+Successfully downloaded to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/downloadSpsOpenApiSpec/openapi-spec.json (67215 bytes)
+
+> Task :GeneratedRestClients:downloadIbpOpenApiSpec
+Downloading openapi-spec.json from https://github.com/VFDE-Portals/Ibp@0.2.0-api
+Successfully downloaded to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedRestClients/build/downloadIbpOpenApiSpec/openapi-spec.json (5364523 bytes)
+
+> Task :GeneratedSoapClients:downloadAddressRoutingWsdlSpec
+Downloading wsdl-spec.tar.gz from VFDE-Portals/AddressRouting@1.0.0-api
+Successfully downloaded to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedSoapClients/build/wsdlSpecs/addressRouting/wsdl-spec.tar.gz (17399 bytes)
+
+> Task :MhvApi:downloadTdlaasSpec
+Download https://nexus.kabeldeutschland.de/repository/api-specs/de.kabeldeutschland.testing/TdlaasParent/1.5.0-api/openapi_spec.json
+
+> Task :GeneratedSoapClients:downloadWorkflowHvWsdlSpec
+Downloading wsdl-spec.tar.gz from VFDE-Portals/WorkflowHV@1.2.0-api
+Successfully downloaded to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/GeneratedSoapClients/build/wsdlSpecs/workflowHv/wsdl-spec.tar.gz (11119 bytes)
+
+> Task :MhvServiceImpl:generateArcorSchema
+parsing a schema...
+compiling a schema...
+net/arcor/orderschema/AbstractListAction.java
+net/arcor/orderschema/Access.java
+
+> Task :MhvApi:downloadVodafoneProductsWsdlSpec
+Downloading wsdl-spec.tar.gz from VFDE-Portals/VodafoneProducts@1.0.0-api
+Successfully downloaded to /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/MhvApi/build/wsdlSpecs/vodafoneProducts/wsdl-spec.tar.gz (25836 bytes)
+
+> Task :infraUp
+ Container dev-infrastructure-mockserver-1 Recreate 
+ Container dev-infrastructure-mongo-1 Recreate 
+
+> Task :MhvServiceImpl:generateArcorSchema
+net/arcor/orderschema/AccessAddOnFunction.java
+net/arcor/orderschema/AccessFunction.java
+net/arcor/orderschema/AccessInformation.java
+net/arcor/orderschema/AccessInformationType.java
+net/arcor/orderschema/AccessNumber.java
+net/arcor/orderschema/AccessNumberRange.java
+net/arcor/orderschema/Accesses.java
+net/arcor/orderschema/Action.java
+net/arcor/orderschema/ActionEnum.java
+net/arcor/orderschema/AdditionalData.java
+net/arcor/orderschema/AdditionalDocumentPatternEntry.java
+net/arcor/orderschema/Address.java
+net/arcor/orderschema/Adjustment.java
+net/arcor/orderschema/AdjustmentChange.java
+net/arcor/orderschema/AdjustmentCreation.java
+net/arcor/orderschema/AdjustmentTermination.java
+net/arcor/orderschema/AdslInternetConfiguration.java
+net/arcor/orderschema/AffinityGroup.java
+net/arcor/orderschema/AssociatedObjectReference.java
+net/arcor/orderschema/AuthenticationMode.java
+net/arcor/orderschema/AutoExtension.java
+net/arcor/orderschema/BasicChangeType.java
+net/arcor/orderschema/Beneficiary.java
+net/arcor/orderschema/BillNotificationIndicatorType.java
+net/arcor/orderschema/BillingAccount.java
+net/arcor/orderschema/BlockingList.java
+net/arcor/orderschema/BuildingOwner.java
+net/arcor/orderschema/BuildingOwnerCreation.java
+net/arcor/orderschema/BusinessDSL.java
+net/arcor/orderschema/BusinessDSLConfiguration.java
+net/arcor/orderschema/BusinessVoip.java
+net/arcor/orderschema/BusinessVoipConfiguration.java
+net/arcor/orderschema/CallForwarding.java
+net/arcor/orderschema/Cancellation.java
+net/arcor/orderschema/CcbIdA.java
+net/arcor/orderschema/CcbIdAny.java
+net/arcor/orderschema/CcbIdB.java
+net/arcor/orderschema/CcbIdC.java
+net/arcor/orderschema/CcbIdD.java
+net/arcor/orderschema/CcbIdE.java
+net/arcor/orderschema/CcbIdJ.java
+net/arcor/orderschema/CcbIdK.java
+net/arcor/orderschema/CcbIdO.java
+net/arcor/orderschema/CcbIdR.java
+net/arcor/orderschema/CcbIdS.java
+net/arcor/orderschema/ChangeStatus.java
+net/arcor/orderschema/ChangeType.java
+net/arcor/orderschema/ChargesAndCreditsListType.java
+net/arcor/orderschema/CommonSipTrunkConfiguration.java
+net/arcor/orderschema/CompanyNet.java
+net/arcor/orderschema/ConditionsListType.java
+net/arcor/orderschema/ConfBoolean.java
+net/arcor/orderschema/ConfOwnershipStatus.java
+net/arcor/orderschema/ConfiguredOwnershipStatus.java
+net/arcor/orderschema/ConnectionType.java
+net/arcor/orderschema/ContactRole.java
+net/arcor/orderschema/ContactRoleRefIdList.java
+net/arcor/orderschema/ContinuationType.java
+net/arcor/orderschema/ContractFunction.java
+net/arcor/orderschema/ContractFunctionConfig.java
+net/arcor/orderschema/ContributingBillingAccountList.java
+net/arcor/orderschema/ContributingCustomerList.java
+net/arcor/orderschema/ContributingItem.java
+net/arcor/orderschema/ConvergedSeatConfiguration.java
+net/arcor/orderschema/Customer.java
+net/arcor/orderschema/CustomerChange.java
+net/arcor/orderschema/CustomerCreation.java
+net/arcor/orderschema/CustomerData.java
+net/arcor/orderschema/CustomerDataRole.java
+net/arcor/orderschema/CustomerDeactivation.java
+net/arcor/orderschema/CustomerSearchErrorType.java
+net/arcor/orderschema/DependentFunction.java
+net/arcor/orderschema/DependentFunctionConfig.java
+net/arcor/orderschema/DesiredCountriesList.java
+net/arcor/orderschema/DigitalInvoiceType.java
+net/arcor/orderschema/DirectoryEntry.java
+net/arcor/orderschema/DirectoryEntryConfiguration.java
+net/arcor/orderschema/Discount.java
+net/arcor/orderschema/DiscountConfiguration.java
+net/arcor/orderschema/DiscountCreation.java
+net/arcor/orderschema/DiscountFunction.java
+net/arcor/orderschema/DiscountList.java
+net/arcor/orderschema/Dslr.java
+net/arcor/orderschema/ElementMinimumDurationPeriod.java
+net/arcor/orderschema/EmailValidationResult.java
+net/arcor/orderschema/EmailVerificationResult.java
+net/arcor/orderschema/Entity.java
+net/arcor/orderschema/ExistConfAccessInformation.java
+net/arcor/orderschema/ExistConfAccessNumber.java
+net/arcor/orderschema/ExistConfAdditionalDocumentPatternList.java
+net/arcor/orderschema/ExistConfAddress.java
+net/arcor/orderschema/ExistConfAffinityGroup.java
+net/arcor/orderschema/ExistConfBIC.java
+net/arcor/orderschema/ExistConfBasicChangeType.java
+net/arcor/orderschema/ExistConfBoolean.java
+net/arcor/orderschema/ExistConfCcbId12.java
+net/arcor/orderschema/ExistConfCcbId16.java
+net/arcor/orderschema/ExistConfConnectionType.java
+net/arcor/orderschema/ExistConfDate.java
+net/arcor/orderschema/ExistConfDescriptionString100.java
+net/arcor/orderschema/ExistConfDesiredCountriesList.java
+net/arcor/orderschema/ExistConfDiscountGroup.java
+net/arcor/orderschema/ExistConfFeatureService.java
+net/arcor/orderschema/ExistConfFixedAndMobilePhoneNumbersList.java
+net/arcor/orderschema/ExistConfHardwareRecipient.java
+net/arcor/orderschema/ExistConfIBAN.java
+net/arcor/orderschema/ExistConfInboxNotificationChannel.java
+net/arcor/orderschema/ExistConfInteger.java
+net/arcor/orderschema/ExistConfInvoiceFormatType.java
+net/arcor/orderschema/ExistConfLicenceOptionsList.java
+net/arcor/orderschema/ExistConfLicencesList.java
+net/arcor/orderschema/ExistConfLineOwner.java
+net/arcor/orderschema/ExistConfLocationAreaIdentityType.java
+net/arcor/orderschema/ExistConfMailboxAliasList.java
+net/arcor/orderschema/ExistConfMandate.java
+net/arcor/orderschema/ExistConfMsisdnEligibilityCheckData.java
+net/arcor/orderschema/ExistConfNetworkProtocol.java
+net/arcor/orderschema/ExistConfNonNegativeInteger4.java
+net/arcor/orderschema/ExistConfOneGroupType.java
+net/arcor/orderschema/ExistConfPaymentMethod.java
+net/arcor/orderschema/ExistConfPbxConfig.java
+net/arcor/orderschema/ExistConfPbxOptionType.java
+net/arcor/orderschema/ExistConfPhoneNumbersList.java
+net/arcor/orderschema/ExistConfPinChangeType.java
+net/arcor/orderschema/ExistConfPlainPhoneNumbersList.java
+net/arcor/orderschema/ExistConfPngReferenceType.java
+net/arcor/orderschema/ExistConfPricePlanList.java
+net/arcor/orderschema/ExistConfPricingInfo.java
+net/arcor/orderschema/ExistConfRefIdWithListAction.java
+net/arcor/orderschema/ExistConfRollOutFeeList.java
+net/arcor/orderschema/ExistConfServiceLocation.java
+net/arcor/orderschema/ExistConfServiceVoucherCodeList.java
+net/arcor/orderschema/ExistConfSimpleChangeType.java
+net/arcor/orderschema/ExistConfSocCodeList.java
+net/arcor/orderschema/ExistConfString1.java
+net/arcor/orderschema/ExistConfString10.java
+net/arcor/orderschema/ExistConfString100.java
+net/arcor/orderschema/ExistConfString1000.java
+net/arcor/orderschema/ExistConfString1024.java
+net/arcor/orderschema/ExistConfString12.java
+net/arcor/orderschema/ExistConfString120.java
+net/arcor/orderschema/ExistConfString15.java
+net/arcor/orderschema/ExistConfString16.java
+net/arcor/orderschema/ExistConfString160.java
+net/arcor/orderschema/ExistConfString180.java
+net/arcor/orderschema/ExistConfString2.java
+net/arcor/orderschema/ExistConfString20.java
+net/arcor/orderschema/ExistConfString3.java
+net/arcor/orderschema/ExistConfString30.java
+net/arcor/orderschema/ExistConfString300.java
+net/arcor/orderschema/ExistConfString3000.java
+net/arcor/orderschema/ExistConfString35.java
+net/arcor/orderschema/ExistConfString360.java
+net/arcor/orderschema/ExistConfString4.java
+net/arcor/orderschema/ExistConfString40.java
+net/arcor/orderschema/ExistConfString5.java
+net/arcor/orderschema/ExistConfString50.java
+net/arcor/orderschema/ExistConfString58.java
+net/arcor/orderschema/ExistConfString60.java
+net/arcor/orderschema/ExistConfString64.java
+net/arcor/orderschema/ExistConfString9.java
+net/arcor/orderschema/ExistConfString99.java
+net/arcor/orderschema/ExistConfStringId.java
+net/arcor/orderschema/ExistConfSuperWifiMode.java
+net/arcor/orderschema/ExistConfTVCenterOptionsList.java
+net/arcor/orderschema/ExistConfTariffCodeList.java
+net/arcor/orderschema/ExistConfTariffOptionsList.java
+net/arcor/orderschema/ExistConfTechProdVersion.java
+net/arcor/orderschema/ExistConfVoiceChannelType.java
+net/arcor/orderschema/ExistConfXmlFormatType.java
+net/arcor/orderschema/ExpertService.java
+net/arcor/orderschema/ExpertServiceConfiguration.java
+net/arcor/orderschema/ExtraLine.java
+net/arcor/orderschema/ExtraNumbers.java
+net/arcor/orderschema/ExtraS0LineConfiguration.java
+net/arcor/orderschema/ExtraTalLineConfiguration.java
+net/arcor/orderschema/FeatureService.java
+net/arcor/orderschema/FeatureServiceAdditionalInfo.java
+net/arcor/orderschema/FeaturesListExistingConfiguredType.java
+net/arcor/orderschema/FibreInternetConfiguration.java
+net/arcor/orderschema/FixedAccessNumber.java
+net/arcor/orderschema/FixedAndMobilePhoneNumbersList.java
+net/arcor/orderschema/FixedSeatConfiguration.java
+net/arcor/orderschema/FttxInternetConfiguration.java
+net/arcor/orderschema/Function.java
+net/arcor/orderschema/FunctionConfiguration.java
+net/arcor/orderschema/FunctionConfigurationRole.java
+net/arcor/orderschema/Functions.java
+net/arcor/orderschema/Hardware.java
+net/arcor/orderschema/HardwareConfiguration.java
+net/arcor/orderschema/HardwareRecipient.java
+net/arcor/orderschema/IadPinChange.java
+net/arcor/orderschema/Imsi.java
+net/arcor/orderschema/InboxNotificationChannelType.java
+net/arcor/orderschema/Individual.java
+net/arcor/orderschema/InstallationSvc.java
+net/arcor/orderschema/InstallationSvcConfiguration.java
+net/arcor/orderschema/InstantAccess.java
+net/arcor/orderschema/InstantAccessConfiguration.java
+net/arcor/orderschema/Internet.java
+net/arcor/orderschema/InvoiceDelivery.java
+net/arcor/orderschema/InvoiceFormatType.java
+net/arcor/orderschema/IpAla.java
+net/arcor/orderschema/IpAlaConfiguration.java
+net/arcor/orderschema/IpAlaSite.java
+net/arcor/orderschema/IpAlaSiteConfiguration.java
+net/arcor/orderschema/IpBitstream.java
+net/arcor/orderschema/IpBitstreamConfiguration.java
+net/arcor/orderschema/IpCentrex.java
+net/arcor/orderschema/IpCentrexConfiguration.java
+net/arcor/orderschema/IpCentrexSiteConfiguration.java
+net/arcor/orderschema/IpV6Variant.java
+net/arcor/orderschema/Iptv.java
+net/arcor/orderschema/Ipv4Ipv6AddressType.java
+net/arcor/orderschema/Isdn.java
+net/arcor/orderschema/IsdnConfiguration.java
+net/arcor/orderschema/IsdnP2P.java
+net/arcor/orderschema/IsdnP2PConfiguration.java
+net/arcor/orderschema/IsdnPBXConfiguration.java
+net/arcor/orderschema/IsdnS2M.java
+net/arcor/orderschema/IsdnS2MConfiguration.java
+net/arcor/orderschema/KeyValuePair.java
+net/arcor/orderschema/KiasReference.java
+net/arcor/orderschema/Licence.java
+net/arcor/orderschema/LicenceOptionsList.java
+net/arcor/orderschema/LicencesList.java
+net/arcor/orderschema/LineChange.java
+net/arcor/orderschema/LineCreation.java
+net/arcor/orderschema/LineOwner.java
+net/arcor/orderschema/LocationAreaIdentityType.java
+net/arcor/orderschema/Lte.java
+net/arcor/orderschema/LteConfiguration.java
+net/arcor/orderschema/MailboxAliasList.java
+net/arcor/orderschema/Mailing.java
+net/arcor/orderschema/MandateType.java
+net/arcor/orderschema/MethodOfPayment.java
+net/arcor/orderschema/MinimumDurationPeriod.java
+net/arcor/orderschema/MinimumDurationPeriodType.java
+net/arcor/orderschema/Mobile.java
+net/arcor/orderschema/MobileAccessNumber.java
+net/arcor/orderschema/MobileConfiguration.java
+net/arcor/orderschema/MobileSeatConfiguration.java
+net/arcor/orderschema/MobileUsage.java
+net/arcor/orderschema/MobileUsageConfiguration.java
+net/arcor/orderschema/MsisdnEligibilityCheckData.java
+net/arcor/orderschema/MsisdnStatus.java
+net/arcor/orderschema/MultimediaConfiguration.java
+net/arcor/orderschema/MultimediaPortRD.java
+net/arcor/orderschema/MultimediaPortType.java
+net/arcor/orderschema/NetworkProtocolType.java
+net/arcor/orderschema/Ngn.java
+net/arcor/orderschema/NgnConfiguration.java
+net/arcor/orderschema/NonTypedCcbId.java
+net/arcor/orderschema/NoticePeriod.java
+net/arcor/orderschema/NoticePeriodType.java
+net/arcor/orderschema/NumberRangeConfiguration.java
+net/arcor/orderschema/ObjectFactory.java
+net/arcor/orderschema/OneGroup.java
+net/arcor/orderschema/OneGroupType.java
+net/arcor/orderschema/OneNetBusiness.java
+net/arcor/orderschema/OneNetBusinessConfiguration.java
+net/arcor/orderschema/Order.java
+net/arcor/orderschema/OrderPositionType.java
+net/arcor/orderschema/Organization.java
+net/arcor/orderschema/OtherAccess.java
+net/arcor/orderschema/OtherAccessConfiguration.java
+net/arcor/orderschema/OtherFunction.java
+net/arcor/orderschema/OtherFunctionConfiguration.java
+net/arcor/orderschema/OwnerCcbId.java
+net/arcor/orderschema/OwnershipStatus.java
+net/arcor/orderschema/PayerAllCharges.java
+net/arcor/orderschema/PaymentMethodRD.java
+net/arcor/orderschema/PbxConfig.java
+net/arcor/orderschema/PbxConfiguration.java
+net/arcor/orderschema/PbxOptionType.java
+net/arcor/orderschema/PhoneBookNumber.java
+net/arcor/orderschema/PhoneNumbersList.java
+net/arcor/orderschema/PinChange.java
+net/arcor/orderschema/PlainPhoneNumbersList.java
+net/arcor/orderschema/PngReferenceType.java
+net/arcor/orderschema/PortingAccessNumberRanges.java
+net/arcor/orderschema/PortingAccessNumbers.java
+net/arcor/orderschema/PosProcessingResultType.java
+net/arcor/orderschema/Preselect.java
+net/arcor/orderschema/PricableExistConfString100.java
+net/arcor/orderschema/PricableExistConfString40.java
+net/arcor/orderschema/PricableExistConfString5.java
+net/arcor/orderschema/PricableRemovableExistConfDescriptionString100.java
+net/arcor/orderschema/PricePlan.java
+net/arcor/orderschema/PricePlanList.java
+net/arcor/orderschema/PricingInfo.java
+net/arcor/orderschema/ProcessingHintList.java
+net/arcor/orderschema/ProcessingType.java
+net/arcor/orderschema/ProductBundle.java
+net/arcor/orderschema/ProgressNotification.java
+net/arcor/orderschema/ProviderChange.java
+net/arcor/orderschema/ProviderTrackingNumber.java
+net/arcor/orderschema/ReferenceOrder.java
+net/arcor/orderschema/ReferringCustomer.java
+net/arcor/orderschema/Relocation.java
+net/arcor/orderschema/RemovableExistConfAccessNumber.java
+net/arcor/orderschema/RemovableExistConfAccessNumberRange.java
+net/arcor/orderschema/RemovableExistConfAddress.java
+net/arcor/orderschema/RemovableExistConfDescriptionString100.java
+net/arcor/orderschema/RemovableExistConfIpV6Variant.java
+net/arcor/orderschema/RemovableExistConfNonNegativeInteger.java
+net/arcor/orderschema/RemovableExistConfPngReferenceType.java
+net/arcor/orderschema/RemovableExistConfService.java
+net/arcor/orderschema/RemovableExistConfServiceLevel.java
+net/arcor/orderschema/RemovableExistConfServiceLevelList.java
+net/arcor/orderschema/RemovableExistConfString10.java
+net/arcor/orderschema/RemovableExistConfString100.java
+net/arcor/orderschema/RemovableExistConfTransmissionType.java
+net/arcor/orderschema/RollOutFee.java
+net/arcor/orderschema/RollOutFeeList.java
+net/arcor/orderschema/SafetyPackage.java
+net/arcor/orderschema/SafetyPackageConfiguration.java
+net/arcor/orderschema/SalesOrganisation.java
+net/arcor/orderschema/SalesOrganisationNumber.java
+net/arcor/orderschema/SalesPhaseType.java
+net/arcor/orderschema/SdslInternetConfiguration.java
+net/arcor/orderschema/Seat.java
+net/arcor/orderschema/SeatConfiguration.java
+net/arcor/orderschema/SecureNet.java
+net/arcor/orderschema/SecureNetConfiguration.java
+net/arcor/orderschema/SelectedDestinations.java
+net/arcor/orderschema/SepaAccountData.java
+net/arcor/orderschema/Service.java
+net/arcor/orderschema/ServiceDeliveryContract.java
+net/arcor/orderschema/ServiceLevel.java
+net/arcor/orderschema/ServiceLevelAdditionalInfo.java
+net/arcor/orderschema/ServiceLevelList.java
+net/arcor/orderschema/ServiceLocation.java
+net/arcor/orderschema/ServiceVoucherCodeList.java
+net/arcor/orderschema/SimpleChangeType.java
+net/arcor/orderschema/SimpleConditionServiceItemType.java
+net/arcor/orderschema/SimpleConditionsListType.java
+net/arcor/orderschema/SimpleFeatureServiceCodeListType.java
+net/arcor/orderschema/SingleNumberConfiguration.java
+net/arcor/orderschema/Sip.java
+net/arcor/orderschema/SipCredentialsType.java
+net/arcor/orderschema/SipTrunk.java
+net/arcor/orderschema/SipTrunkConfiguration.java
+net/arcor/orderschema/SipTrunkS2MConfiguration.java
+net/arcor/orderschema/SkeletonContract.java
+net/arcor/orderschema/SkeletonContractItem.java
+net/arcor/orderschema/SocCodeList.java
+net/arcor/orderschema/Status.java
+net/arcor/orderschema/SubRange.java
+net/arcor/orderschema/SuperWifi.java
+net/arcor/orderschema/SuperWifiConfiguration.java
+net/arcor/orderschema/SuperWifiMode.java
+net/arcor/orderschema/TVCenterOption.java
+net/arcor/orderschema/TVCenterOptionType.java
+net/arcor/orderschema/TVCenterOptionsList.java
+net/arcor/orderschema/TalConfiguration.java
+net/arcor/orderschema/TariffCodeList.java
+net/arcor/orderschema/TariffOption.java
+net/arcor/orderschema/TariffOptionsList.java
+net/arcor/orderschema/Termination.java
+net/arcor/orderschema/TransmissionType.java
+net/arcor/orderschema/TvCenter.java
+net/arcor/orderschema/TvCenterBundledConfiguration.java
+net/arcor/orderschema/ValidationResult.java
+net/arcor/orderschema/VipIndicatorType.java
+net/arcor/orderschema/Vod.java
+net/arcor/orderschema/Voice.java
+net/arcor/orderschema/VoiceBasisConfiguration.java
+net/arcor/orderschema/VoiceChannelTypeEnum.java
+net/arcor/orderschema/VoiceConfiguration.java
+net/arcor/orderschema/VoiceONBConfiguration.java
+net/arcor/orderschema/VoicePBXConfiguration.java
+net/arcor/orderschema/VoicePremiumConfiguration.java
+net/arcor/orderschema/WbciPrecoordination.java
+net/arcor/orderschema/WorkListItem.java
+net/arcor/orderschema/XmlFormatType.java
+net/arcor/orderschema/package-info.java
+
+> Task :infraUp
+ Container dev-infrastructure-mongo-1 Recreated 
+ Container dev-infrastructure-mockserver-1 Recreated 
+ Container dev-infrastructure-mongo-1 Starting 
+ Container dev-infrastructure-mockserver-1 Starting 
+ Container dev-infrastructure-mongo-1 Started 
+ Container dev-infrastructure-mockserver-1 Started 
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+
+> Task :MhvServiceImpl:compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :setupGrafonnet
+to compile a jsonnet definition into a json use for example
+go tool jsonnet -J jsonnet/jb-vendor helmchart/mhvservice/dashboards/poc-mhvservice.jsonnet
+
+> Task :transpileDashboards
+Validating Jsonnet files in /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/helmchart/mhvservice/dashboards...
+Transpiling Jsonnet files into JSON files for Grafana dashboards...
+  Source path: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/helmchart/mhvservice/dashboards
+  Output path: /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/helmchart/mhvservice/dashboards/generated
+  Transpiling app-team-mhvservice-view.jsonnet to app-team-mhvservice-view.json
+  Transpiling cms-s3-gateway.jsonnet to cms-s3-gateway.json
+  Transpiling orderfactoryapi-view.jsonnet to orderfactoryapi-view.json
+  No .jsonnet files found in /home/Mahmoud.Yahia1/DEPortalsApps/MhvService/helmchart/mhvservice/alerts
+Transpiled Jsonnet files.
+
+> Task :MhvServiceImpl:compileTestJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :MhvServiceImpl:test
+
+HighLevelArchitectureTest > stackSliceRule FAILED
+    java.lang.AssertionError at ArchRule.java:94
+
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+
+> Task :MhvServiceImpl:test
+
+OpenApiSpecificationTest > catchOpenApiSpecificationChange() FAILED
+    java.lang.AssertionError at OpenApiSpecificationTest.java:31
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by io.netty.util.internal.NativeLibraryUtil in an unnamed module (file:/home/Mahmoud.Yahia1/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.2.19.Final/aae16e793dd13a63fc9a9935ff11fa19d0de7885/netty-common-4.2.19.Final.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by net.bytebuddy.dynamic.loading.ClassInjector$UsingUnsafe$Dispatcher$CreationAction (file:/home/Mahmoud.Yahia1/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy/1.18.15/ffff83d2b122d612acecd92029df4ed9b0472ffe/byte-buddy-1.18.15.jar)
+WARNING: Please consider reporting this to the maintainers of class net.bytebuddy.dynamic.loading.ClassInjector$UsingUnsafe$Dispatcher$CreationAction
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+
+> Task :MhvServiceImpl:test
+
+CustomerOrderDetailsMapperTest > testMapCustomerOrderDetails(Path) > [19] directory = orderprocessing/customerorder/customerorderdetailsmapper/workflowTypeCategories FAILED
+    java.lang.AssertionError at CustomerOrderDetailsMapperTest.java:87
+
+CustomerOrderServiceDslIndependentStartTest > combinedReentryArmsBothPollersBeforeEitherExecutes() FAILED
+    java.lang.NullPointerException at CustomerOrderServiceDslIndependentStartTest.java:42
+
+CustomerOrderServiceDslIndependentStartTest > lockedOrderDoesNotRecordOrScheduleReentry() FAILED
+    java.lang.NullPointerException at CustomerOrderServiceDslIndependentStartTest.java:77
+
+CustomerOrderServiceDslReentryOutputTest > reentryReplacesOnlyMainDslIdAndPreservesInterimDslIdentity() FAILED
+    java.lang.NullPointerException at CustomerOrderServiceDslReentryOutputTest.java:151
+
+CustomerOrderServiceDslReentryOutputTest > reentryWithoutPriorDslOutputChangesMainIdOnly() FAILED
+    java.lang.NullPointerException at CustomerOrderServiceDslReentryOutputTest.java:151
+
+CustomerOrderServiceDslReentryOutputTest > reentryDoesNotInventInterimDslIdIfOriginalSubmissionHasNone() FAILED
+    java.lang.NullPointerException at CustomerOrderServiceDslReentryOutputTest.java:151
+
+CustomerOrderServiceDslReentryOutputTest > reentryNeverReusesMainArcAsInterimArc() FAILED
+    java.lang.NullPointerException at CustomerOrderServiceDslReentryOutputTest.java:151
+
+CustomerOrderServiceDslReentryOutputTest > manualInterimPreIsAlsoRecordedInItsOwnProcessingState() FAILED
+    java.lang.AssertionError at CustomerOrderServiceDslReentryOutputTest.java:122
+
+CustomerOrderServiceDslReentryOutputTest > manualInterimPreCanBeStoredWithoutPreviousDslOutput() FAILED
+    java.lang.NullPointerException at CustomerOrderServiceDslReentryOutputTest.java:151
+
+CustomerOrderServiceDslReentryOutputTest > manualInterimPreOverridesPreviouslySavedId() FAILED
+    java.lang.NullPointerException at CustomerOrderServiceDslReentryOutputTest.java:151
+
+CustomerOrderServiceFallbackResolutionTest > reenteredFixnetDslWithoutArcIsRejected(String, String, Map) > "fixnet-only order, missing reentered data" FAILED
+    java.lang.AssertionError at CustomerOrderServiceFallbackResolutionTest.java:167
+
+CustomerOrderServiceFallbackResolutionTest > reenteredFixnetDslWithoutArcIsRejected(String, String, Map) > "fixnet-only order, blank arc number" FAILED
+    java.lang.AssertionError at CustomerOrderServiceFallbackResolutionTest.java:167
+
+CustomerOrderServiceFallbackResolutionTest > reenteredFixnetDslWithoutArcIsRejected(String, String, Map) > "mixed fixnet/cable order, missing reentered data" FAILED
+    java.lang.AssertionError at CustomerOrderServiceFallbackResolutionTest.java:167
+
+CustomerOrderServiceFallbackResolutionTest > reenteredFixnetDslWithoutArcIsRejected(String, String, Map) > "mixed fixnet/cable order, blank arc number" FAILED
+    java.lang.AssertionError at CustomerOrderServiceFallbackResolutionTest.java:167
+
+CustomerOrderServiceFallbackResolutionTest > nonFixnetDslReenteredWithoutArcIsNotRejectedByFixnetValidation() FAILED
+    java.lang.AssertionError at CustomerOrderServiceFallbackResolutionTest.java:243
+
+CustomerOrderServiceFallbackResolutionTest > reenteredFixnetMixedCableSubsystemIsAcceptedAndStored() FAILED
+    java.lang.AssertionError at CustomerOrderServiceFallbackResolutionTest.java:151
+
+CustomerOrderServiceTest > countStepResultFields() FAILED
+    org.opentest4j.AssertionFailedError at CustomerOrderServiceTest.java:1210
+
+PollDslOrderStatusStepTest > manualInterimPreIsNotPolledInMainDslStep(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > getDslOrderStatus_successWithInterimOrder(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > areDependenciesSatisfied_shouldReturnExpectedResult(StepResult, boolean) > [1] dslStepResult = null, expectedResult = false FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > areDependenciesSatisfied_shouldReturnExpectedResult(StepResult, boolean) > [2] dslStepResult = OK[tryCount=1, executedAt=1970-01-01T00:00:00Z, output=DslOrderStepOutput[orderId=orderId, interimDslOrderId=null, interimDslSelected=false]], expectedResult = true FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > areDependenciesSatisfied_shouldReturnExpectedResult(StepResult, boolean) > [3] dslStepResult = Skip[message=message, messagedAt=1970-01-01T00:00:00Z], expectedResult = false FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > areDependenciesSatisfied_shouldReturnExpectedResult(StepResult, boolean) > [4] dslStepResult = Error[tryCount=0, lastTryAt=2026-11-30T09:58:16.615093162Z, nextTryAt=null, errorType=BACKEND_CLIENT_ERROR, message=], expectedResult = false FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > areDependenciesSatisfied_shouldReturnExpectedResult(StepResult, boolean) > [5] dslStepResult = Error[tryCount=0, lastTryAt=2026-11-30T09:58:16.615096453Z, nextTryAt=2026-11-30T09:58:16.615096533Z, errorType=BACKEND_SERVER_ERROR, message=], expectedResult = false FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > getDslOrderStatus_backendError(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > manualInterimPreIgnoresConflictingLinkedPrefiberId(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > getDslOrderStatus_success(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > getDslOrderStatus_missingBlueVoId() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > manualInterimPreIgnoresInvalidLinkedStatusAndDuplicateLinkedBarcode(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > manualInterimPreDoesNotReuseLegacyLinkedDslStatus(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > reenteredDslPollsReplacementArcNumberNotOriginal(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > reenteredDslWithoutArcNumberFailsInsteadOfPollingOriginalOrder() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > getDslOrderStatus_unparsableResponse(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > alreadyStartedDslReentryCanRetryAfterOriginalSubmissionFailed() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > duplicateAutomaticInterimLinkIsRejectedOnDslReentry(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > manualDslAndInterimReentryStartsPollingAfterFailedOriginalDslSubmission() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > reenteredDslStillUsesMatchingAutomaticInterimLinkage(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > savedInterimArcConflictWithAutomaticEshopLinkIsRejected(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollDslOrderStatusStepTest > getDslOrderStatus_missingOrderId() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > independentStepDoesNotDependOnStandalonePrefiberOrCompletedDsl() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > previouslySavedInterimPreIsStillPolledForHistoricalOrders(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > sameArcAsMainDslIsNeverAcceptedEvenForHistoricalData() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > nestedInterimWithoutStatusDoesNotBecomeGreen(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > nestedSendSuccessCompletesInterimDslWithoutMainDslPollCompleting(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > pollsNestedInterimStatusUsingTheDslEndpointAndKeepsIndependentState(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > mainDslFailureDoesNotBlockInterimDslPolling() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > missingNestedOrderIsRetriedAndNeverReportedAsSuccess(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > oldPrefiberStatusIsNotReusedOrWritten(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > withoutManualPreDoesNotPollAndDoesNotUsePreviousGeneratedPre() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > wrongMainBarcodeNeverUsesNestedInterimStatus(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > wrongNestedBarcodeNeverUsesStatusOfDifferentOrder(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslOrderStatusStepTest > normalDslOrderWithoutReentryDoesNotUseThisStep() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslPrefiberOrderStatusStepTest > previouslyGeneratedSubmissionWithoutManuallyEnteredPreCannotStartPolling() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslPrefiberOrderStatusStepTest > interimPreWithIncompleteCombinedStatusIsNotFinal(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslPrefiberOrderStatusStepTest > manuallyEnteredInterimPreIsPolledByPrefiberIndependently(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslPrefiberOrderStatusStepTest > mainDslPollingFailureDoesNotBlockIndependentInterimPolling() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslPrefiberOrderStatusStepTest > manuallyReenteredPreIsIndependentOfOldSubmissionResult(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslPrefiberOrderStatusStepTest > wrongPrefiberResponseBarcodeIsRejected(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslPrefiberOrderStatusStepTest > stepIsNotApplicableToNormalCreation() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslPrefiberOrderStatusStepTest > finalInterimPreDoesNotRequireMainDslStatus(RequestMockUtil) FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+PollInterimDslPrefiberOrderStatusStepTest > independentStepDoesNotDependOnStandalonePrefiber() FAILED
+    org.junit.jupiter.api.extension.ParameterResolutionException at Optional.java:364
+        Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException at DefaultListableBeanFactory.java:2304
+
+-2026-11-30 11:01:26.940 -DEBUG 421814 [                                 app] --- [ionShutdownHook] o.s.w.c.s.GenericWebApplicationContext   : Closing org.springframework.web.context.support.GenericWebApplicationContext@96a8e69, started on Mon Nov 30 10:42:55 CET 2026, parent: org.springframework.context.annotation.AnnotationConfigApplicationContext@5ea3e469
+--2026-11-30 11:01:26.946 -DEBUG 421814 [                                 app] --- [ionShutdownHook] o.s.c.support.DefaultLifecycleProcessor  : Stopping beans in phase 2147482111
+--2026-11-30 11:01:26.946 -DEBUG 421814 [                                 app] --- [ionShutdownHook] o.s.c.support.DefaultLifecycleProcessor  : Stopping beans in phase 1073741823
+--2026-11-30 11:01:26.946 -DEBUG 421814 [                                 app] --- [ionShutdownHook] o.s.c.support.DefaultLifecycleProcessor  : Bean 'applicationTaskExecutor' completed its stop procedure
+--2026-11-30 11:01:26.946 -DEBUG 421814 [                                 app] --- [ionShutdownHook] o.s.c.support.DefaultLifecycleProcessor  : Stopping beans in phase 1
+--2026-11-30 11:01:26.946 -DEBUG 421814 [                                 app] --- [ionShutdownHook] o.s.c.support.DefaultLifecycleProcessor  : Bean 'clientHttpConnector' completed its stop procedure
+--2026-11-30 11:01:26.946 -DEBUG 421814 [                                 app] --- [ionShutdownHook] o.s.c.support.DefaultLifecycleProcessor  : Stopping beans in phase 0
+--2026-11-30 11:01:26.946 -DEBUG 421814 [                                 app] --- [ionShutdownHook] o.s.c.support.DefaultLifecycleProcessor  : Successfully stopped bean 'refreshScopeLifecycle'
+--2026-11-30 11:01:27.048 -DEBUG 421814 [                                 app] --- [ionShutdownHook] reactor.core.publisher.Hooks             : Reset onLastOperator: org.springframework.security.SECURITY_REACTOR_CONTEXT_OPERATOR
+--2026-11-30 11:01:27.055 -DEBUG 421814 [                                 app] --- [ionShutdownHook] .n.c.PoolingNHttpClientConnectionManager : Connection manager is shutting down
+--2026-11-30 11:01:27.056 -DEBUG 421814 [                                 app] --- [ionShutdownHook] h.i.n.c.ManagedNHttpClientConnectionImpl : http-outgoing-0 127.0.0.1:39106<->127.0.0.1:1080[ACTIVE][r:r]: Close
+--2026-11-30 11:01:27.056 -DEBUG 421814 [                                 app] --- [ionShutdownHook] .n.c.PoolingNHttpClientConnectionManager : Connection manager shut down
+--2026-11-30 11:01:27.067 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.cluster               : Server selection started for operation with ID 1. Selector: ReadPreferenceServerSelector{readPreference=ReadPreference{name=primaryPreferred, hedgeOptions=null}}, topology description: {type=STANDALONE, servers=[{address=localhost:27017, type=STANDALONE, roundTripTime=0.6 ms, state=CONNECTED}]
+--2026-11-30 11:01:27.067 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.cluster               : Server selection succeeded for operation with ID 1. Selected server: localhost:27017. Selector: ReadPreferenceServerSelector{readPreference=ReadPreference{name=primaryPreferred, hedgeOptions=null}}, topology description: {type=STANDALONE, servers=[{address=localhost:27017, type=STANDALONE, roundTripTime=0.6 ms, state=CONNECTED}]
+--2026-11-30 11:01:27.067 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.connection            : Checkout started for connection to localhost:27017
+--2026-11-30 11:01:27.067 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.connection            : Connection checked out: address=localhost:27017, driver-generated ID=8, duration=0 ms
+--2026-11-30 11:01:27.068 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.protocol.command      : Command "endSessions" started on database "admin" using a connection with driver-generated ID 8 and server-generated ID 7 to localhost:27017. The request ID is 14051 and the operation ID is 1. Command: {"endSessions": [{"id": {"$binary": {"base64": "Ethip31yT6213qBakEbV7w==", "subType": "04"}}}, {"id": {"$binary": {"base64": "3rb3mAgoRSm1Y2fbQ/cVkQ==", "subType": "04"}}}, {"id": {"$binary": {"base64": "31iasp1XTh+vVvMD7gQp0Q==", "subType": "04"}}}, {"id": {"$binary": {"base64": "wMKGE4cpRTKoc9j7ayaO3g==", "subType": "04"}}}, {"id": {"$binary": {"base64": "hJx81lwcSJqFq3uJHKqbpQ==", "subType": "04"}}}, {"id": {"$binary": {"base64": "VAqcqz6hRXK5SiJgalBwSA==", "subType": "04"}}}, {"id": {"$binary": {"base64": "hDoRbYJgTlWnAomB1bWXpg==", "subType": "04"}}}], "$db": "admin", "$readPreference": {"mode": "primaryPreferred"}}
+--2026-11-30 11:01:27.068 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.protocol.command      : Command "endSessions" succeeded on database "admin" in 0.595954 ms using a connection with driver-generated ID 8 and server-generated ID 7 to localhost:27017. The request ID is 14051 and the operation ID is 1. Command reply: {"ok": 1.0}
+--2026-11-30 11:01:27.068 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.connection            : Connection checked in: address=localhost:27017, driver-generated ID=8
+--2026-11-30 11:01:27.069 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.connection            : Connection closed: address=localhost:27017, driver-generated ID=16. Reason: Connection pool was closed.
+--2026-11-30 11:01:27.069 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.connection            : Connection closed: address=localhost:27017, driver-generated ID=6. Reason: Connection pool was closed.
+--2026-11-30 11:01:27.069 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.connection            : Connection closed: address=localhost:27017, driver-generated ID=19. Reason: Connection pool was closed.
+--2026-11-30 11:01:27.069 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.connection            : Connection closed: address=localhost:27017, driver-generated ID=5. Reason: Connection pool was closed.
+--2026-11-30 11:01:27.069 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.connection            : Connection closed: address=localhost:27017, driver-generated ID=4. Reason: Connection pool was closed.
+--2026-11-30 11:01:27.069 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.connection            : Connection closed: address=localhost:27017, driver-generated ID=18. Reason: Connection pool was closed.
+--2026-11-30 11:01:27.069 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.connection            : Connection closed: address=localhost:27017, driver-generated ID=8. Reason: Connection pool was closed.
+--2026-11-30 11:01:27.069 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.connection            : Connection pool closed for localhost:27017
+--2026-11-30 11:01:27.070 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.cluster               : Stopped monitoring for server localhost:27017 in topology with ID ClusterId{value='6b0d45232a64e1e62eb7107c', description='null'}
+--2026-11-30 11:01:27.070 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.cluster               : Description changed for topology with ID ClusterId{value='6b0d45232a64e1e62eb7107c', description='null'}. Previous description: {type=STANDALONE, servers=[{address=localhost:27017, type=STANDALONE, roundTripTime=0.6 ms, state=CONNECTED}]. New description: {type=UNKNOWN, servers=[]
+--2026-11-30 11:01:27.070 -DEBUG 421814 [                                 app] --- [ionShutdownHook] org.mongodb.driver.cluster               : Stopped monitoring for topology with ID ClusterId{value='6b0d45232a64e1e62eb7107c', description='null'}
+--2026-11-30 11:01:27.071 -DEBUG 421814 [                                 app] --- [localhost:27017] org.mongodb.driver.cluster               : Heartbeat failed in 6717 ms for localhost:27017 on connection with driver-generated ID 1 and server-generated ID 1 in topology with ID ClusterId{value='6b0d45232a64e1e62eb7107c', description='null'}. Awaited: true. Failure: Interrupted while receiving message
+--2026-11-30 11:01:27.073 -DEBUG 421814 [                                 app] --- [ionShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Custom destroy method 'close' on bean with name 'prometheusMeterRegistry' completed
+--2026-11-30 11:01:27.073 -DEBUG 421814 [                                 app] --- [ionShutdownHook] o.s.s.concurrent.ThreadPoolTaskExecutor  : Shutting down ExecutorService 'applicationTaskExecutor'
+-
+> Task :MhvServiceImpl:test
+
+6390 tests completed, 63 failed
+
+> Task :MhvServiceImpl:test FAILED
+
+[Incubating] Problems report is available at: file:///home/Mahmoud.Yahia1/DEPortalsApps/MhvService/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':MhvServiceImpl:test'.
+> There were failing tests. See the report at: file:///home/Mahmoud.Yahia1/DEPortalsApps/MhvService/MhvServiceImpl/build/reports/tests/test/index.html
+
+* Try:
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.9.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 20m 53s
+170 actionable tasks: 63 executed, 96 from cache, 11 up-to-date
+Configuration cache entry stored.
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MhvService (IAANUB-1167_fallback_resolution_dashboard *>)$ 

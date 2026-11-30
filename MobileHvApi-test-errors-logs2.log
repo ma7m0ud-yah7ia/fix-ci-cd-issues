@@ -1,0 +1,682 @@
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHvApi (IAANUB-1167_fallback_resolution *%=)$ phing test
+PHP Deprecated:  Creation of dynamic property Phing::$searchForThis is deprecated in phar:///opt/phing/2.17.4/phing.phar/classes/phing/Phing.php on line 362
+PHP Stack trace:
+PHP   1. {main}() /opt/phing/2.17.4/phing.phar:0
+PHP   2. include() /opt/phing/2.17.4/phing.phar:6
+PHP   3. Phing::fire($args = [0 => '-logger', 1 => 'phing.listener.AnsiColorLogger', 2 => 'test']) phar:///opt/phing/2.17.4/phing.phar/bin/phing.php:58
+PHP   4. Phing::start($args = [0 => '-logger', 1 => 'phing.listener.AnsiColorLogger', 2 => 'test'], $additionalUserProperties = NULL) phar:///opt/phing/2.17.4/phing.phar/classes/phing/Phing.php:347
+PHP   5. Phing->execute($args = [0 => '-logger', 1 => 'phing.listener.AnsiColorLogger', 2 => 'test']) phar:///opt/phing/2.17.4/phing.phar/classes/phing/Phing.php:182
+Buildfile: /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/build.xml
+
+MobileHvApi > composerinstall.dev:
+
+Running 2.11.1 (2026-10-30 14:52:10) with PHP 8.3.36 on Linux / 7.0.0-43-generic
+Reading ./composer.json (/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/composer.json)
+Loading config file ./composer.json (/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/composer.json)
+Checked CA file /etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem does not exist or it is not a file.
+Checked directory /etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem does not exist or it is not a directory.
+Checked CA file /etc/pki/tls/certs/ca-bundle.crt does not exist or it is not a file.
+Checked directory /etc/pki/tls/certs/ca-bundle.crt does not exist or it is not a directory.
+Checked CA file /etc/ssl/certs/ca-certificates.crt: valid
+Running cache garbage collection
+Failed to initialize global composer: Composer could not find the config file: /home/Mahmoud.Yahia1/.config/composer/composer.json
+
+Reading /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/vendor/composer/installed.json
+Skipped loading "php-http/discovery" as it is not in config.allow-plugins
+Skipped loading "tbachert/spi" as it is not in config.allow-plugins
+Reading ./composer.lock (/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/composer.lock)
+> pre-install-cmd: HooksDir=$(git rev-parse --git-path hooks) && mkdir -p "$HooksDir" && cp tests/hooks/pre-commit "$HooksDir"/ && chmod +x "$HooksDir"/pre-commit
+Executing command (CWD): HooksDir=$(git rev-parse --git-path hooks) && mkdir -p "$HooksDir" && cp tests/hooks/pre-commit "$HooksDir"/ && chmod +x "$HooksDir"/pre-commit
+> pre-install-cmd: git rev-parse --is-inside-work-tree >/dev/null 2>&1 && git rev-parse --short @ > commitId.txt || true
+Executing command (CWD): git rev-parse --is-inside-work-tree >/dev/null 2>&1 && git rev-parse --short @ > commitId.txt || true
+Installing dependencies from lock file (including require-dev)
+Verifying lock file contents can be installed on current platform.
+Reading ./composer.lock (/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/composer.lock)
+Built pool in 0.0032858848571777s
+Running filter list pool filter.
+Reading /home/Mahmoud.Yahia1/.cache/composer/repo/https---nexus.kabeldeutschland.de-repository-composer/packages.json from cache
+Generating rules
+Resolving dependencies through SAT
+Looking at all rules.
+
+Dependency resolution completed in 0.001 seconds
+Nothing to install, update or remove
+Generating autoload files
+
+MobileHvApi > builddir:
+
+
+MobileHvApi > unittest:
+
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.36
+Configuration: /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/phpunit.xml
+
+        46 MB   test_get_address_by_address_id
+.       66 MB   test_get_address_by_address_id_has_missing_field with data set #0
+.       66 MB   test_get_address_by_address_id_has_missing_field with data set #1
+.       67 MB   test_get_address_by_address_id_has_missing_field with data set #2
+.       67 MB   test_get_address_by_address_id_has_missing_field with data set #3
+.       68 MB   test_get_address_by_address_id_has_missing_field with data set #4
+        69 MB   test_get_address_by_address_id_throws_an_error
+..      69 MB   test_get_region_by_address_id
+.       70 MB   test_get_region_by_address_id_contains_no_region
+.       70 MB   test_get_region_by_address_id_throws_an_error
+.       71 MB   test_get_area_code_by_address_id
+        72 MB   test_get_area_code_by_address_id_throws_an_error
+..      72 MB   test_advanced_address_search
+        74 MB   test_advanced_address_search_with_house_number_of_zero
+..      74 MB   testStacks_fusioncCustomer_featureFlagDisabled_returnsNotFound
+.       86 MB   testStacksDeprecated_fusioncCustomer_featureFlagDisabled_returnsNotFound
+.       86 MB   testStacks_fusioncCustomer_featureFlagEnabled_returnsNewCableStackOnly
+.       92 MB   test_authorized_user_should_receive_bonification_data
+.       94 MB   test_authorized_uan_user_should_not_receive_bonification_data with data set "uan by prefix"
+.       94 MB   test_authorized_uan_user_should_not_receive_bonification_data with data set "uan by acl"
+.       95 MB   user_without_cable_access_rights_should_receive_an_empty_portfolio_for_existing_customers
+.       97 MB   user_without_cable_access_rights_should_receive_an_empty_portfolio_for_new_customers_in_unity_footprint
+.       98 MB   user_without_cable_access_rights_should_receive_an_empty_portfolio_for_new_customers_in_vkd_footprint
+.       99 MB   user_with_vkd_cable_access_rights_should_receive_a_portfolio_for_new_customers_in_vkd_footprint
+.       100 MB  user_with_unity_cable_access_rights_should_receive_a_portfolio_for_new_customers_in_unity_footprint
+.       101 MB  user_with_soho_authorization_should_receive_business_tariffs_in_soho_segment_for_new_customers
+.       102 MB  user_without_soho_authorization_should_receive_an_empty_soho_segment_for_new_customers
+.       102 MB  user_without_kip_upsell_rights_should_not_allow_kip_tariff_change_for_existing_customers
+.       103 MB  user_with_kip_upsell_rights_should_allow_kip_tariff_change_for_existing_customers
+.       104 MB  user_with_soho_authorization_should_receive_business_tariffs_in_soho_segment_for_existing_customers
+.       105 MB  user_without_soho_authorization_should_receive_an_empty_soho_segment_for_existing_customers
+.       105 MB  user_with_vkd_cable_access_rights_should_receive_relevant_facts_for_new_customers
+.       107 MB  user_with_vkd_cable_access_rights_should_receive_relevant_facts_for_existing_customers
+.       107 MB  get_activation_letter_forwards_request_and_returns_mhvservice_response
+.       108 MB  get_activation_letter_sets_cache_control_no_store
+.       109 MB  get_activation_letter_sets_cache_control_no_store_on_error_responses
+.       110 MB  get_activation_letter_requires_authentication
+.       111 MB  get_customer_data_for_fusionc_customer_forwards_request_and_returns_mhvservice_response
+.       111 MB  get_customer_data_for_fusionc_customer_requires_authentication
+        112 MB  get_customer_data_for_unknown_crm_system_is_not_forwarded
+..      113 MB  get_customer_data_passes_on_upstream_error_status_and_body
+.       113 MB  get_customer_data_for_legacy_crm_system_is_served_locally_and_not_forwarded
+.       114 MB  initiate_email_verification_forwards_request_and_returns_mhvservice_response
+.       115 MB  initiate_email_verification_requires_authentication
+.       116 MB  validate_email_forwards_request_and_returns_mhvservice_response
+.       116 MB  validate_email_requires_authentication
+.       117 MB  update_email_address_for_verification_case_forwards_request_and_returns_mhvservice_response
+.       118 MB  update_email_address_for_verification_case_requires_authentication
+.       118 MB  verify_email_address_forwards_request_and_returns_mhvservice_response
+.       119 MB  verify_email_address_requires_authentication
+.       120 MB  verify_email_address_passes_on_error_responses_from_mhvservice
+.       120 MB  get_mobile_inventory_forwards_request_and_returns_mhvservice_response
+.       121 MB  get_mobile_inventory_requires_authentication
+.       122 MB  get_dsl_inventory_forwards_request_and_returns_mhvservice_response
+.       122 MB  get_dsl_inventory_requires_authentication
+.       123 MB  get_cable_inventory_for_fusionc_customer_forwards_request_and_returns_mhvservice_response
+.       124 MB  get_cable_inventory_for_fusionc_customer_requires_authentication
+.       124 MB  get_cable_inventory_for_legacy_crm_system_is_served_by_legacy_inventory_and_not_forwarded
+.       125 MB  get_cable_inventory_returns_404_for_fusionc_customer_when_feature_is_disabled
+.       126 MB  get_cable_inventory_is_served_by_legacy_inventory_for_every_non_fusionc_crm
+.       127 MB  get_cable_inventory_returns_404_for_unknown_crm_system
+.   61 / 3281 (  1%)
+        127 MB  get_leads_for_building_id_forwards_request_and_returns_mhvservice_response
+.       129 MB  get_leads_for_building_id_requires_authentication
+.       130 MB  update_lead_forwards_request_and_returns_mhvservice_response
+.       130 MB  update_lead_requires_authentication
+.       131 MB  create_lead_forwards_request_and_returns_mhvservice_response
+.       132 MB  create_lead_requires_authentication
+.       133 MB  create_lead_passes_on_error_responses_from_mhvservice
+.       133 MB  get_mhvservice_health_forwards_query_and_returns_mhvservice_response
+.       134 MB  get_mhvservice_health_requires_authentication
+.       135 MB  get_mhvservice_health_passes_on_upstream_status_on_request_exception
+.       135 MB  get_mhvservice_health_returns_500_on_transport_error_without_upstream_response
+.       136 MB  get_signature_request_status_forwards_request_and_returns_mhvservice_response
+.       137 MB  get_signature_request_status_requires_authentication
+.       137 MB  get_signed_order_documents_forwards_request_and_returns_mhvservice_response
+.       138 MB  get_signed_order_documents_requires_authentication
+.       139 MB  get_unsigned_order_documents_forwards_request_and_returns_mhvservice_response
+.       140 MB  get_unsigned_order_documents_requires_authentication
+.       140 MB  get_prefiber_documents_forwards_request_and_returns_mhvservice_response
+.       141 MB  get_prefiber_documents_requires_authentication
+.       141 MB  order_documents_endpoints_pass_on_error_responses_from_mhvservice
+.       142 MB  build_mobile_household_forwards_request_and_returns_mhvservice_response
+.       143 MB  get_otelo_portfolio_forwards_request_and_returns_mhvservice_response
+.       144 MB  get_otelo_portfolio_passes_on_mhvservice_error_response
+.       144 MB  get_otelo_portfolio_requires_authentication
+        145 MB  get_otelo_reference_data_forwards_request_and_returns_mhvservice_response
+..      146 MB  get_otelo_reference_data_requires_authentication
+.       146 MB  build_mobile_household_requires_authentication
+.       147 MB  build_mobile_household_passes_on_error_responses_from_mhvservice
+.       148 MB  get_quality_call_rules_forwards_request_and_returns_mhvservice_response
+.       148 MB  get_quality_call_rules_requires_authentication
+.       149 MB  replace_quality_call_rules_forwards_request_and_returns_mhvservice_response
+.       150 MB  replace_quality_call_rules_requires_authentication
+.       150 MB  replace_quality_call_rules_passes_on_error_responses_from_mhvservice
+.       151 MB  get_required_customer_unlock_fields_forwards_request_and_returns_mhvservice_response
+.       152 MB  get_required_customer_unlock_fields_for_encrypted_customer_decrypts_and_forwards_with_unencrypted_path
+.       153 MB  get_required_customer_unlock_fields_for_encrypted_customer_returns_404_if_decryption_fails
+.       154 MB  get_required_customer_unlock_fields_requires_authentication
+.       154 MB  get_subordinates_forwards_request_and_returns_mhvservice_response
+.       155 MB  get_subordinates_requires_authentication
+.       156 MB  get_subordinates_passes_on_error_responses_from_mhvservice
+.       157 MB  find_sales_calls_forwards_request_and_returns_mhvservice_response
+.       157 MB  find_sales_calls_requires_authentication
+.       158 MB  find_sales_calls_with_addresses_forwards_request_and_returns_mhvservice_response
+.       159 MB  find_sales_calls_with_addresses_requires_authentication
+.       159 MB  find_sales_calls_with_addresses_passes_on_error_responses_from_mhvservice
+.       160 MB  update_sales_call_visit_status_forwards_request_and_returns_mhvservice_response
+.       161 MB  update_sales_call_visit_status_requires_authentication
+.       161 MB  update_sales_call_visit_status_passes_on_error_responses_from_mhvservice
+.       162 MB  delete_sales_call_forwards_request_and_returns_mhvservice_response
+.       163 MB  delete_sales_call_requires_authentication
+.       163 MB  delete_sales_call_passes_on_error_responses_from_mhvservice
+.       164 MB  verify_service_pin_for_mobile_forwards_request_and_returns_mhvservice_response
+.       165 MB  verify_service_pin_for_mobile_requires_authentication
+.       165 MB  verify_service_pin_for_mobile_passes_on_validation_error_from_mhvservice
+.       166 MB  get_service_pin_mask_for_mobile_forwards_request_and_returns_mhvservice_response
+.       167 MB  get_service_pin_mask_for_mobile_requires_authentication
+.       167 MB  send_m_tan_forwards_request_and_returns_mhvservice_response
+.       168 MB  send_m_tan_requires_authentication
+.       169 MB  send_m_tan_passes_on_not_found_error_from_mhvservice
+.       170 MB  verify_m_tan_forwards_request_and_returns_mhvservice_response
+.       170 MB  verify_m_tan_requires_authentication
+.  122 / 3281 (  3%)
+        171 MB  verify_m_tan_passes_on_invalid_pin_error_from_mhvservice
+.       172 MB  test_address_routing_orders_and_sps_allocations_are_returned
+.       173 MB  test_sps_allocations_are_keyed_by_commission_id
+.       173 MB  test_sps_throws
+.       174 MB  test_address_routing_throws
+.       175 MB  test_no_email_causes_bad_request
+.       176 MB  test_download_delivery_without_email_returns_201
+.       178 MB  test_no_selection_causes_bad_request
+.       178 MB  test_no_address_id_causes_bad_request
+.       179 MB  test_contract_summary_handler_not_returning_pdf_results_in_an_error
+.       180 MB  test_contract_summary_handler_throws_any_exception_results_in_server_error
+.       181 MB  test_get_correct_contract_summary
+.       181 MB  test_not_matching_checksums_cause_bad_request
+.       182 MB  test_not_valid_pdf_cause_bad_request
+.       183 MB  test_document_state
+        184 MB  test_document_state_with_error_from_contract_summary_service
+..      185 MB  test_document_state_with_empty_state_from_contract_summary_service
+.       185 MB  test_create_contract_summary_returns_201_with_css_id
+.       186 MB  logs_a_csp_violation_report_and_returns_no_content
+.       187 MB  testUnlockEncryptedFusioncCustomerForwardsToMhvServiceWithRewrittenPath
+.       188 MB  testUnlockEncryptedVkdCustomerReturnsUnlockedCustomers
+.       189 MB  testUnlockEncryptedCustomerWithUndecryptableCustomerIdReturnsNotFound
+.       189 MB  testUnlockEncryptedCustomerForUserWithoutHvModeAclReturnsForbidden
+.       192 MB  test_getFusioncCustomers_returnsCustomerAtAddress
+.       193 MB  test_getFusioncCustomers_emptyForCustomerAtOtherAddress
+.       193 MB  test_getFusioncCustomers_emptyWhenServiceFails
+.       194 MB  test_create_simple_customer_order
+        195 MB  test_posting_orders_with_ordering_restriction_should_be_blocked
+..      196 MB  test_order_call_with_invalid_json_should_still_post_an_order
+.       197 MB  test_getFallbackOrdersOverviewPaged_withUnauthorizedUser_isBlockedForNonBackofficeAgent
+.       198 MB  test_get_adviser_checks
+.       199 MB  test_get_adviser_checks_with_invalid_cursor_throws_exception
+.       200 MB  test_get_work_orders_with_invalid_cursor_throws_exception
+.       200 MB  test_registering_device_with_too_long_devicename_returns_uuid_status_422
+.       201 MB  test_registering_device_with_invalid_credentials_returns_uuid_status_422
+.       202 MB  get_compatibility_for_a_compatible_receiver_and_smart_card
+.       203 MB  get_compatibility_for_an_incompatible_receiver_and_smart_card
+.       203 MB  returns_http_status_400_when_the_receiver_id_query_parameter_is_missing
+.       204 MB  returns_http_status_500_when_generic_pdi_cannot_be_reached
+.       205 MB  user_without_kip_rights_at_non_kip_address_receives_full_portfolio
+.       206 MB  user_with_all_kip_rights_at_non_kip_address_receives_full_portfolio
+.       207 MB  user_with_fixnet_from_cable_right_receives_empty_portfolio
+.       207 MB  user_without_consumer_rights_receives_empty_consumer_portfolio
+        208 MB  user_with_consumer_but_no_soho_rights_receives_consumer_portfolio_only
+..      209 MB  user_without_kip_rights_at_kip_address_receives_empty_portfolio
+        210 MB  user_with_dsl_in_kip_right_at_kip_address_receives_dsl_portfolio
+..      210 MB  user_with_fiber_in_kip_right_at_kip_address_receives_fiber_portfolio
+.       211 MB  user_with_oxg_in_kip_right_at_kip_address_receives_fiber_portfolio
+.       212 MB  user_with_oxg_in_kip_right_at_kip_address_receives_empty_portfolio_when_no_fiber_offered
+.       212 MB  existing_customer_with_kip_receives_empty_portfolio
+.       213 MB  existing_kip_customer_with_no_kip_rights_receives_empty_portfolio
+.       214 MB  existing_customer_without_kip_receives_portfolio
+.       215 MB  testValidDomainWithMxRecordReturnsSuccess
+.       216 MB  testValidDomainWithARecordReturnsSuccess
+        216 MB  testDomainWithoutMailRecordsReturnsNotFound
+..      217 MB  testDnsLookupFailureReturnsServiceUnavailable
+.       218 MB  testDomainIsRootedBeforeLookup
+.       219 MB  testValidMailAdressesReturnSuccess with data set "vorstand@vodafone.com"
+.       219 MB  testValidMailAdressesReturnSuccess with data set "karosseriebau@bmw.museum"
+.       220 MB  testValidMailAdressesReturnSuccess with data set "motorpower@porsche.museum"
+.       221 MB  testInvalidMailAdressesReturnFailure with data set #0
+.  183 / 3281 (  5%)
+        222 MB  testInvalidMailAdressesReturnFailure with data set #1
+.       222 MB  returns_the_current_gui_version
+.       223 MB  query_house_numbers_with_service_address_id_test
+.       224 MB  testValidateIban
+.       225 MB  testValidateIban_withBic
+.       225 MB  testValidateIban_serviceUnavailable
+.       226 MB  testValidateIban_missingIban
+.       227 MB  testValidateIban_genericFailure
+.       227 MB  testValidateIban_exception
+.       228 MB  testValidateIban_invalidIban
+.       229 MB  testValidateIban_invalidAccountIdentification
+.       229 MB  testValidateIban_invalidBic
+.       230 MB  testValidateIban_invalidBankIdentification
+.       231 MB  testValidateIban_ibanBicMismatch
+.       232 MB  testReturnsEmptyList
+.       233 MB  testThrottlingForGetLeads
+.       233 MB  testReturnsFilledList
+.       234 MB  testReturnsListWithIncompleteBuildingDataOmittingNullFields
+.       235 MB  testReturnsListWithMissingBuildingDataAndMissingLeadSource
+.       236 MB  testWithBadRequestException
+.       236 MB  testWithBadResponseException
+.       237 MB  test_successful_authenticate_redirects_to_base_url
+.       239 MB  test_authenticate_with_empty_email_redirects_with_error_cookie
+        240 MB  test_authenticate_with_non_authorized_mobile_hv_user_redirects_with_not_found_error
+..      241 MB  test_authenticate_with_not_authorized_exception_redirects_with_not_found_error
+.       241 MB  test_authenticate_with_service_call_error_redirects_with_service_unavailable
+.       242 MB  test_login_url_returns_authorization_url_with_prompt_parameter
+.       243 MB  test_login_url_appends_prompt_parameter_with_ampersand_when_url_already_has_query
+.       243 MB  test_get_entraid_status_returns_enabled_when_feature_is_enabled
+        244 MB  test_get_entraid_status_returns_disabled_when_feature_is_disabled
+..      245 MB  test_valid_login
+.       246 MB  test_request_login_status_when_logged_in
+.       246 MB  test_logout_when_not_logged_in
+.       247 MB  test_logout_when_logged_in
+.       248 MB  test_request_login_status_when_not_logged_in
+.       249 MB  test_login_with_unknown_user
+.       249 MB  test_login_with_an_expired_password
+.       250 MB  test_login_with_a_valid_password_reset_by_an_admin
+.       251 MB  test_login_with_a_valid_password_for_a_locked_user
+.       251 MB  test_returns_status_500_in_case_of_an_internal_server_error
+.       252 MB  test_login_first_factor_with_required_second_factor
+.       253 MB  test_login_OTP_limit_reached
+.       253 MB  test_request_login_status_when_logged_in_but_missing_second_factor
+.       254 MB  test_second_factor_authentication_with_correct_otp
+.       255 MB  test_second_factor_authentication_with_wrong_otp
+        256 MB  test_request_new_otp_for_user_with_two_factor
+..      256 MB  test_request_new_otp_for_user_without_two_factor
+.       257 MB  maps_empty_array
+.       257 MB  maps_tariff_with_all_expected_fields
+.       258 MB  maps_requiresMultipleTariffsInBasket
+.       259 MB  maps_requiresCustomerEmail
+.       259 MB  maps_empty_array
+.       260 MB  maps_requiresMultipleTariffsInBasket
+        260 MB  maps_requiresShoppingCartValidation
+..      261 MB  maps_requiresCustomerEmail
+.......  244 / 3281 (  7%)
+....    262 MB  validate_valid_data_against_schema with data set "state with empty comment"
+.       263 MB  validate_valid_data_against_schema with data set "state with comment"
+.       263 MB  validate_invalid_data_against_schema with data set "state with false state"
+.       264 MB  validate_invalid_data_against_schema with data set "state without comment"
+.       265 MB  validate_invalid_data_against_schema with data set "state without state"
+.       265 MB  request_logger with data set "GET /path, status 200"
+.       266 MB  request_logger with data set "GET /path, status 201"
+.       266 MB  request_logger with data set "GET /path, status 400"
+.       267 MB  request_logger with data set "GET /path, status 401"
+.       268 MB  request_logger with data set "GET /path, status 404"
+.       268 MB  request_logger with data set "GET /path, status 409"
+.       269 MB  request_logger with data set "GET /path, status 500"
+.       269 MB  request_logger with data set "POST /login, status 201"
+.       270 MB  request_logger with data set "POST /device/register, status 422"
+.       270 MB  request_logger with data set "POST /order, status 201"
+.       271 MB  request_logger with data set "POST /workorders, status 201"
+.       272 MB  request_logger with data set "GET /objects/010101/crm/KUN/123456, status 200"
+.       272 MB  request_logger with data set "POST /customers/mobile/m-tan/verify, status 200"
+.       273 MB  validate_valid_data_against_schema with data set "one tariff without options"
+.       273 MB  validate_valid_data_against_schema with data set "one tariff with option"
+.       274 MB  validate_valid_data_against_schema with data set "one tariff with mandatory sub-option"
+.       275 MB  validate_valid_data_against_schema with data set "one tariff with option without mandatory property"
+.       275 MB  validate_valid_data_against_schema with data set "two tariffs with options"
+        276 MB  validate_valid_data_against_schema with data set "mobile selection in old request shape"
+..      276 MB  validate_valid_data_against_schema with data set "mobile selection in new request shape"
+.       277 MB  validate_valid_data_against_schema with data set "mobile selection with empty string offerCoreHash"
+.       278 MB  validate_valid_data_against_schema with data set "mobile selection in new request shape with explicit nulls"
+.       278 MB  validate_invalid_data_against_schema with data set "one tariff without metaname"
+.       279 MB  validate_invalid_data_against_schema with data set "one tariff with option without metaname property"
+.       279 MB  validate_invalid_data_against_schema with data set "mobile selection with extraCards as string instead of array"
+.       280 MB  validate_invalid_data_against_schema with data set "mobile selection with extraCards entry that is not an object"
+        281 MB  validate_invalid_data_against_schema with data set "mobile selection with extraCards entry with wrong options type"
+..      281 MB  validate_invalid_data_against_schema with data set "mobile selection with extraCards entry missing offerCoreHash"
+.       282 MB  validate_invalid_data_against_schema with data set "mobile selection with extraCards entry with null offerCoreHash"
+.       282 MB  testGetObjectInformation_unknown_address_returns_not_found
+.       285 MB  testGetObjectInformation_known_address_returns_address
+.       287 MB  testGetObjectInformation_retrieve_object_contains_dsl_start_date
+.       287 MB  testGetObjectInformation_retrieve_object_filter_customer_without_products_or_contracts
+.       288 MB  test_quality_call_order_details
+.       290 MB  test_quality_call_order_details_mobile
+.       291 MB  test_quality_call_order_details_fixnet_in_cable
+.       292 MB  test_quality_call_order_details_mixed_fixnet_in_cable
+.       293 MB  test_quality_call_order_details_with_invalid_token_returns_unauthorized
+.       294 MB  test_quality_call_order_details_returns_internal_server_error_on_mhvservice_failure
+.       295 MB  test_quality_call_order_details_returns_internal_server_error_when_order_data_is_empty
+.       295 MB  testHappyPathOrderStateUpdate with data set "state PROCESSING"
+.       296 MB  testHappyPathOrderStateUpdate with data set "state CANCELLED"
+.       297 MB  testHappyPathOrderStateUpdate with data set "state RESUBMISSION"
+.       298 MB  testHappyPathOrderStateUpdateWithOptionalComments
+.       298 MB  testPutOrderStateSchemaValidationRejection with data set "missing required commentForBackoffice"
+.       299 MB  testPutOrderStateSchemaValidationRejection with data set "state outside enum"
+.       300 MB  testPutOrderStateSchemaValidationRejection with data set "extra property not allowed"
+.       300 MB  testCloudClientFailureReturns500WithError
+.       301 MB  testGetPotentialAddresses
+.       302 MB  testGetPotentialAddressesWithGeoSorting
+.       303 MB  testGetPotentialAddresses_filterHotLeads
+.       304 MB  testGetPotentialAddressesPassesCommissionIdAsIs
+.  305 / 3281 (  9%)
+        304 MB  testGetPotentialAddresses_returnsNothingWithoutMatchingAddressRoutingResponse
+.       305 MB  testGetPotentialAddressesEmpty
+.       306 MB  testGetPotentialAddresses_returnsOnlyMaxResults
+.       307 MB  testGetPotentialAddresses_returnsOnlyMaxResultsFiltered
+.       308 MB  testGetPotentialAddressesForCommission_filter with data set #0
+.       309 MB  testGetPotentialAddressesForCommission_filter with data set #1
+.       310 MB  testGetPotentialAddressesForCommission_filter with data set #2
+.       310 MB  testGetPotentialAddressesForCommission_filter with data set #3
+.       311 MB  testGetPotentialAddressesForCommission_filter with data set #4
+.       312 MB  testGetPotentialAddressesForCommission_filter with data set #5
+.       313 MB  testGetPotentialAddressesForCommission_filter with data set #6
+.       313 MB  testGetPotentialAddressesForCommission_filter with data set #7
+.       314 MB  testGetPotentialAddressesForCommission_filter with data set #8
+.       315 MB  testGetPotentialAddressesForCommission_filter with data set #9
+.       315 MB  testGetPotentialAddressesForCommission_filter with data set #10
+.       316 MB  testGetPotentialAddressesForCommission_filter with data set #11
+.       321 MB  testGetPotentialAddressesForCommission_filter with data set #12
+.       322 MB  testGetPotentialAddressesForCommission_filter with data set #13
+.       322 MB  testGetPotentialAddressesForCommission_filter with data set #14
+.       323 MB  testGetPotentialAddressesForCommission_filter with data set #15
+.       324 MB  testGetPotentialAddressesForCommission_filter with data set #16
+.       324 MB  testGetPotentialAddressesForCommission_filter with data set #17
+.       325 MB  testGetPotentialAddressesForCommission_filter with data set #18
+.       326 MB  testGetPotentialAddressesForCommission_filter with data set #19
+.       326 MB  testGetPotentialAddressesForCommission_filter with data set #20
+.       327 MB  testGetPotentialAddressesForCommission_filter with data set #21
+.       328 MB  testGetPotentialAddressesForCommission_filter with data set #22
+.       329 MB  testGetPotentialAddressesForCommission_filter with data set #23
+.       329 MB  testGetPotentialAddressesForCommission_filter with data set #24
+.       330 MB  testGetPotentialAddressesForCommission_filter with data set #25
+.       331 MB  testGetPotentialAddressesForCommission_filter with data set #26
+.       332 MB  testPostPotentialDistribution_invalid_schema_results_in_bad_request
+.       332 MB  testPostPotentialDistribution_address_routing_exception_results_in_internal_server_error
+.       333 MB  testPostPotentialDistribution_valid_request_results_in_http_created
+.       334 MB  testPostPotentialDistributionForSpsAllocation
+.       335 MB  testPostPotentialDistributionForSpsAllocationForwarding
+.       335 MB  testGetPotentialDistributions_address_routing_exception_results_in_internal_server_error
+.       336 MB  testGetPotentialDistributionsReturnsAddressRoutingAndSpsPotentials
+.       337 MB  testDeletePotentialDistribution_address_routing_exception_results_in_internal_server_error
+.       338 MB  testDeletePotentialDistribution_results_in_http_no_content
+.       338 MB  testDeletePotentialDistributionForSps
+.       339 MB  testPostPotentialDistributionForForwardingCreatesForwardAllocation
+.       340 MB  testDeletePotentialDistributionAllowsManagerToDeleteSubordinatePotential
+.       340 MB  testDeletePotentialDistributionForSubordinateSpsForwarding
+.       341 MB  user_without_right_retrieve_no_prefiber_documents with data set #0
+.       342 MB  user_without_right_retrieve_no_prefiber_documents with data set #1
+        342 MB  user_without_right_retrieve_no_prefiber_documents with data set #2
+..      343 MB  user_without_right_retrieve_for_invalid_docoment_type_empty_document
+.       344 MB  test_get_paused_orders_returns_orders_and_next_cursor
+.       345 MB  test_get_paused_orders_internal_backoffice_agent_requests_internal_orders
+.       346 MB  test_get_paused_orders_forwards_pagination_parameters
+.       346 MB  test_get_paused_orders_returns_service_unavailable_on_mhvservice_failure
+.       347 MB  test_get_paused_orders_with_invalid_token_returns_unauthorized
+.       348 MB  test_get_csv_order_report_returns_csv_export
+.       348 MB  test_get_csv_order_report_legacy_returns_csv_export
+.       349 MB  test_get_csv_order_report_returns_service_unavailable_on_mhvservice_failure
+.       350 MB  test_get_csv_order_report_missing_query_parameters_returns_400
+.       350 MB  test_get_csv_order_report_empty_date_returns_400
+.       351 MB  test_get_csv_order_report_malformed_date_returns_400
+.       352 MB  test_get_csv_order_report_internal_backoffice_agent_requests_internal_orders
+.       353 MB  test_get_csv_order_report_legacy_returns_service_unavailable_on_mhvservice_failure
+.  366 / 3281 ( 11%)
+        353 MB  test_get_csv_order_report_with_invalid_token_returns_unauthorized
+.       354 MB  get_receiver_data_for_a_valid_receiver_id
+.       355 MB  get_receiver_data_including_ca_systems_for_compatible_smart_cards
+.       355 MB  returns_http_status_500_when_the_ca_systems_lookup_fails
+.       356 MB  returns_http_status_404_for_an_invalid_receiver_id
+.       357 MB  returns_http_status_500_when_generic_pdi_cannot_be_reached
+....    358 MB  testAllPathParametersAreConverted
+.       358 MB  get_locations_should_return_locations_from_mhvservice
+.       359 MB  get_locations_should_pass_on_errors_from_mhvService
+.       360 MB  get_retail_role_claims_should_pass_on_errors_from_mhvService
+.       360 MB  test_jwt_validation_runs_before_the_retail_permissions_fetch
+.       361 MB  test_request_with_valid_claims_reaches_the_route_under_the_overridden_identity
+.       362 MB  test_request_with_only_the_header_reaches_the_route_un_overridden
+.       363 MB  testSaveAndLoadSelection
+        364 MB  testRetrieveDeletedSelection
+..      365 MB  testSaveSelectionWithEmptyAddressIdsDeletesSelection
+.       365 MB  testLoadSelectionReturnsEmptyWhenNotFound
+.       366 MB  testLoadSelectionReturnsEmptyOnServiceFailure
+.       367 MB  testSaveSelectionReturnsInternalServerErrorOnServiceFailure
+.       367 MB  testDeleteSelectionReturnsInternalServerErrorOnServiceFailure
+.       368 MB  testSaveSelectionWithInvalidDataStructureReturnsBadRequest
+.       369 MB  returns_the_current_server_timestamp
+.       369 MB  testPinMask_withInvalidToken_returnsUnauthorized
+.       370 MB  testPinMask_addressIdMatch
+.       371 MB  testPinMask_vkdGatewayDoesNotFindCustomer
+.       372 MB  testPinMask_unlockEventLoggingFails_doesNotAffectRequest
+.       372 MB  testPinMask_fusioncCustomer_logsUnlockEvent
+.       373 MB  testPinMask_guzzleExceptionTriggersInternalServerError
+.       374 MB  testPinMask_mappingOfMhvServiceStatusCodes with data set "remap unauthorized error to internal server error"
+.       375 MB  testPinMask_mappingOfMhvServiceStatusCodes with data set "remap forbidden error to internal server error"
+.       375 MB  testPinMask_mappingOfMhvServiceStatusCodes with data set "relay internal server error"
+.       376 MB  testPinMask_mappingOfMhvServiceStatusCodes_PreconditionFailed
+.       377 MB  testPinMask_verifyCustomerIsNotFusioncCustomer_noCustomerFound
+.       377 MB  testPinMask_verifyCustomerIsNotFusioncCustomer_fusioncCustomerFound
+.       378 MB  testPinMask_verifyCustomerIsNotFusioncCustomer_fusioncCustomerFound_flagEnabled
+.       379 MB  testPinMask_verifyCustomerIsNotFusioncCustomer_differentFusioncCustomerFound
+.       380 MB  testPinMask_verifyCustomerHasProductsAndLivesAtAddress_customerWithoutCableProducts
+.       380 MB  testPinMask_verifyCustomerHasProductsAndLivesAtAddress_customerWithKudInInventory
+.       381 MB  testPinMask_verifyCustomerHasProductsAndLivesAtAddress_addressIdMissMatch
+.       382 MB  testVerifyPin_withInvalidToken_returnsUnauthorized
+.       383 MB  testVerifyPin_validPinReturnsCustomer
+.       383 MB  testVerifyPin_unexpectedClientBehaviorDoesNotLeakCustomerData
+.       384 MB  testVerifyPin_addressValidationFails_doesNotLogUnlockEvent
+.       385 MB  testVerifyPin_problemWithCustomerLoading with data set "service call exception with bad request code"
+.       385 MB  testVerifyPin_problemWithCustomerLoading with data set "service call exception with not found code"
+.       386 MB  testVerifyPin_customerNotFound_doesNotLogUnlockEvent
+.       387 MB  testVerifyPin_mappingOfMhvServiceStatusCodes with data set "remap unauthorized error to internal server error"
+.       388 MB  testVerifyPin_mappingOfMhvServiceStatusCodes with data set "remap forbidden error to internal server error"
+.       388 MB  testVerifyPin_mappingOfMhvServiceStatusCodes with data set "unexpected bad request from MhvService maps to internal server error"
+.       389 MB  testVerifyPin_mappingOfMhvServiceStatusCodes with data set "relay internal server error"
+.       390 MB  testVerifyPin_mappingOfMhvServiceStatusCodes with data set "relay precondition failed error"
+.       391 MB  testVerifyPin_wrongPin_verifiedFalse_noCustomerDataInResponse
+.       391 MB  testVerifyPin_garbled200Body_triggersInternalServerError
+.       392 MB  testVerifyPin_200BodyWithoutVerifiedFlag_triggersInternalServerError
+        393 MB  testVerifyPin_unexpectedBadRequestFromMhvService_doesNotLogUnlockEvent
+..      394 MB  testVerifyPin_guzzleExceptionTriggersInternalServerError
+.       394 MB  testPinMaskForEncryptedCustomer_addressIdMatch
+        395 MB  testPinMaskForEncryptedCustomer_withIncorrectlyEncryptedCustomerId
+..  427 / 3281 ( 13%)
+        396 MB  testPinMaskForEncryptedCustomer_vkdGatewayDoesNotFindCustomer
+.       397 MB  testPinMaskForEncryptedCustomer_guzzleExceptionTriggersInternalServerError
+.       397 MB  testPinMaskForEncryptedCustomer_mappingOfMhvServiceStatusCodes with data set "remap unauthorized error to internal server error"
+.       398 MB  testPinMaskForEncryptedCustomer_mappingOfMhvServiceStatusCodes with data set "remap forbidden error to internal server error"
+.       399 MB  testPinMaskForEncryptedCustomer_mappingOfMhvServiceStatusCodes with data set "relay internal server error"
+.       400 MB  testPinMaskForEncryptedCustomer_mappingOfMhvServiceStatusCodes_PreconditionFailed
+.       400 MB  testPinMaskForEncryptedCustomer_verifyCustomerIsNotFusioncCustomer_noCustomerFound
+.       401 MB  testPinMaskForEncryptedCustomer_verifyCustomerIsNotFusioncCustomer_fusioncCustomerFound
+.       402 MB  testPinMaskForEncryptedCustomer_unlockEventLoggingFails_doesNotAffectRequest
+.       403 MB  testPinMaskForEncryptedCustomer_verifyCustomerIsNotFusioncCustomer_fusioncCustomerFound_flagEnabled
+.       403 MB  testPinMaskForEncryptedCustomer_verifyCustomerIsNotFusioncCustomer_differentFusioncCustomerFound
+.       404 MB  testPinMaskForEncryptedCustomer_verifyCustomerHasProductsAndLivesAtAddress_customerWithoutCableProducts
+.       405 MB  testPinMaskForEncryptedCustomer_verifyCustomerHasProductsAndLivesAtAddress_customerWithKudInInventory
+.       405 MB  testPinMaskForEncryptedCustomer_verifyCustomerHasProductsAndLivesAtAddress_addressIdMatch
+.       406 MB  testPinMaskForEncryptedCustomer_verifyCustomerHasProductsAndLivesAtAddress_addressIdMissMatch
+.       407 MB  testVerifyPinForEncryptedCustomer_validPinReturnsCustomer
+.       408 MB  testVerifyPinForEncryptedCustomer_unexpectedClientBehaviorDoesNotLeakCustomerData
+.       408 MB  testVerifyPinForEncryptedCustomer_addressValidationFails_doesNotLogUnlockEvent
+.       409 MB  testVerifyPinForEncryptedCustomer_problemWithCustomerLoading
+.       410 MB  testVerifyPinForEncryptedCustomer_vkdGatewayDoesNotFindCustomer
+.       411 MB  testVerifyPinForEncryptedCustomer_mappingOfMhvServiceStatusCodes with data set "remap unauthorized error to internal server error"
+.       411 MB  testVerifyPinForEncryptedCustomer_mappingOfMhvServiceStatusCodes with data set "remap forbidden error to internal server error"
+.       412 MB  testVerifyPinForEncryptedCustomer_mappingOfMhvServiceStatusCodes with data set "unexpected bad request from MhvService maps to internal server error"
+.       413 MB  testVerifyPinForEncryptedCustomer_mappingOfMhvServiceStatusCodes with data set "relay internal server error"
+        414 MB  testVerifyPinForEncryptedCustomer_mappingOfMhvServiceStatusCodes with data set "relay precondition failed error"
+..      414 MB  testVerifyPinForEncryptedCustomer_wrongPin_verifiedFalse_noCustomerDataInResponse
+.       415 MB  testVerifyPinForEncryptedCustomer_garbled200Body_triggersInternalServerError
+.       416 MB  testVerifyPinForEncryptedCustomer_200BodyWithoutVerifiedFlag_triggersInternalServerError
+.       417 MB  testVerifyPinForEncryptedCustomer_unexpectedBadRequestFromMhvService_doesNotLogUnlockEvent
+.       417 MB  testVerifyPinForEncryptedCustomer_guzzleExceptionTriggersInternalServerError
+.       418 MB  testVerifyPinForEncryptedCustomer_withIncorrectlyEncryptedCustomerId
+.       419 MB  testUpdateRequestWithDecryptedCustomerNumber_customerNumberGetsReplaced with data set "customer number gets replaced for the pin mask endpoint"
+.       419 MB  testUpdateRequestWithDecryptedCustomerNumber_customerNumberGetsReplaced with data set "customer number gets replaced for the pin verify endpoint"
+.....   420 MB  test_getCustomerInventoryServiceLines_maps_digital_service_lines
+.       421 MB  test_getCustomerInventoryServiceLines_throws_service_call_exception_when_backend_fails
+        421 MB  test_getCustomerInventoryTvDevices_returns_only_tv_devices
+..      422 MB  test_getCustomerInventoryTvDevices_throws_service_call_exception_when_backend_fails
+.       423 MB  test_getCustomerInventoryTvDevices_rethrows_invalid_argument_exception
+.       423 MB  test_getCustomer_throws_service_call_exception_when_backend_fails
+.       424 MB  test_getCustomerWithPendingOrders_for_existing_vkd_customer_with_contract_order
+.       425 MB  test_getCustomerWithPendingOrders_for_existing_vfw_customer_with_contract_order
+.       425 MB  post_signature_request_should_enrich_order_context
+.       426 MB  post_signature_request_should_pass_on_errors_from_mhvService
+.       427 MB  get_smart_card_data_for_a_valid_smart_card_id
+.       428 MB  returns_http_status_404_for_an_invalid_smart_card_id
+.       428 MB  returns_http_status_500_when_generic_pdi_cannot_be_reached
+.       429 MB  test_only_valid_orders_are_returned
+.       430 MB  test_sps_allocations_are_returned
+.       430 MB  test_sps_throws
+.       431 MB  test_address_routing_throws
+.       432 MB  test_excludes_own_selection_commission
+.       433 MB  testGetTableDataMapsCommissionObjectsWithCustomersFromSpsCloud
+.       434 MB  testGetTableDataWithoutMatchingDetailedAddress
+.       434 MB  testGetTableDataEmpty
+.       435 MB  testGetTeamMembers
+.       436 MB  testGetTeamMembers_withAddressRoutingException
+.       437 MB  unauthorized_user_receives_empty_document_without_forwarding
+.  488 / 3281 ( 14%)
+        437 MB  authorized_user_gets_forwarded_document
+.       438 MB  authorized_user_upstream_error_is_passed_through
+.       439 MB  get_user_information_for_an_alias_agent
+.       440 MB  returns_http_status_401_for_a_user_without_alias_agent_permission
+.       440 MB  returns_http_status_500_when_getting_the_sales_agent_account_fails
+.       441 MB  user_selected_kip_tariff_with_founder_tariff_tag_receives_the_tag_in_cart_internet_phone
+        443 MB  user_selected_kip_tariff_without_supported_tag_receives_empty_tags_in_cart_internet_phone
+..      444 MB  malformed_extra_cards_yields_an_error_response
+.       444 MB  test_work_orders_including_subordinates_returns_own_and_subordinate_work_orders
+.       446 MB  test_work_orders_including_subordinates_without_subordinates_returns_only_own_work_orders
+....................................................  549 / 3281 ( 16%)
+.............................................................  610 / 3281 ( 18%)
+.............................................................  671 / 3281 ( 20%)
+.............................................................  732 / 3281 ( 22%)
+.............................................................  793 / 3281 ( 24%)
+.............................................................  854 / 3281 ( 26%)
+.............................................................  915 / 3281 ( 27%)
+......................................................PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.  976 / 3281 ( 29%)
+PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.PHP Deprecated:  Creation of dynamic property Api\Middleware\Metrics\RequestPathParserTest::$classUnderTest is deprecated in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/unit/solitary/Api/Middleware/Metrics/RequestPathParserTest.php on line 17
+.................................................... 1037 / 3281 ( 31%)
+............................................................. 1098 / 3281 ( 33%)
+............................................................. 1159 / 3281 ( 35%)
+............................................................. 1220 / 3281 ( 37%)
+............................................................. 1281 / 3281 ( 39%)
+............................................................. 1342 / 3281 ( 40%)
+............................................................. 1403 / 3281 ( 42%)
+............................................................. 1464 / 3281 ( 44%)
+............................................................. 1525 / 3281 ( 46%)
+............................................................. 1586 / 3281 ( 48%)
+............................................................. 1647 / 3281 ( 50%)
+............................................................. 1708 / 3281 ( 52%)
+............................................................. 1769 / 3281 ( 53%)
+............................................................. 1830 / 3281 ( 55%)
+............................................................. 1891 / 3281 ( 57%)
+............................................................. 1952 / 3281 ( 59%)
+............................................................. 2013 / 3281 ( 61%)
+............................................................. 2074 / 3281 ( 63%)
+............................................................. 2135 / 3281 ( 65%)
+............................................................. 2196 / 3281 ( 66%)
+............................................................. 2257 / 3281 ( 68%)
+............................................................. 2318 / 3281 ( 70%)
+............................................................. 2379 / 3281 ( 72%)
+............................................................. 2440 / 3281 ( 74%)
+............................................................. 2501 / 3281 ( 76%)
+............................................................. 2562 / 3281 ( 78%)
+............................................................. 2623 / 3281 ( 79%)
+............................................................. 2684 / 3281 ( 81%)
+............................................................. 2745 / 3281 ( 83%)
+............................................................. 2806 / 3281 ( 85%)
+............................................................. 2867 / 3281 ( 87%)
+............................................................. 2928 / 3281 ( 89%)
+............................................................. 2989 / 3281 ( 91%)
+............................................................. 3050 / 3281 ( 92%)
+............................................................. 3111 / 3281 ( 94%)
+............................................................. 3172 / 3281 ( 96%)
+............................................................. 3233 / 3281 ( 98%)
+................................................              3281 / 3281 (100%)
+
+Time: 00:08.930, Memory: 583.00 MB
+
+OK (3281 tests, 10010 assertions)
+
+MobileHvApi > integrationtest-without-availability-non-prod-flavour:
+
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.36
+Configuration: /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/integration/phpunit.xml
+
+        6 MB    retrieve_stacks_for_existing_customer_id
+SDK 2026/11/30 11:28:16 WARN falling back to IMDSv1: operation error ec2imds: getToken, http response error StatusCode: 403, request to EC2 IMDS failed
+Failed to get the data key required to decrypt the SOPS file.
+
+Group 0: FAILED
+  arn:aws:kms:eu-central-1:111520479961:alias/mhv-secrets: FAILED
+    - | failed to decrypt sops data key with AWS KMS: operation
+      | error KMS: Decrypt, get identity: get credentials: failed to
+      | refresh cached credentials, no EC2 IMDS role found,
+      | operation error ec2imds: GetMetadata, http response error
+      | StatusCode: 403, request to EC2 IMDS failed
+
+Recovery failed because no master key was able to decrypt the file. In
+order for SOPS to recover the file, at least one key has to be successful,
+but none were.
+E       7 MB    retrieve_stacks_for_existing_customer_id_deprecated_endpoint_with_address_id
+SDK 2026/11/30 11:28:16 WARN falling back to IMDSv1: operation error ec2imds: getToken, http response error StatusCode: 403, request to EC2 IMDS failed
+Failed to get the data key required to decrypt the SOPS file.
+
+Group 0: FAILED
+  arn:aws:kms:eu-central-1:111520479961:alias/mhv-secrets: FAILED
+    - | failed to decrypt sops data key with AWS KMS: operation
+      | error KMS: Decrypt, get identity: get credentials: failed to
+      | refresh cached credentials, no EC2 IMDS role found,
+      | operation error ec2imds: GetMetadata, http response error
+      | StatusCode: 403, request to EC2 IMDS failed
+
+Recovery failed because no master key was able to decrypt the file. In
+order for SOPS to recover the file, at least one key has to be successful,
+but none were.
+E                                                                  2 / 2 (100%)
+
+Time: 00:00.394, Memory: 10.00 MB
+
+There were 2 errors:
+
+1) Mhv\Tests\integration\Inventory\StacksTest::retrieve_stacks_for_existing_customer_id
+TypeError: Symfony\Component\Yaml\Yaml::parse(): Argument #1 ($input) must be of type string, null given, called in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/helpers/TestCase/IntegrationTests/DiContainerProviderForIntegrationTest.php on line 37
+
+/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/vendor/symfony/yaml/Yaml.php:78
+/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/helpers/TestCase/IntegrationTests/DiContainerProviderForIntegrationTest.php:37
+/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/helpers/TestCase/IntegrationTests/IntegrationTestApplication.php:17
+/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/helpers/TestCase/IntegrationTests/IntegrationTestCaseWithoutMockServer.php:22
+/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/integration/Inventory/StacksTest.php:15
+
+2) Mhv\Tests\integration\Inventory\StacksTest::retrieve_stacks_for_existing_customer_id_deprecated_endpoint_with_address_id
+TypeError: Symfony\Component\Yaml\Yaml::parse(): Argument #1 ($input) must be of type string, null given, called in /home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/helpers/TestCase/IntegrationTests/DiContainerProviderForIntegrationTest.php on line 37
+
+/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/vendor/symfony/yaml/Yaml.php:78
+/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/helpers/TestCase/IntegrationTests/DiContainerProviderForIntegrationTest.php:37
+/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/helpers/TestCase/IntegrationTests/IntegrationTestApplication.php:17
+/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/helpers/TestCase/IntegrationTests/IntegrationTestCaseWithoutMockServer.php:22
+/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/tests/integration/Inventory/StacksTest.php:15
+
+ERRORS!
+Tests: 2, Assertions: 0, Errors: 2.
+
+BUILD FAILED
+/home/Mahmoud.Yahia1/DEPortalsApps/MobileHvApi/build.xml:149:63: Task exited with code 2
+
+Total time: 10.3973 seconds
+
+Mahmoud.Yahia1@dedev1329 ~/DEPortalsApps/MobileHvApi (IAANUB-1167_fallback_resolution *%=)$ 
